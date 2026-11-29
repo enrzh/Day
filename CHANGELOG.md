@@ -4,6 +4,84 @@ The same notes as a page, which Day's Settings → What's New opens: <https://en
 
 What changed in each version of Day, newest first. Day comes from the [App Store](https://apps.apple.com/app/day-calendar/id6822896434), which delivers updates itself, so there is no separate update feed; these are the notes from the store's "What's New", with what each version added on top of the one before.
 
+## 2.2.7 · iPhone and iPad
+
+- Unfinished stays in sight: reminders you haven’t ticked off come along to today, in Month, Week, 3 Days and Day, in the widgets and on your Apple Watch.
+- Religious holidays: show the Christian, Orthodox, Jewish, Islamic, Hindu or Buddhist holidays.
+- Holiday names right under the date in Month.
+- Chinese almanac: the lunar date and what each day is good for, translated on your device if you like.
+
+Fixes:
+
+- More Calendars: holidays, subscriptions and religious calendars are now in one place under Settings › Calendars.
+- Long names no longer hide what happened in the Undo bubble.
+- The Quick Add engine is now called Calendar Engine.
+
+## 2.2.6 · iPhone and iPad
+
+- Holiday calendars: add the public holidays of a country or region under Settings › Calendars. They show in the calendar, Up Next and the widgets.
+- School holidays too, for many European countries and a few others (data: OpenHolidaysAPI.org).
+- Calendar subscriptions: add any webcal or https calendar link under Settings › Calendars. Its events show read-only, also in the widgets.
+- Reminders that already have an alert in Apple’s Reminders: Day can notify too. Switch it on for all in Settings, or for one on its card.
+- Up Next: overdue reminders come first and say since when.
+
+Fixes:
+
+- The day and week timeline no longer ends halfway up the screen: midnight rests just above the bottom bar.
+- Quick Add and dictation read more ways of saying a time, such as “at ten”.
+- Day asks your accounts to sync when it starts, so changes made elsewhere show sooner.
+- Undo in the bottom bar is now an icon.
+
+## 2.2.5 · iPhone and iPad
+
+- Photos reach your other devices within seconds, through iCloud itself: iCloud Drive no longer has to be on.
+- The Up Next list shows the current time as a line between today's events.
+
+Fixes:
+
+- Alerts: when Day updates its alerts, the ones it keeps are replaced in place, so none go missing if Day is closed halfway.
+
+## 2.2.5 · Mac
+
+- Photos reach your other devices within seconds, through iCloud itself: iCloud Drive no longer has to be on.
+- The Up Next list shows the current time as a line between today's events.
+- Menu bar: the next event or reminder shows as a card with its time, place and calendar, and a Join or Directions button.
+
+Fixes:
+
+- Menu bar: an event that has begun reads “until …” again instead of “in 1 min”.
+- Menu bar: the item opens its menu over apps in full screen too.
+- Alerts: when Day updates its alerts, the ones it keeps are replaced in place, so none go missing if Day is closed halfway.
+- Run in Background for Notifications: Day starts again by itself if it quits unexpectedly, so alerts keep coming.
+
+## 2.2.4 · iPhone and iPad
+
+- Photos on events and reminders: add one on the card or in the editor. It syncs through iCloud to your other devices and shows behind the Days Counter widget.
+- Templates have their own page in Settings, where you add, edit and delete them.
+- Settings are tidier: Looking Back (Week in Review, Reminder Summary) comes first, then Manage, with much less text.
+- Apple Watch: say or type a line to add an event or reminder, check the day and time, tap the tick; your iPhone saves it.
+- Four new complications on the watch: Days Counter, the next reminder (tick it off right there), the date and the day's progress.
+- Up Next as a Live Activity in the watch's Smart Stack.
+- The watch app is simpler: each row shows only the title and time.
+
+Fixes:
+
+- Day view: jumping several days no longer makes the timeline shake.
+- Week in Review: calendar names no longer hide under their bars, and the whole Reminder Summary row responds to a tap.
+- iPhone Duo unfolded upright: the next-event and search bar sits evenly between the buttons.
+- iPhone Duo folded: sheets reach the edge of the screen, the invitations button sits top right, and the view menu answers taps again.
+
+## 2.2.4 · Mac
+
+- Photos on events and reminders: add one on the card or in the editor. It syncs through iCloud to your other devices and shows behind the Days Counter widget.
+- Templates have their own page in Settings, where you add, edit and delete them.
+- Settings are tidier: Looking Back (Week in Review, Reminder Summary) comes first, then Manage, with much less text.
+
+Fixes:
+
+- Day view: jumping several days no longer makes the timeline shake.
+- Week in Review: calendar names no longer hide under their bars, and the whole Reminder Summary row responds to a tap.
+
 ## 2.2.3 · iPhone and iPad
 
 - Widgets in Settings: every Day widget, drawn live with your own events in its real sizes, with how to add it to the Home Screen, Lock Screen or Control Center.

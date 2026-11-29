@@ -1,6 +1,128 @@
 {
   "releases": [
     {
+      "id": "ios-2.2.7",
+      "version": "2.2.7",
+      "platforms": [
+        "ios",
+        "ipados"
+      ],
+      "features": {
+        "en": [
+          "Unfinished stays in sight: reminders you haven’t ticked off come along to today, in Month, Week, 3 Days and Day, in the widgets and on your Apple Watch.",
+          "Religious holidays: show the Christian, Orthodox, Jewish, Islamic, Hindu or Buddhist holidays.",
+          "Holiday names right under the date in Month.",
+          "Chinese almanac: the lunar date and what each day is good for, translated on your device if you like."
+        ],
+        "de": [
+          "Offenes bleibt im Blick: Nicht abgehakte Erinnerungen wandern mit auf heute – in Monat, Woche, 3 Tage und Tag, in den Widgets und auf der Apple Watch.",
+          "Religiöse Feiertage: christlich, orthodox, jüdisch, islamisch, hinduistisch oder buddhistisch einblenden.",
+          "Feiertagsnamen im Monat direkt unter dem Datum.",
+          "Chinesischer Almanach: Mondkalenderdatum und wofür der Tag günstig ist – auf Wunsch auf deinem Gerät übersetzt."
+        ],
+        "es": [
+          "Lo pendiente sigue a la vista: los recordatorios sin completar pasan a hoy, en Mes, Semana, 3 días y Día, en los widgets y en el Apple Watch.",
+          "Festividades religiosas: muestra las fiestas cristianas, ortodoxas, judías, islámicas, hindúes o budistas.",
+          "Nombres de los festivos justo bajo la fecha en la vista de mes.",
+          "Almanaque chino: la fecha lunar y para qué es propicio cada día, traducido en tu dispositivo si quieres."
+        ],
+        "fr": [
+          "L’inachevé reste visible : les rappels non cochés vous suivent jusqu’à aujourd’hui, dans Mois, Semaine, 3 jours et Jour, dans les widgets et sur l’Apple Watch.",
+          "Fêtes religieuses : affichez les fêtes chrétiennes, orthodoxes, juives, musulmanes, hindoues ou bouddhistes.",
+          "Le nom des fêtes directement sous la date dans la vue Mois.",
+          "Almanach chinois : la date lunaire et ce à quoi chaque jour est favorable, traduit sur votre appareil si vous le souhaitez."
+        ],
+        "it": [
+          "Ciò che è in sospeso resta in vista: i promemoria non completati ti seguono fino a oggi, in Mese, Settimana, 3 giorni e Giorno, nei widget e su Apple Watch.",
+          "Festività religiose: mostra le feste cristiane, ortodosse, ebraiche, islamiche, induiste o buddhiste.",
+          "I nomi delle festività proprio sotto la data nella vista Mese.",
+          "Almanacco cinese: la data lunare e per cosa è favorevole ogni giorno, se vuoi tradotto sul tuo dispositivo."
+        ],
+        "ja": [
+          "未完了はいつも目の前に：チェックしていないリマインダーが今日に引き継がれ、月・週・3日・日の表示、ウィジェット、Apple Watch に表示されます。",
+          "宗教の祝日：キリスト教、正教会、ユダヤ教、イスラム教、ヒンドゥー教、仏教の祝日を表示できます。",
+          "月表示で、日付のすぐ下に祝日名。",
+          "中国の暦注：旧暦の日付と、その日に向いていること。必要ならデバイス上で翻訳します。"
+        ],
+        "ko": [
+          "끝내지 못한 일은 계속 보입니다: 완료하지 않은 미리 알림이 오늘로 이어져 월, 주, 3일, 일 보기와 위젯, Apple Watch에 표시됩니다.",
+          "종교 기념일: 기독교, 정교회, 유대교, 이슬람교, 힌두교, 불교 기념일을 표시할 수 있습니다.",
+          "월 보기에서 날짜 바로 아래에 공휴일 이름.",
+          "중국 책력: 음력 날짜와 그날 하기 좋은 일. 원하면 기기에서 번역합니다."
+        ],
+        "pt-BR": [
+          "O que ficou pendente continua à vista: lembretes não concluídos vêm para hoje, em Mês, Semana, 3 dias e Dia, nos widgets e no Apple Watch.",
+          "Feriados religiosos: mostre os feriados cristãos, ortodoxos, judaicos, islâmicos, hindus ou budistas.",
+          "Nomes dos feriados logo abaixo da data na visualização de mês.",
+          "Almanaque chinês: a data lunar e para que cada dia é favorável, traduzido no seu aparelho se quiser."
+        ],
+        "zh-Hans": [
+          "未完成的事项一直可见：没勾掉的提醒事项会跟到今天，显示在月、周、3天和日视图、小组件以及 Apple Watch 上。",
+          "宗教节日：可显示基督教、东正教、犹太教、伊斯兰教、印度教或佛教节日。",
+          "月视图中，节日名称直接显示在日期下方。",
+          "黄历：农历日期和当天宜忌，需要时可在设备上翻译。"
+        ],
+        "zh-Hant": [
+          "未完成的事項持續可見：沒勾掉的提醒事項會跟到今天，顯示在月、週、3 天和日檢視、小工具以及 Apple Watch 上。",
+          "宗教節日：可顯示基督教、東正教、猶太教、伊斯蘭教、印度教或佛教節日。",
+          "月檢視中，節日名稱直接顯示在日期下方。",
+          "黃曆：農曆日期和當天宜忌，需要時可在裝置上翻譯。"
+        ]
+      },
+      "fixes": {
+        "en": [
+          "More Calendars: holidays, subscriptions and religious calendars are now in one place under Settings › Calendars.",
+          "Long names no longer hide what happened in the Undo bubble.",
+          "The Quick Add engine is now called Calendar Engine."
+        ],
+        "de": [
+          "Weitere Kalender: Feiertage, Abos und religiöse Kalender findest du jetzt gemeinsam unter Einstellungen → Kalender.",
+          "Lange Namen verdecken beim Widerrufen nicht mehr, was passiert ist.",
+          "Die Engine der Schnelleingabe heißt jetzt Kalender-Engine."
+        ],
+        "es": [
+          "Más calendarios: festivos, suscripciones y calendarios religiosos, ahora juntos en Ajustes › Calendarios.",
+          "Los nombres largos ya no ocultan lo ocurrido en el aviso de deshacer.",
+          "El motor de Entrada rápida se llama ahora Motor del calendario."
+        ],
+        "fr": [
+          "Autres calendriers : fêtes, abonnements et calendriers religieux sont réunis dans Réglages › Calendriers.",
+          "Les noms longs ne masquent plus ce qui s’est passé dans la bulle d’annulation.",
+          "Le moteur de la saisie rapide s’appelle désormais Moteur du calendrier."
+        ],
+        "it": [
+          "Altri calendari: festività, abbonamenti e calendari religiosi ora insieme in Impostazioni › Calendari.",
+          "I nomi lunghi non nascondono più ciò che è successo nel messaggio di annullamento.",
+          "Il motore dell’inserimento rapido ora si chiama Motore del calendario."
+        ],
+        "ja": [
+          "その他のカレンダー：祝日、照会、宗教のカレンダーを「設定」›「カレンダー」の1か所にまとめました。",
+          "取り消しの表示で、長い名前のために内容が隠れなくなりました。",
+          "クイック追加のエンジンは「カレンダーエンジン」という名前になりました。"
+        ],
+        "ko": [
+          "기타 캘린더: 공휴일, 구독, 종교 캘린더를 설정 › 캘린더의 한곳에 모았습니다.",
+          "실행 취소 알림에서 긴 이름 때문에 내용이 가려지지 않습니다.",
+          "빠른 추가 엔진의 이름이 캘린더 엔진으로 바뀌었습니다."
+        ],
+        "pt-BR": [
+          "Mais calendários: feriados, assinaturas e calendários religiosos agora ficam juntos em Ajustes › Calendários.",
+          "Nomes longos não escondem mais o que aconteceu no aviso de desfazer.",
+          "O motor da adição rápida agora se chama Motor do calendário."
+        ],
+        "zh-Hans": [
+          "更多日历：节假日、订阅和宗教日历现在集中在“设置”›“日历”中。",
+          "撤销提示中，较长的名称不再遮住发生了什么。",
+          "快速添加引擎现更名为日历引擎。"
+        ],
+        "zh-Hant": [
+          "更多行事曆：節假日、訂閱和宗教行事曆現在集中在「設定」›「行事曆」中。",
+          "還原提示中，較長的名稱不再遮住發生了什麼事。",
+          "快速新增引擎現已更名為行事曆引擎。"
+        ]
+      }
+    },
+    {
       "id": "ios-2.2.6",
       "version": "2.2.6",
       "platforms": [
