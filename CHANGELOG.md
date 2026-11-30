@@ -4,6 +4,17 @@ The same notes as a page, which Day's Settings → What's New opens: <https://en
 
 What changed in each version of Day, newest first. Day comes from the [App Store](https://apps.apple.com/app/day-calendar/id6822896434), which delivers updates itself, so there is no separate update feed; these are the notes from the store's "What's New", with what each version added on top of the one before.
 
+## 2.2.8 · iPhone and iPad
+
+- Day is much smaller to download and takes less space.
+- Day does less work when it starts and when you come back to it.
+
+Fixes:
+
+- Notifications show Day’s logo instead of an old date while the date icon is on.
+- Apple Watch: calendars and lists you hide on the iPhone are now left out on the watch too, in the app and on watch faces.
+- Apple Watch: today’s date sits in the Today heading instead of floating beside the clock.
+
 ## 2.2.7 · iPhone and iPad
 
 - Unfinished stays in sight: reminders you haven’t ticked off come along to today, in Month, Week, 3 Days and Day, in the widgets and on your Apple Watch.
