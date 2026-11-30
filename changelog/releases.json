@@ -1,6 +1,108 @@
 {
   "releases": [
     {
+      "id": "ios-2.2.8",
+      "version": "2.2.8",
+      "platforms": [
+        "ios",
+        "ipados"
+      ],
+      "features": {
+        "en": [
+          "Day is much smaller to download and takes less space.",
+          "Day does less work when it starts and when you come back to it."
+        ],
+        "de": [
+          "Day ist beim Laden deutlich kleiner und braucht weniger Speicherplatz.",
+          "Day tut beim Start und beim Zurückkehren weniger."
+        ],
+        "es": [
+          "Day ocupa mucho menos al descargarla y en tu dispositivo.",
+          "Day trabaja menos al abrirse y al volver a ella."
+        ],
+        "fr": [
+          "Day est bien plus légère à télécharger et prend moins de place.",
+          "Day en fait moins au lancement et quand vous y revenez."
+        ],
+        "it": [
+          "Day è molto più leggera da scaricare e occupa meno spazio.",
+          "Day fa meno lavoro all’avvio e quando ci torni."
+        ],
+        "ja": [
+          "ダウンロードサイズと使用容量が大幅に小さくなりました。",
+          "起動時とアプリに戻ったときの処理を減らしました。"
+        ],
+        "ko": [
+          "다운로드 크기와 차지하는 공간이 크게 줄었어요.",
+          "앱을 시작할 때와 다시 돌아올 때 하는 작업이 줄었어요."
+        ],
+        "pt-BR": [
+          "O Day ficou bem menor para baixar e ocupa menos espaço.",
+          "O Day trabalha menos ao abrir e quando você volta a ele."
+        ],
+        "zh-Hans": [
+          "Day 的下载大小和占用空间都大幅减小。",
+          "启动和回到 Day 时处理更少。"
+        ],
+        "zh-Hant": [
+          "Day 的下載大小和佔用空間都大幅縮小。",
+          "啟動和回到 Day 時處理更少。"
+        ]
+      },
+      "fixes": {
+        "en": [
+          "Notifications show Day’s logo instead of an old date while the date icon is on.",
+          "Apple Watch: calendars and lists you hide on the iPhone are now left out on the watch too, in the app and on watch faces.",
+          "Apple Watch: today’s date sits in the Today heading instead of floating beside the clock."
+        ],
+        "de": [
+          "Mitteilungen zeigen bei aktivem Datumssymbol das Day-Logo statt eines alten Datums.",
+          "Apple Watch: Auf dem iPhone ausgeblendete Kalender und Listen fehlen jetzt auch auf der Uhr, in der App und auf den Zifferblättern.",
+          "Apple Watch: Das heutige Datum steht in der Überschrift „Heute“ statt frei neben der Uhrzeit."
+        ],
+        "es": [
+          "Con el icono de fecha activado, las notificaciones muestran el logotipo de Day en lugar de una fecha antigua.",
+          "Apple Watch: los calendarios y listas que ocultas en el iPhone tampoco aparecen ya en el reloj, ni en la app ni en las esferas.",
+          "Apple Watch: la fecha de hoy va en el encabezado «Hoy» en lugar de flotar junto a la hora."
+        ],
+        "fr": [
+          "Avec l’icône de date, les notifications affichent le logo de Day au lieu d’une ancienne date.",
+          "Apple Watch : les calendriers et listes masqués sur l’iPhone sont aussi absents de la montre, dans l’app et sur les cadrans.",
+          "Apple Watch : la date du jour figure dans l’en-tête « Aujourd’hui » au lieu de flotter près de l’heure."
+        ],
+        "it": [
+          "Con l’icona della data attiva, le notifiche mostrano il logo di Day invece di una data vecchia.",
+          "Apple Watch: i calendari e gli elenchi nascosti su iPhone ora mancano anche sull’orologio, nell’app e sui quadranti.",
+          "Apple Watch: la data di oggi è nell’intestazione «Oggi» invece di galleggiare accanto all’ora."
+        ],
+        "ja": [
+          "日付アイコンを使用中でも、通知には古い日付ではなくDayのロゴが表示されます。",
+          "Apple Watch：iPhoneで非表示にしたカレンダーとリストは、アプリと文字盤のどちらにも表示されなくなりました。",
+          "Apple Watch：今日の日付は時刻の横ではなく「今日」の見出しに表示されます。"
+        ],
+        "ko": [
+          "날짜 아이콘을 사용할 때도 알림에 지난 날짜 대신 Day 로고가 표시돼요.",
+          "Apple Watch: iPhone에서 숨긴 캘린더와 목록은 이제 시계의 앱과 시계 페이스에도 나오지 않아요.",
+          "Apple Watch: 오늘 날짜가 시계 옆이 아니라 ‘오늘’ 제목에 표시돼요."
+        ],
+        "pt-BR": [
+          "Com o ícone de data ativado, as notificações mostram o logotipo do Day em vez de uma data antiga.",
+          "Apple Watch: calendários e listas ocultos no iPhone agora também ficam fora do relógio, no app e nos mostradores.",
+          "Apple Watch: a data de hoje fica no título “Hoje” em vez de solta ao lado da hora."
+        ],
+        "zh-Hans": [
+          "使用日期图标时，通知显示 Day 的标志，而不再显示过期的日期。",
+          "Apple Watch：在 iPhone 上隐藏的日历和列表，现在手表 App 和表盘上也不再显示。",
+          "Apple Watch：今天的日期显示在“今天”标题中，不再悬在时间旁边。"
+        ],
+        "zh-Hant": [
+          "使用日期圖像時，通知會顯示 Day 的標誌，不再顯示過期的日期。",
+          "Apple Watch：在 iPhone 上隱藏的行事曆和列表，現在手錶 App 和錶面上也不再顯示。",
+          "Apple Watch：今天的日期顯示在「今天」標題中，不再懸在時間旁邊。"
+        ]
+      }
+    },
+    {
       "id": "ios-2.2.7",
       "version": "2.2.7",
       "platforms": [
