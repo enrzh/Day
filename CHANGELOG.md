@@ -9,6 +9,9 @@ What changed in each version of Day, newest first. Day comes from the [App Store
 - Changes from another device show up sooner: coming back to Day asks your accounts to sync and reads changes again.
 - A setting you put back to its default now stays that way on your other devices too.
 - Photos waiting for iCloud are sent again automatically after a connection problem.
+- The Up Next widget shows an overdue reminder as its big card when nothing else is coming up.
+- Day view: more than three all-day items and overdue reminders become one row that opens the full list.
+- iPad: pop-up windows use more of the screen.
 
 Fixes:
 
@@ -29,6 +32,9 @@ Fixes:
 - Changes from another device show up sooner: coming back to Day asks your accounts to sync and reads changes again. On the Mac it also happens every five minutes.
 - A setting you put back to its default now stays that way on your other devices too.
 - Photos waiting for iCloud are sent again automatically after a connection problem.
+- The Up Next widget shows an overdue reminder as its big card when nothing else is coming up.
+- Day view: more than three all-day items and overdue reminders become one row that opens the full list.
+- Mac: pop-up windows open larger.
 - Time-sensitive notifications are supported, and Settings shows how alerts stay visible until you close them.
 - Reminders appear as soon as you return to Day after allowing access in System Settings, without a restart.
 
