@@ -4,8 +4,9 @@ The same notes as a page, which Day's Settings → What's New opens: <https://en
 
 What changed in each version of Day, newest first. Day comes from the [App Store](https://apps.apple.com/app/day-calendar/id6822896434), which delivers updates itself, so there is no separate update feed; these are the notes from the store's "What's New", with what each version added on top of the one before.
 
-## 2.2.9 · iPhone and iPad
+## 2.3.0 · iPhone and iPad
 
+- New: Bulk Reminders. Type one reminder per line and Day makes a temporary list, shown as one element in the calendar and removed once everything is ticked off. Find it in New Reminder and in Quick Add.
 - Changes from another device show up sooner: coming back to Day asks your accounts to sync and reads changes again.
 - A setting you put back to its default now stays that way on your other devices too.
 - Photos waiting for iCloud are sent again automatically after a connection problem.
@@ -27,8 +28,9 @@ Fixes:
 - Photos you change during an iCloud sync are no longer lost.
 - Month: the list of events does less work while it is open.
 
-## 2.2.9 · Mac
+## 2.3.0 · Mac
 
+- New: Bulk Reminders. Type one reminder per line and Day makes a temporary list, shown as one element in the calendar and removed once everything is ticked off. Find it in New Reminder and in Quick Add.
 - Changes from another device show up sooner: coming back to Day asks your accounts to sync and reads changes again. On the Mac it also happens every five minutes.
 - A setting you put back to its default now stays that way on your other devices too.
 - Photos waiting for iCloud are sent again automatically after a connection problem.

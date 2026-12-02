@@ -1,14 +1,15 @@
 {
   "releases": [
     {
-      "id": "ios-2.2.9",
-      "version": "2.2.9",
+      "id": "ios-2.3.0",
+      "version": "2.3.0",
       "platforms": [
         "ios",
         "ipados"
       ],
       "features": {
         "en": [
+          "New: Bulk Reminders. Type one reminder per line and Day makes a temporary list, shown as one element in the calendar and removed once everything is ticked off. Find it in New Reminder and in Quick Add.",
           "Changes from another device show up sooner: coming back to Day asks your accounts to sync and reads changes again.",
           "A setting you put back to its default now stays that way on your other devices too.",
           "Photos waiting for iCloud are sent again automatically after a connection problem.",
@@ -17,6 +18,7 @@
           "iPad: pop-up windows use more of the screen."
         ],
         "de": [
+          "Neu: Mehrere Erinnerungen. Schreibe eine Erinnerung pro Zeile, und Day legt eine temporäre Liste an, die im Kalender als ein Element erscheint und verschwindet, sobald alles abgehakt ist. Du findest sie unter „Neue Erinnerung“ und in der Schnelleingabe.",
           "Änderungen von einem anderen Gerät erscheinen schneller: Kehrst du zu Day zurück, bittet es deine Konten um einen Abgleich und liest Änderungen neu ein.",
           "Eine Einstellung, die du auf ihren Standardwert zurücksetzt, bleibt auch auf deinen anderen Geräten zurückgesetzt.",
           "Fotos, die auf iCloud warten, werden bei fehlender Verbindung automatisch erneut gesendet.",
@@ -25,6 +27,7 @@
           "iPad: Pop-up-Fenster nutzen mehr vom Bildschirm."
         ],
         "es": [
+          "Novedad: Varios recordatorios. Escribe un recordatorio por línea y Day crea una lista temporal que se muestra como un solo elemento en el calendario y se elimina cuando todo está marcado. Está en Nuevo recordatorio y en Añadir rápido.",
           "Los cambios de otro dispositivo aparecen antes: al volver a Day, pide a tus cuentas que se sincronicen y vuelve a leer los cambios.",
           "Un ajuste que restableces a su valor predeterminado ahora también se queda así en tus otros dispositivos.",
           "Las fotos que esperan a iCloud se vuelven a enviar solas tras un fallo de conexión.",
@@ -33,6 +36,7 @@
           "iPad: las ventanas emergentes aprovechan más la pantalla."
         ],
         "fr": [
+          "Nouveau : Plusieurs rappels. Saisis un rappel par ligne et Day crée une liste temporaire, affichée comme un seul élément dans le calendrier et supprimée dès que tout est coché. Elle se trouve dans Nouveau rappel et dans Ajout rapide.",
           "Les changements d’un autre appareil apparaissent plus vite : en revenant dans Day, il demande à vos comptes de se synchroniser et relit les changements.",
           "Un réglage remis à sa valeur par défaut le reste désormais aussi sur vos autres appareils.",
           "Les photos en attente d’iCloud sont renvoyées automatiquement après un problème de connexion.",
@@ -41,6 +45,7 @@
           "iPad : les fenêtres contextuelles occupent plus de place à l’écran."
         ],
         "it": [
+          "Novità: Più promemoria. Scrivi un promemoria per riga e Day crea un elenco temporaneo, mostrato come un solo elemento nel calendario e rimosso quando tutto è spuntato. Lo trovi in Nuovo promemoria e in Aggiunta rapida.",
           "Le modifiche da un altro dispositivo compaiono prima: quando torni in Day, chiede agli account di sincronizzarsi e rilegge le modifiche.",
           "Un’impostazione riportata al valore predefinito ora resta tale anche sugli altri dispositivi.",
           "Le foto in attesa di iCloud vengono inviate di nuovo in automatico dopo un problema di connessione.",
@@ -49,6 +54,7 @@
           "iPad: le finestre a comparsa usano più spazio dello schermo."
         ],
         "ja": [
+          "新機能：まとめてリマインダー。1行に1件ずつ入力すると、Day が一時的なリストを作り、カレンダーでは1つの項目として表示し、すべて完了すると自動で削除します。「新規リマインダー」とクイック追加から使えます。",
           "ほかのデバイスでの変更が早く反映されます。Day に戻ると、アカウントに同期を依頼して変更を読み直します。",
           "初期値に戻した設定が、ほかのデバイスでも初期値のままになります。",
           "iCloud を待っている写真は、接続の問題のあとに自動で再送されます。",
@@ -57,6 +63,7 @@
           "iPad：ポップアップウィンドウが画面をより広く使います。"
         ],
         "ko": [
+          "새 기능: 리마인더 한꺼번에. 한 줄에 하나씩 입력하면 Day가 임시 목록을 만들어 캘린더에 하나의 항목으로 보여 주고, 모두 완료하면 자동으로 삭제합니다. 새 리마인더와 빠른 추가에서 사용할 수 있어요.",
           "다른 기기에서 한 변경이 더 빨리 나타나요. Day로 돌아오면 계정에 동기화를 요청하고 변경 사항을 다시 읽어요.",
           "기본값으로 되돌린 설정이 다른 기기에서도 그대로 유지돼요.",
           "iCloud를 기다리는 사진은 연결 문제 후 자동으로 다시 전송돼요.",
@@ -65,6 +72,7 @@
           "iPad: 팝업 창이 화면을 더 넓게 써요."
         ],
         "pt-BR": [
+          "Novo: Vários lembretes. Escreva um lembrete por linha e o Day cria uma lista temporária, mostrada como um único elemento no calendário e removida quando tudo estiver concluído. Está em Novo lembrete e em Adição rápida.",
           "As mudanças de outro dispositivo aparecem mais rápido: ao voltar ao Day, ele pede às suas contas que sincronizem e lê as mudanças de novo.",
           "Um ajuste que você volta ao padrão agora continua assim nos seus outros dispositivos.",
           "Fotos à espera do iCloud são enviadas de novo automaticamente após um problema de conexão.",
@@ -73,6 +81,7 @@
           "iPad: as janelas pop-up usam mais espaço da tela."
         ],
         "zh-Hans": [
+          "新增：批量提醒事项。每行输入一条，Day 会创建一个临时列表，在日历中显示为一个元素，全部完成后自动删除。可在“新建提醒事项”和快速添加中找到。",
           "其他设备上的更改更快出现：回到 Day 时，会请求账户同步并重新读取更改。",
           "恢复为默认值的设置，现在在你的其他设备上也会保持默认。",
           "等待上传到 iCloud 的照片会在连接问题后自动重新发送。",
@@ -81,6 +90,7 @@
           "iPad：弹出窗口占用更多屏幕空间。"
         ],
         "zh-Hant": [
+          "新增：批次提醒事項。每行輸入一則，Day 會建立一個暫時清單，在行事曆中顯示為一個元素，全部完成後自動刪除。可在「新增提醒事項」與快速新增中找到。",
           "其他裝置上的更改更快出現：回到 Day 時，會請求帳號同步並重新讀取更改。",
           "恢復為預設值的設定，現在在你的其他裝置上也會保持預設。",
           "等待上傳到 iCloud 的照片會在連線問題後自動重新傳送。",
@@ -223,13 +233,14 @@
       }
     },
     {
-      "id": "mac-2.2.9",
-      "version": "2.2.9",
+      "id": "mac-2.3.0",
+      "version": "2.3.0",
       "platforms": [
         "mac"
       ],
       "features": {
         "en": [
+          "New: Bulk Reminders. Type one reminder per line and Day makes a temporary list, shown as one element in the calendar and removed once everything is ticked off. Find it in New Reminder and in Quick Add.",
           "Changes from another device show up sooner: coming back to Day asks your accounts to sync and reads changes again. On the Mac it also happens every five minutes.",
           "A setting you put back to its default now stays that way on your other devices too.",
           "Photos waiting for iCloud are sent again automatically after a connection problem.",
@@ -240,6 +251,7 @@
           "Reminders appear as soon as you return to Day after allowing access in System Settings, without a restart."
         ],
         "de": [
+          "Neu: Mehrere Erinnerungen. Schreibe eine Erinnerung pro Zeile, und Day legt eine temporäre Liste an, die im Kalender als ein Element erscheint und verschwindet, sobald alles abgehakt ist. Du findest sie unter „Neue Erinnerung“ und in der Schnelleingabe.",
           "Änderungen von einem anderen Gerät erscheinen schneller: Kehrst du zu Day zurück, bittet es deine Konten um einen Abgleich und liest Änderungen neu ein. Auf dem Mac geschieht das auch alle fünf Minuten.",
           "Eine Einstellung, die du auf ihren Standardwert zurücksetzt, bleibt auch auf deinen anderen Geräten zurückgesetzt.",
           "Fotos, die auf iCloud warten, werden bei fehlender Verbindung automatisch erneut gesendet.",
@@ -250,6 +262,7 @@
           "Erinnerungen erscheinen jetzt, sobald du nach dem Erlauben des Zugriffs in den Systemeinstellungen zu Day zurückkehrst – ohne Neustart."
         ],
         "es": [
+          "Novedad: Varios recordatorios. Escribe un recordatorio por línea y Day crea una lista temporal que se muestra como un solo elemento en el calendario y se elimina cuando todo está marcado. Está en Nuevo recordatorio y en Añadir rápido.",
           "Los cambios de otro dispositivo aparecen antes: al volver a Day, pide a tus cuentas que se sincronicen y vuelve a leer los cambios. En el Mac también ocurre cada cinco minutos.",
           "Un ajuste que restableces a su valor predeterminado ahora también se queda así en tus otros dispositivos.",
           "Las fotos que esperan a iCloud se vuelven a enviar solas tras un fallo de conexión.",
@@ -260,6 +273,7 @@
           "Los recordatorios aparecen en cuanto vuelves a Day tras permitir el acceso en Ajustes del Sistema, sin reiniciar."
         ],
         "fr": [
+          "Nouveau : Plusieurs rappels. Saisis un rappel par ligne et Day crée une liste temporaire, affichée comme un seul élément dans le calendrier et supprimée dès que tout est coché. Elle se trouve dans Nouveau rappel et dans Ajout rapide.",
           "Les changements d’un autre appareil apparaissent plus vite : en revenant dans Day, il demande à vos comptes de se synchroniser et relit les changements. Sur le Mac, cela se fait aussi toutes les cinq minutes.",
           "Un réglage remis à sa valeur par défaut le reste désormais aussi sur vos autres appareils.",
           "Les photos en attente d’iCloud sont renvoyées automatiquement après un problème de connexion.",
@@ -270,6 +284,7 @@
           "Les rappels apparaissent dès que vous revenez dans Day après avoir autorisé l’accès dans Réglages Système, sans redémarrer."
         ],
         "it": [
+          "Novità: Più promemoria. Scrivi un promemoria per riga e Day crea un elenco temporaneo, mostrato come un solo elemento nel calendario e rimosso quando tutto è spuntato. Lo trovi in Nuovo promemoria e in Aggiunta rapida.",
           "Le modifiche da un altro dispositivo compaiono prima: quando torni in Day, chiede agli account di sincronizzarsi e rilegge le modifiche. Sul Mac succede anche ogni cinque minuti.",
           "Un’impostazione riportata al valore predefinito ora resta tale anche sugli altri dispositivi.",
           "Le foto in attesa di iCloud vengono inviate di nuovo in automatico dopo un problema di connessione.",
@@ -280,6 +295,7 @@
           "I promemoria compaiono appena torni in Day dopo aver consentito l’accesso in Impostazioni di Sistema, senza riavviare."
         ],
         "ja": [
+          "新機能：まとめてリマインダー。1行に1件ずつ入力すると、Day が一時的なリストを作り、カレンダーでは1つの項目として表示し、すべて完了すると自動で削除します。「新規リマインダー」とクイック追加から使えます。",
           "ほかのデバイスでの変更が早く反映されます。Day に戻ると、アカウントに同期を依頼して変更を読み直します。 Mac では5分ごとにも行います。",
           "初期値に戻した設定が、ほかのデバイスでも初期値のままになります。",
           "iCloud を待っている写真は、接続の問題のあとに自動で再送されます。",
@@ -290,6 +306,7 @@
           "システム設定でアクセスを許可して Day に戻ると、再起動なしでリマインダーが表示されます。"
         ],
         "ko": [
+          "새 기능: 리마인더 한꺼번에. 한 줄에 하나씩 입력하면 Day가 임시 목록을 만들어 캘린더에 하나의 항목으로 보여 주고, 모두 완료하면 자동으로 삭제합니다. 새 리마인더와 빠른 추가에서 사용할 수 있어요.",
           "다른 기기에서 한 변경이 더 빨리 나타나요. Day로 돌아오면 계정에 동기화를 요청하고 변경 사항을 다시 읽어요. Mac에서는 5분마다도 해요.",
           "기본값으로 되돌린 설정이 다른 기기에서도 그대로 유지돼요.",
           "iCloud를 기다리는 사진은 연결 문제 후 자동으로 다시 전송돼요.",
@@ -300,6 +317,7 @@
           "시스템 설정에서 접근을 허용한 뒤 Day로 돌아오면 다시 시작하지 않아도 미리 알림이 나타나요."
         ],
         "pt-BR": [
+          "Novo: Vários lembretes. Escreva um lembrete por linha e o Day cria uma lista temporária, mostrada como um único elemento no calendário e removida quando tudo estiver concluído. Está em Novo lembrete e em Adição rápida.",
           "As mudanças de outro dispositivo aparecem mais rápido: ao voltar ao Day, ele pede às suas contas que sincronizem e lê as mudanças de novo. No Mac, isso também acontece a cada cinco minutos.",
           "Um ajuste que você volta ao padrão agora continua assim nos seus outros dispositivos.",
           "Fotos à espera do iCloud são enviadas de novo automaticamente após um problema de conexão.",
@@ -310,6 +328,7 @@
           "Os lembretes aparecem assim que você volta ao Day após permitir o acesso nos Ajustes do Sistema, sem reiniciar."
         ],
         "zh-Hans": [
+          "新增：批量提醒事项。每行输入一条，Day 会创建一个临时列表，在日历中显示为一个元素，全部完成后自动删除。可在“新建提醒事项”和快速添加中找到。",
           "其他设备上的更改更快出现：回到 Day 时，会请求账户同步并重新读取更改。 Mac 上每五分钟也会这样做。",
           "恢复为默认值的设置，现在在你的其他设备上也会保持默认。",
           "等待上传到 iCloud 的照片会在连接问题后自动重新发送。",
@@ -320,6 +339,7 @@
           "在“系统设置”中允许访问后，回到 Day 时提醒事项会立即出现，无需重启。"
         ],
         "zh-Hant": [
+          "新增：批次提醒事項。每行輸入一則，Day 會建立一個暫時清單，在行事曆中顯示為一個元素，全部完成後自動刪除。可在「新增提醒事項」與快速新增中找到。",
           "其他裝置上的更改更快出現：回到 Day 時，會請求帳號同步並重新讀取更改。 Mac 上每五分鐘也會這樣做。",
           "恢復為預設值的設定，現在在你的其他裝置上也會保持預設。",
           "等待上傳到 iCloud 的照片會在連線問題後自動重新傳送。",
