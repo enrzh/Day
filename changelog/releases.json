@@ -11,52 +11,82 @@
         "en": [
           "Changes from another device show up sooner: coming back to Day asks your accounts to sync and reads changes again.",
           "A setting you put back to its default now stays that way on your other devices too.",
-          "Photos waiting for iCloud are sent again automatically after a connection problem."
+          "Photos waiting for iCloud are sent again automatically after a connection problem.",
+          "The Up Next widget shows an overdue reminder as its big card when nothing else is coming up.",
+          "Day view: more than three all-day items and overdue reminders become one row that opens the full list.",
+          "iPad: pop-up windows use more of the screen."
         ],
         "de": [
           "Änderungen von einem anderen Gerät erscheinen schneller: Kehrst du zu Day zurück, bittet es deine Konten um einen Abgleich und liest Änderungen neu ein.",
           "Eine Einstellung, die du auf ihren Standardwert zurücksetzt, bleibt auch auf deinen anderen Geräten zurückgesetzt.",
-          "Fotos, die auf iCloud warten, werden bei fehlender Verbindung automatisch erneut gesendet."
+          "Fotos, die auf iCloud warten, werden bei fehlender Verbindung automatisch erneut gesendet.",
+          "Das Widget „Als Nächstes“ zeigt ein überfälliges Erinnerung als große Karte, wenn sonst nichts ansteht.",
+          "Tagesansicht: Mehr als drei ganztägige Einträge und überfällige Erinnerungen werden zu einer Zeile, die die ganze Liste öffnet.",
+          "iPad: Pop-up-Fenster nutzen mehr vom Bildschirm."
         ],
         "es": [
           "Los cambios de otro dispositivo aparecen antes: al volver a Day, pide a tus cuentas que se sincronicen y vuelve a leer los cambios.",
           "Un ajuste que restableces a su valor predeterminado ahora también se queda así en tus otros dispositivos.",
-          "Las fotos que esperan a iCloud se vuelven a enviar solas tras un fallo de conexión."
+          "Las fotos que esperan a iCloud se vuelven a enviar solas tras un fallo de conexión.",
+          "El widget «A continuación» muestra un recordatorio vencido como tarjeta grande cuando no hay nada más próximo.",
+          "Vista de día: más de tres elementos de todo el día y recordatorios vencidos se agrupan en una fila que abre la lista completa.",
+          "iPad: las ventanas emergentes aprovechan más la pantalla."
         ],
         "fr": [
           "Les changements d’un autre appareil apparaissent plus vite : en revenant dans Day, il demande à vos comptes de se synchroniser et relit les changements.",
           "Un réglage remis à sa valeur par défaut le reste désormais aussi sur vos autres appareils.",
-          "Les photos en attente d’iCloud sont renvoyées automatiquement après un problème de connexion."
+          "Les photos en attente d’iCloud sont renvoyées automatiquement après un problème de connexion.",
+          "Le widget « À suivre » affiche un rappel en retard en grande carte quand rien d’autre n’est prévu.",
+          "Vue du jour : au-delà de trois éléments sur la journée et rappels en retard, ils forment une seule ligne qui ouvre la liste complète.",
+          "iPad : les fenêtres contextuelles occupent plus de place à l’écran."
         ],
         "it": [
           "Le modifiche da un altro dispositivo compaiono prima: quando torni in Day, chiede agli account di sincronizzarsi e rilegge le modifiche.",
           "Un’impostazione riportata al valore predefinito ora resta tale anche sugli altri dispositivi.",
-          "Le foto in attesa di iCloud vengono inviate di nuovo in automatico dopo un problema di connessione."
+          "Le foto in attesa di iCloud vengono inviate di nuovo in automatico dopo un problema di connessione.",
+          "Il widget «Prossimi» mostra un promemoria scaduto come scheda grande quando non c’è altro in arrivo.",
+          "Vista giorno: oltre tre elementi per tutto il giorno e promemoria scaduti diventano una sola riga che apre l’elenco completo.",
+          "iPad: le finestre a comparsa usano più spazio dello schermo."
         ],
         "ja": [
           "ほかのデバイスでの変更が早く反映されます。Day に戻ると、アカウントに同期を依頼して変更を読み直します。",
           "初期値に戻した設定が、ほかのデバイスでも初期値のままになります。",
-          "iCloud を待っている写真は、接続の問題のあとに自動で再送されます。"
+          "iCloud を待っている写真は、接続の問題のあとに自動で再送されます。",
+          "次の予定のウィジェットは、ほかに予定がないとき、期限切れのリマインダーを大きなカードで表示します。",
+          "日表示：終日の項目と期限切れのリマインダーが3件を超えると、1行にまとまり、タップで一覧が開きます。",
+          "iPad：ポップアップウィンドウが画面をより広く使います。"
         ],
         "ko": [
           "다른 기기에서 한 변경이 더 빨리 나타나요. Day로 돌아오면 계정에 동기화를 요청하고 변경 사항을 다시 읽어요.",
           "기본값으로 되돌린 설정이 다른 기기에서도 그대로 유지돼요.",
-          "iCloud를 기다리는 사진은 연결 문제 후 자동으로 다시 전송돼요."
+          "iCloud를 기다리는 사진은 연결 문제 후 자동으로 다시 전송돼요.",
+          "다음 일정 위젯은 다른 일정이 없을 때 기한이 지난 미리 알림을 큰 카드로 보여줘요.",
+          "일간 보기: 하루 종일 항목과 기한이 지난 미리 알림이 세 개를 넘으면 한 줄로 묶이고, 누르면 전체 목록이 열려요.",
+          "iPad: 팝업 창이 화면을 더 넓게 써요."
         ],
         "pt-BR": [
           "As mudanças de outro dispositivo aparecem mais rápido: ao voltar ao Day, ele pede às suas contas que sincronizem e lê as mudanças de novo.",
           "Um ajuste que você volta ao padrão agora continua assim nos seus outros dispositivos.",
-          "Fotos à espera do iCloud são enviadas de novo automaticamente após um problema de conexão."
+          "Fotos à espera do iCloud são enviadas de novo automaticamente após um problema de conexão.",
+          "O widget «A seguir» mostra um lembrete vencido como cartão grande quando não há mais nada por vir.",
+          "Visão do dia: mais de três itens de dia inteiro e lembretes vencidos viram uma só linha que abre a lista completa.",
+          "iPad: as janelas pop-up usam mais espaço da tela."
         ],
         "zh-Hans": [
           "其他设备上的更改更快出现：回到 Day 时，会请求账户同步并重新读取更改。",
           "恢复为默认值的设置，现在在你的其他设备上也会保持默认。",
-          "等待上传到 iCloud 的照片会在连接问题后自动重新发送。"
+          "等待上传到 iCloud 的照片会在连接问题后自动重新发送。",
+          "“接下来”小组件在没有其他安排时，会把逾期的提醒事项显示为大卡片。",
+          "日视图：超过三个全天项目和逾期提醒事项时，会合并为一行，点按即可打开完整列表。",
+          "iPad：弹出窗口占用更多屏幕空间。"
         ],
         "zh-Hant": [
           "其他裝置上的更改更快出現：回到 Day 時，會請求帳號同步並重新讀取更改。",
           "恢復為預設值的設定，現在在你的其他裝置上也會保持預設。",
-          "等待上傳到 iCloud 的照片會在連線問題後自動重新傳送。"
+          "等待上傳到 iCloud 的照片會在連線問題後自動重新傳送。",
+          "「接下來」小工具在沒有其他安排時，會把逾期的提醒事項顯示為大卡片。",
+          "日檢視：超過三個整日項目和逾期提醒事項時，會合併為一列，點一下即可開啟完整列表。",
+          "iPad：彈出視窗佔用更多螢幕空間。"
         ]
       },
       "fixes": {
@@ -203,6 +233,9 @@
           "Changes from another device show up sooner: coming back to Day asks your accounts to sync and reads changes again. On the Mac it also happens every five minutes.",
           "A setting you put back to its default now stays that way on your other devices too.",
           "Photos waiting for iCloud are sent again automatically after a connection problem.",
+          "The Up Next widget shows an overdue reminder as its big card when nothing else is coming up.",
+          "Day view: more than three all-day items and overdue reminders become one row that opens the full list.",
+          "Mac: pop-up windows open larger.",
           "Time-sensitive notifications are supported, and Settings shows how alerts stay visible until you close them.",
           "Reminders appear as soon as you return to Day after allowing access in System Settings, without a restart."
         ],
@@ -210,6 +243,9 @@
           "Änderungen von einem anderen Gerät erscheinen schneller: Kehrst du zu Day zurück, bittet es deine Konten um einen Abgleich und liest Änderungen neu ein. Auf dem Mac geschieht das auch alle fünf Minuten.",
           "Eine Einstellung, die du auf ihren Standardwert zurücksetzt, bleibt auch auf deinen anderen Geräten zurückgesetzt.",
           "Fotos, die auf iCloud warten, werden bei fehlender Verbindung automatisch erneut gesendet.",
+          "Das Widget „Als Nächstes“ zeigt ein überfälliges Erinnerung als große Karte, wenn sonst nichts ansteht.",
+          "Tagesansicht: Mehr als drei ganztägige Einträge und überfällige Erinnerungen werden zu einer Zeile, die die ganze Liste öffnet.",
+          "Mac: Pop-up-Fenster öffnen sich größer.",
           "Zeitkritische Mitteilungen werden unterstützt, und die Einstellungen zeigen, wie Hinweise sichtbar bleiben, bis du sie schließt.",
           "Erinnerungen erscheinen jetzt, sobald du nach dem Erlauben des Zugriffs in den Systemeinstellungen zu Day zurückkehrst – ohne Neustart."
         ],
@@ -217,6 +253,9 @@
           "Los cambios de otro dispositivo aparecen antes: al volver a Day, pide a tus cuentas que se sincronicen y vuelve a leer los cambios. En el Mac también ocurre cada cinco minutos.",
           "Un ajuste que restableces a su valor predeterminado ahora también se queda así en tus otros dispositivos.",
           "Las fotos que esperan a iCloud se vuelven a enviar solas tras un fallo de conexión.",
+          "El widget «A continuación» muestra un recordatorio vencido como tarjeta grande cuando no hay nada más próximo.",
+          "Vista de día: más de tres elementos de todo el día y recordatorios vencidos se agrupan en una fila que abre la lista completa.",
+          "Mac: las ventanas emergentes se abren más grandes.",
           "Se admiten las notificaciones de entrega inmediata, y los ajustes muestran cómo los avisos permanecen visibles hasta que los cierras.",
           "Los recordatorios aparecen en cuanto vuelves a Day tras permitir el acceso en Ajustes del Sistema, sin reiniciar."
         ],
@@ -224,6 +263,9 @@
           "Les changements d’un autre appareil apparaissent plus vite : en revenant dans Day, il demande à vos comptes de se synchroniser et relit les changements. Sur le Mac, cela se fait aussi toutes les cinq minutes.",
           "Un réglage remis à sa valeur par défaut le reste désormais aussi sur vos autres appareils.",
           "Les photos en attente d’iCloud sont renvoyées automatiquement après un problème de connexion.",
+          "Le widget « À suivre » affiche un rappel en retard en grande carte quand rien d’autre n’est prévu.",
+          "Vue du jour : au-delà de trois éléments sur la journée et rappels en retard, ils forment une seule ligne qui ouvre la liste complète.",
+          "Mac : les fenêtres contextuelles s’ouvrent plus grandes.",
           "Les notifications urgentes sont prises en charge, et les réglages montrent comment les alertes restent visibles jusqu’à ce que vous les fermiez.",
           "Les rappels apparaissent dès que vous revenez dans Day après avoir autorisé l’accès dans Réglages Système, sans redémarrer."
         ],
@@ -231,6 +273,9 @@
           "Le modifiche da un altro dispositivo compaiono prima: quando torni in Day, chiede agli account di sincronizzarsi e rilegge le modifiche. Sul Mac succede anche ogni cinque minuti.",
           "Un’impostazione riportata al valore predefinito ora resta tale anche sugli altri dispositivi.",
           "Le foto in attesa di iCloud vengono inviate di nuovo in automatico dopo un problema di connessione.",
+          "Il widget «Prossimi» mostra un promemoria scaduto come scheda grande quando non c’è altro in arrivo.",
+          "Vista giorno: oltre tre elementi per tutto il giorno e promemoria scaduti diventano una sola riga che apre l’elenco completo.",
+          "Mac: le finestre a comparsa si aprono più grandi.",
           "Sono supportate le notifiche urgenti, e le impostazioni mostrano come gli avvisi restano visibili finché non li chiudi.",
           "I promemoria compaiono appena torni in Day dopo aver consentito l’accesso in Impostazioni di Sistema, senza riavviare."
         ],
@@ -238,6 +283,9 @@
           "ほかのデバイスでの変更が早く反映されます。Day に戻ると、アカウントに同期を依頼して変更を読み直します。 Mac では5分ごとにも行います。",
           "初期値に戻した設定が、ほかのデバイスでも初期値のままになります。",
           "iCloud を待っている写真は、接続の問題のあとに自動で再送されます。",
+          "次の予定のウィジェットは、ほかに予定がないとき、期限切れのリマインダーを大きなカードで表示します。",
+          "日表示：終日の項目と期限切れのリマインダーが3件を超えると、1行にまとまり、タップで一覧が開きます。",
+          "Mac：ポップアップウィンドウが大きく開きます。",
           "時間依存の通知に対応し、通知を閉じるまで表示し続ける方法を設定で確認できます。",
           "システム設定でアクセスを許可して Day に戻ると、再起動なしでリマインダーが表示されます。"
         ],
@@ -245,6 +293,9 @@
           "다른 기기에서 한 변경이 더 빨리 나타나요. Day로 돌아오면 계정에 동기화를 요청하고 변경 사항을 다시 읽어요. Mac에서는 5분마다도 해요.",
           "기본값으로 되돌린 설정이 다른 기기에서도 그대로 유지돼요.",
           "iCloud를 기다리는 사진은 연결 문제 후 자동으로 다시 전송돼요.",
+          "다음 일정 위젯은 다른 일정이 없을 때 기한이 지난 미리 알림을 큰 카드로 보여줘요.",
+          "일간 보기: 하루 종일 항목과 기한이 지난 미리 알림이 세 개를 넘으면 한 줄로 묶이고, 누르면 전체 목록이 열려요.",
+          "Mac: 팝업 창이 더 크게 열려요.",
           "시간 민감 알림을 지원하고, 알림을 닫을 때까지 보이게 하는 방법을 설정에서 볼 수 있어요.",
           "시스템 설정에서 접근을 허용한 뒤 Day로 돌아오면 다시 시작하지 않아도 미리 알림이 나타나요."
         ],
@@ -252,6 +303,9 @@
           "As mudanças de outro dispositivo aparecem mais rápido: ao voltar ao Day, ele pede às suas contas que sincronizem e lê as mudanças de novo. No Mac, isso também acontece a cada cinco minutos.",
           "Um ajuste que você volta ao padrão agora continua assim nos seus outros dispositivos.",
           "Fotos à espera do iCloud são enviadas de novo automaticamente após um problema de conexão.",
+          "O widget «A seguir» mostra um lembrete vencido como cartão grande quando não há mais nada por vir.",
+          "Visão do dia: mais de três itens de dia inteiro e lembretes vencidos viram uma só linha que abre a lista completa.",
+          "Mac: as janelas pop-up abrem maiores.",
           "Há suporte para notificações de tempo urgente, e os Ajustes mostram como os alertas permanecem visíveis até você fechá-los.",
           "Os lembretes aparecem assim que você volta ao Day após permitir o acesso nos Ajustes do Sistema, sem reiniciar."
         ],
@@ -259,6 +313,9 @@
           "其他设备上的更改更快出现：回到 Day 时，会请求账户同步并重新读取更改。 Mac 上每五分钟也会这样做。",
           "恢复为默认值的设置，现在在你的其他设备上也会保持默认。",
           "等待上传到 iCloud 的照片会在连接问题后自动重新发送。",
+          "“接下来”小组件在没有其他安排时，会把逾期的提醒事项显示为大卡片。",
+          "日视图：超过三个全天项目和逾期提醒事项时，会合并为一行，点按即可打开完整列表。",
+          "Mac：弹出窗口打开时更大。",
           "支持时效性通知，设置中会显示提醒如何一直显示到你关闭为止。",
           "在“系统设置”中允许访问后，回到 Day 时提醒事项会立即出现，无需重启。"
         ],
@@ -266,6 +323,9 @@
           "其他裝置上的更改更快出現：回到 Day 時，會請求帳號同步並重新讀取更改。 Mac 上每五分鐘也會這樣做。",
           "恢復為預設值的設定，現在在你的其他裝置上也會保持預設。",
           "等待上傳到 iCloud 的照片會在連線問題後自動重新傳送。",
+          "「接下來」小工具在沒有其他安排時，會把逾期的提醒事項顯示為大卡片。",
+          "日檢視：超過三個整日項目和逾期提醒事項時，會合併為一列，點一下即可開啟完整列表。",
+          "Mac：彈出視窗開啟時更大。",
           "支援時效性通知，設定中會顯示提醒如何一直顯示到你關閉為止。",
           "在「系統設定」中允許存取後，回到 Day 時提醒事項會立即出現，無需重新啟動。"
         ]
