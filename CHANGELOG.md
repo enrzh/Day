@@ -4,6 +4,46 @@ The same notes as a page, which Day's Settings → What's New opens: <https://en
 
 What changed in each version of Day, newest first. Day comes from the [App Store](https://apps.apple.com/app/day-calendar/id6822896434), which delivers updates itself, so there is no separate update feed; these are the notes from the store's "What's New", with what each version added on top of the one before.
 
+## 2.2.9 · iPhone and iPad
+
+- Changes from another device show up sooner: coming back to Day asks your accounts to sync and reads changes again.
+- A setting you put back to its default now stays that way on your other devices too.
+- Photos waiting for iCloud are sent again automatically after a connection problem.
+
+Fixes:
+
+- Deleting or moving one date of a repeating event that has changed elsewhere no longer hits another date or the whole series.
+- A repeating reminder’s next date is no longer ticked off by accident, by an out-of-date widget or Apple Watch face or by an end-of-day rule.
+- A snoozed notification no longer arrives once the item was ticked off or deleted in Day.
+- A snoozed urgent alarm stops ringing once you tick the reminder off in Day.
+- Day asks once for permission to send notifications if you were never asked, so your alerts arrive.
+- “Mark as Done” on an old notification no longer ticks off the next date of a repeating reminder.
+- An already scheduled leave-by alert stays when the route can’t be worked out again, for example without a connection.
+- Reminders captured on the Apple Watch are kept until your iPhone can save them.
+- Up Next: ticked-off items leave the list at once, even when only one is left.
+- Photos you change during an iCloud sync are no longer lost.
+- Month: the list of events does less work while it is open.
+
+## 2.2.9 · Mac
+
+- Changes from another device show up sooner: coming back to Day asks your accounts to sync and reads changes again. On the Mac it also happens every five minutes.
+- A setting you put back to its default now stays that way on your other devices too.
+- Photos waiting for iCloud are sent again automatically after a connection problem.
+- Time-sensitive notifications are supported, and Settings shows how alerts stay visible until you close them.
+- Reminders appear as soon as you return to Day after allowing access in System Settings, without a restart.
+
+Fixes:
+
+- Deleting or moving one date of a repeating event that has changed elsewhere no longer hits another date or the whole series.
+- A repeating reminder’s next date is no longer ticked off by accident, by an out-of-date widget or by an end-of-day rule.
+- A snoozed notification no longer arrives once the item was ticked off or deleted in Day.
+- Day asks once for permission to send notifications if you were never asked, so your alerts arrive.
+- “Mark as Done” on an old notification no longer ticks off the next date of a repeating reminder.
+- An already scheduled leave-by alert stays when the route can’t be worked out again, for example without a connection.
+- Up Next: ticked-off items leave the list at once, even when only one is left.
+- Photos you change during an iCloud sync are no longer lost.
+- Month: the list of events does less work while it is open.
+
 ## 2.2.8 · iPhone and iPad
 
 - Day is much smaller to download and takes less space.

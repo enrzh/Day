@@ -1,6 +1,389 @@
 {
   "releases": [
     {
+      "id": "ios-2.2.9",
+      "version": "2.2.9",
+      "platforms": [
+        "ios",
+        "ipados"
+      ],
+      "features": {
+        "en": [
+          "Changes from another device show up sooner: coming back to Day asks your accounts to sync and reads changes again.",
+          "A setting you put back to its default now stays that way on your other devices too.",
+          "Photos waiting for iCloud are sent again automatically after a connection problem."
+        ],
+        "de": [
+          "Änderungen von einem anderen Gerät erscheinen schneller: Kehrst du zu Day zurück, bittet es deine Konten um einen Abgleich und liest Änderungen neu ein.",
+          "Eine Einstellung, die du auf ihren Standardwert zurücksetzt, bleibt auch auf deinen anderen Geräten zurückgesetzt.",
+          "Fotos, die auf iCloud warten, werden bei fehlender Verbindung automatisch erneut gesendet."
+        ],
+        "es": [
+          "Los cambios de otro dispositivo aparecen antes: al volver a Day, pide a tus cuentas que se sincronicen y vuelve a leer los cambios.",
+          "Un ajuste que restableces a su valor predeterminado ahora también se queda así en tus otros dispositivos.",
+          "Las fotos que esperan a iCloud se vuelven a enviar solas tras un fallo de conexión."
+        ],
+        "fr": [
+          "Les changements d’un autre appareil apparaissent plus vite : en revenant dans Day, il demande à vos comptes de se synchroniser et relit les changements.",
+          "Un réglage remis à sa valeur par défaut le reste désormais aussi sur vos autres appareils.",
+          "Les photos en attente d’iCloud sont renvoyées automatiquement après un problème de connexion."
+        ],
+        "it": [
+          "Le modifiche da un altro dispositivo compaiono prima: quando torni in Day, chiede agli account di sincronizzarsi e rilegge le modifiche.",
+          "Un’impostazione riportata al valore predefinito ora resta tale anche sugli altri dispositivi.",
+          "Le foto in attesa di iCloud vengono inviate di nuovo in automatico dopo un problema di connessione."
+        ],
+        "ja": [
+          "ほかのデバイスでの変更が早く反映されます。Day に戻ると、アカウントに同期を依頼して変更を読み直します。",
+          "初期値に戻した設定が、ほかのデバイスでも初期値のままになります。",
+          "iCloud を待っている写真は、接続の問題のあとに自動で再送されます。"
+        ],
+        "ko": [
+          "다른 기기에서 한 변경이 더 빨리 나타나요. Day로 돌아오면 계정에 동기화를 요청하고 변경 사항을 다시 읽어요.",
+          "기본값으로 되돌린 설정이 다른 기기에서도 그대로 유지돼요.",
+          "iCloud를 기다리는 사진은 연결 문제 후 자동으로 다시 전송돼요."
+        ],
+        "pt-BR": [
+          "As mudanças de outro dispositivo aparecem mais rápido: ao voltar ao Day, ele pede às suas contas que sincronizem e lê as mudanças de novo.",
+          "Um ajuste que você volta ao padrão agora continua assim nos seus outros dispositivos.",
+          "Fotos à espera do iCloud são enviadas de novo automaticamente após um problema de conexão."
+        ],
+        "zh-Hans": [
+          "其他设备上的更改更快出现：回到 Day 时，会请求账户同步并重新读取更改。",
+          "恢复为默认值的设置，现在在你的其他设备上也会保持默认。",
+          "等待上传到 iCloud 的照片会在连接问题后自动重新发送。"
+        ],
+        "zh-Hant": [
+          "其他裝置上的更改更快出現：回到 Day 時，會請求帳號同步並重新讀取更改。",
+          "恢復為預設值的設定，現在在你的其他裝置上也會保持預設。",
+          "等待上傳到 iCloud 的照片會在連線問題後自動重新傳送。"
+        ]
+      },
+      "fixes": {
+        "en": [
+          "Deleting or moving one date of a repeating event that has changed elsewhere no longer hits another date or the whole series.",
+          "A repeating reminder’s next date is no longer ticked off by accident, by an out-of-date widget or Apple Watch face or by an end-of-day rule.",
+          "A snoozed notification no longer arrives once the item was ticked off or deleted in Day.",
+          "A snoozed urgent alarm stops ringing once you tick the reminder off in Day.",
+          "Day asks once for permission to send notifications if you were never asked, so your alerts arrive.",
+          "“Mark as Done” on an old notification no longer ticks off the next date of a repeating reminder.",
+          "An already scheduled leave-by alert stays when the route can’t be worked out again, for example without a connection.",
+          "Reminders captured on the Apple Watch are kept until your iPhone can save them.",
+          "Up Next: ticked-off items leave the list at once, even when only one is left.",
+          "Photos you change during an iCloud sync are no longer lost.",
+          "Month: the list of events does less work while it is open."
+        ],
+        "de": [
+          "Wird ein Termin einer Serie gelöscht oder verschoben, der sich inzwischen anderswo geändert hat, trifft das nicht mehr einen anderen Termin oder die ganze Serie.",
+          "Der nächste Termin einer wiederholten Erinnerung wird nicht mehr versehentlich abgehakt – weder durch ein veraltetes Widget oder Zifferblatt der Apple Watch noch durch eine Tagesende-Regel.",
+          "Eine geschlummerte Mitteilung kommt nicht mehr, wenn der Eintrag inzwischen in Day erledigt oder gelöscht wurde.",
+          "Ein geschlummerter dringender Alarm hört auf, sobald du die Erinnerung in Day abhakst.",
+          "Day fragt einmal nach der Erlaubnis für Mitteilungen, falls du noch nie gefragt wurdest, damit deine Hinweise ankommen.",
+          "„Als erledigt markieren“ in einer alten Mitteilung hakt bei wiederholten Erinnerungen nicht mehr den nächsten Termin ab.",
+          "Ein bereits geplanter Hinweis zum Aufbrechen bleibt jetzt bestehen, wenn sich die Route nicht neu berechnen lässt, etwa ohne Verbindung.",
+          "Auf der Apple Watch erfasste Erinnerungen bleiben erhalten, bis dein iPhone sie sichern kann.",
+          "Als Nächstes: Abgehaktes verschwindet sofort aus der Liste, auch wenn nur noch ein Eintrag übrig ist.",
+          "Fotos, die du während des iCloud-Abgleichs änderst, gehen nicht mehr verloren.",
+          "Monat: Die Terminliste tut weniger, während sie offen ist."
+        ],
+        "es": [
+          "Borrar o mover una fecha de un evento repetido que ha cambiado en otro sitio ya no afecta a otra fecha ni a toda la serie.",
+          "La siguiente fecha de un recordatorio repetido ya no se marca por error, ni por un widget o una esfera de Apple Watch desactualizados ni por una regla de fin de día.",
+          "Una notificación pospuesta ya no llega si el elemento se completó o se borró en Day.",
+          "Una alarma urgente pospuesta deja de sonar en cuanto marcas el recordatorio en Day.",
+          "Day pide una vez permiso para las notificaciones si nunca te lo han preguntado, para que lleguen tus avisos.",
+          "«Marcar como hecho» en una notificación antigua ya no completa la siguiente fecha de un recordatorio repetido.",
+          "Un aviso de salida ya programado se mantiene si la ruta no se puede recalcular, por ejemplo sin conexión.",
+          "Los recordatorios creados en el Apple Watch se conservan hasta que tu iPhone pueda guardarlos.",
+          "A continuación: lo marcado sale al instante de la lista, aunque solo quede un elemento.",
+          "Las fotos que cambias durante una sincronización de iCloud ya no se pierden.",
+          "Mes: la lista de eventos trabaja menos mientras está abierta."
+        ],
+        "fr": [
+          "Supprimer ou déplacer une occurrence d’un événement récurrent modifiée entre-temps ailleurs n’atteint plus une autre occurrence ni toute la série.",
+          "La prochaine occurrence d’un rappel récurrent n’est plus cochée par erreur, ni par un widget ou un cadran Apple Watch périmé ni par une règle de fin de journée.",
+          "Une notification reportée n’arrive plus si l’élément a été coché ou supprimé dans Day.",
+          "Une alarme urgente reportée cesse de sonner dès que vous cochez le rappel dans Day.",
+          "Day demande une fois l’autorisation d’envoyer des notifications si on ne vous l’a jamais demandée, pour que vos alertes arrivent.",
+          "« Marquer comme fait » dans une ancienne notification ne coche plus l’occurrence suivante d’un rappel récurrent.",
+          "Une alerte de départ déjà programmée reste en place si l’itinéraire ne peut pas être recalculé, par exemple sans connexion.",
+          "Les rappels créés sur l’Apple Watch sont conservés jusqu’à ce que votre iPhone puisse les enregistrer.",
+          "À suivre : ce qui est coché quitte aussitôt la liste, même s’il n’en reste qu’un.",
+          "Les photos que vous modifiez pendant une synchronisation iCloud ne sont plus perdues.",
+          "Mois : la liste des événements en fait moins tant qu’elle est ouverte."
+        ],
+        "it": [
+          "Eliminare o spostare una data di un evento ripetuto che nel frattempo è cambiato altrove non colpisce più un’altra data né l’intera serie.",
+          "La data successiva di un promemoria ripetuto non viene più spuntata per errore, né da un widget o un quadrante di Apple Watch non aggiornati né da una regola di fine giornata.",
+          "Una notifica posticipata non arriva più se l’elemento è stato completato o eliminato in Day.",
+          "Una sveglia urgente posticipata smette di suonare appena spunti il promemoria in Day.",
+          "Day chiede una volta il permesso per le notifiche se non ti è mai stato chiesto, così gli avvisi arrivano.",
+          "«Segna come completato» in una vecchia notifica non spunta più la data successiva di un promemoria ripetuto.",
+          "Un avviso di partenza già programmato resta se il percorso non può essere ricalcolato, ad esempio senza connessione.",
+          "I promemoria creati su Apple Watch vengono conservati finché l’iPhone non può salvarli.",
+          "Prossimi: ciò che spunti esce subito dalla lista, anche se ne resta uno solo.",
+          "Le foto che modifichi durante una sincronizzazione iCloud non vanno più perse.",
+          "Mese: la lista degli eventi lavora meno mentre è aperta."
+        ],
+        "ja": [
+          "別の場所で変更された繰り返しイベントの1回分を削除・移動しても、ほかの回やシリーズ全体には影響しなくなりました。",
+          "繰り返しリマインダーの次の回が、古いウィジェットや Apple Watch の文字盤や1日の終わりのルールで誤って完了にならなくなりました。",
+          "スヌーズした通知は、項目が Day で完了または削除されていれば届かなくなりました。",
+          "スヌーズした緊急アラームは、Day でリマインダーを完了すると鳴り止みます。",
+          "通知の許可をまだ求められていない場合、Day が一度だけ許可をたずねるので、アラートが届きます。",
+          "古い通知の「完了にする」で、繰り返しリマインダーの次の回が完了にならなくなりました。",
+          "すでに設定された出発のお知らせは、接続がないなどでルートを再計算できなくても残ります。",
+          "Apple Watch で作成したリマインダーは、iPhone が保存できるまで保持されます。",
+          "次の予定：完了にした項目は、1件しか残っていなくてもすぐに一覧から消えます。",
+          "iCloud の同期中に変更した写真が失われなくなりました。",
+          "月：イベント一覧は、開いている間の処理が減りました。"
+        ],
+        "ko": [
+          "다른 곳에서 바뀐 반복 일정의 한 회차를 삭제하거나 옮겨도 다른 회차나 전체 시리즈에는 영향을 주지 않아요.",
+          "반복 미리 알림의 다음 회차가 오래된 위젯이나 Apple Watch 페이스나 하루 끝 규칙으로 실수로 완료되지 않아요.",
+          "다시 알림으로 미룬 알림은 항목을 Day에서 완료하거나 삭제했다면 더는 오지 않아요.",
+          "다시 알림으로 미룬 긴급 알람은 Day에서 미리 알림을 완료하면 울리지 않아요.",
+          "알림 허용을 한 번도 묻지 않았다면 Day가 한 번 물어봐서 알림이 도착하게 해요.",
+          "오래된 알림의 ‘완료로 표시’가 반복 미리 알림의 다음 회차를 완료하지 않아요.",
+          "이미 예약된 출발 알림은 연결이 없는 등 경로를 다시 계산할 수 없어도 그대로 유지돼요.",
+          "Apple Watch에서 만든 미리 알림은 iPhone이 저장할 수 있을 때까지 보관돼요.",
+          "다음 일정: 완료한 항목은 하나만 남아 있어도 바로 목록에서 사라져요.",
+          "iCloud 동기화 중에 바꾼 사진이 더는 사라지지 않아요.",
+          "월: 일정 목록이 열려 있는 동안 하는 작업이 줄었어요."
+        ],
+        "pt-BR": [
+          "Excluir ou mover uma data de um evento repetido que mudou em outro lugar não atinge mais outra data nem a série inteira.",
+          "A próxima data de um lembrete repetido não é mais concluída por engano, nem por um widget ou mostrador do Apple Watch desatualizado nem por uma regra de fim de dia.",
+          "Uma notificação adiada não chega mais se o item foi concluído ou excluído no Day.",
+          "Um alarme urgente adiado para de tocar assim que você conclui o lembrete no Day.",
+          "O Day pede uma vez a permissão para notificações, caso nunca tenha sido pedida, para que seus alertas cheguem.",
+          "“Marcar como concluído” em uma notificação antiga não conclui mais a próxima data de um lembrete repetido.",
+          "Um aviso de saída já agendado permanece quando a rota não pode ser recalculada, por exemplo sem conexão.",
+          "Os lembretes criados no Apple Watch são mantidos até o iPhone poder salvá-los.",
+          "A seguir: o que é concluído sai da lista na hora, mesmo quando resta só um item.",
+          "Fotos que você altera durante uma sincronização do iCloud não se perdem mais.",
+          "Mês: a lista de eventos trabalha menos enquanto está aberta."
+        ],
+        "zh-Hans": [
+          "删除或移动在别处已更改的重复日程的某一次，不再影响其他日期或整个系列。",
+          "重复提醒事项的下一次不会再被过时的小组件或 Apple Watch 表盘或日终规则误标为完成。",
+          "稍后提醒的通知在项目已于 Day 中完成或删除后不再送达。",
+          "稍后提醒的紧急闹钟在你于 Day 中完成该提醒事项后不再响起。",
+          "如果从未询问过通知权限，Day 会询问一次，让你的提醒能够送达。",
+          "旧通知中的“标记为完成”不再把重复提醒事项的下一次标为完成。",
+          "已安排的出发提醒在无法重新计算路线时（例如没有网络）会保留。",
+          "在 Apple Watch 上创建的提醒事项会保留，直到 iPhone 能够保存它们。",
+          "接下来：已勾选的项目会立即从列表消失，即使只剩一项。",
+          "在 iCloud 同步期间更改的照片不再丢失。",
+          "月视图：事件列表打开时的处理更少。"
+        ],
+        "zh-Hant": [
+          "刪除或移動在別處已更改的重複行程的某一次，不再影響其他日期或整個系列。",
+          "重複提醒事項的下一次不會再被過時的小工具或 Apple Watch 錶面或日終規則誤標為完成。",
+          "稍後提醒的通知在項目已於 Day 中完成或刪除後不再送達。",
+          "稍後提醒的緊急鬧鐘在你於 Day 中完成該提醒事項後不再響起。",
+          "如果從未詢問過通知權限，Day 會詢問一次，讓你的提醒能夠送達。",
+          "舊通知中的「標記為完成」不再把重複提醒事項的下一次標為完成。",
+          "已安排的出發提醒在無法重新計算路線時（例如沒有網路）會保留。",
+          "在 Apple Watch 上建立的提醒事項會保留，直到 iPhone 能夠儲存它們。",
+          "接下來：已勾選的項目會立即從列表消失，即使只剩一項。",
+          "在 iCloud 同步期間更改的照片不再遺失。",
+          "月檢視：事件列表開啟時的處理更少。"
+        ]
+      }
+    },
+    {
+      "id": "mac-2.2.9",
+      "version": "2.2.9",
+      "platforms": [
+        "mac"
+      ],
+      "features": {
+        "en": [
+          "Changes from another device show up sooner: coming back to Day asks your accounts to sync and reads changes again. On the Mac it also happens every five minutes.",
+          "A setting you put back to its default now stays that way on your other devices too.",
+          "Photos waiting for iCloud are sent again automatically after a connection problem.",
+          "Time-sensitive notifications are supported, and Settings shows how alerts stay visible until you close them.",
+          "Reminders appear as soon as you return to Day after allowing access in System Settings, without a restart."
+        ],
+        "de": [
+          "Änderungen von einem anderen Gerät erscheinen schneller: Kehrst du zu Day zurück, bittet es deine Konten um einen Abgleich und liest Änderungen neu ein. Auf dem Mac geschieht das auch alle fünf Minuten.",
+          "Eine Einstellung, die du auf ihren Standardwert zurücksetzt, bleibt auch auf deinen anderen Geräten zurückgesetzt.",
+          "Fotos, die auf iCloud warten, werden bei fehlender Verbindung automatisch erneut gesendet.",
+          "Zeitkritische Mitteilungen werden unterstützt, und die Einstellungen zeigen, wie Hinweise sichtbar bleiben, bis du sie schließt.",
+          "Erinnerungen erscheinen jetzt, sobald du nach dem Erlauben des Zugriffs in den Systemeinstellungen zu Day zurückkehrst – ohne Neustart."
+        ],
+        "es": [
+          "Los cambios de otro dispositivo aparecen antes: al volver a Day, pide a tus cuentas que se sincronicen y vuelve a leer los cambios. En el Mac también ocurre cada cinco minutos.",
+          "Un ajuste que restableces a su valor predeterminado ahora también se queda así en tus otros dispositivos.",
+          "Las fotos que esperan a iCloud se vuelven a enviar solas tras un fallo de conexión.",
+          "Se admiten las notificaciones de entrega inmediata, y los ajustes muestran cómo los avisos permanecen visibles hasta que los cierras.",
+          "Los recordatorios aparecen en cuanto vuelves a Day tras permitir el acceso en Ajustes del Sistema, sin reiniciar."
+        ],
+        "fr": [
+          "Les changements d’un autre appareil apparaissent plus vite : en revenant dans Day, il demande à vos comptes de se synchroniser et relit les changements. Sur le Mac, cela se fait aussi toutes les cinq minutes.",
+          "Un réglage remis à sa valeur par défaut le reste désormais aussi sur vos autres appareils.",
+          "Les photos en attente d’iCloud sont renvoyées automatiquement après un problème de connexion.",
+          "Les notifications urgentes sont prises en charge, et les réglages montrent comment les alertes restent visibles jusqu’à ce que vous les fermiez.",
+          "Les rappels apparaissent dès que vous revenez dans Day après avoir autorisé l’accès dans Réglages Système, sans redémarrer."
+        ],
+        "it": [
+          "Le modifiche da un altro dispositivo compaiono prima: quando torni in Day, chiede agli account di sincronizzarsi e rilegge le modifiche. Sul Mac succede anche ogni cinque minuti.",
+          "Un’impostazione riportata al valore predefinito ora resta tale anche sugli altri dispositivi.",
+          "Le foto in attesa di iCloud vengono inviate di nuovo in automatico dopo un problema di connessione.",
+          "Sono supportate le notifiche urgenti, e le impostazioni mostrano come gli avvisi restano visibili finché non li chiudi.",
+          "I promemoria compaiono appena torni in Day dopo aver consentito l’accesso in Impostazioni di Sistema, senza riavviare."
+        ],
+        "ja": [
+          "ほかのデバイスでの変更が早く反映されます。Day に戻ると、アカウントに同期を依頼して変更を読み直します。 Mac では5分ごとにも行います。",
+          "初期値に戻した設定が、ほかのデバイスでも初期値のままになります。",
+          "iCloud を待っている写真は、接続の問題のあとに自動で再送されます。",
+          "時間依存の通知に対応し、通知を閉じるまで表示し続ける方法を設定で確認できます。",
+          "システム設定でアクセスを許可して Day に戻ると、再起動なしでリマインダーが表示されます。"
+        ],
+        "ko": [
+          "다른 기기에서 한 변경이 더 빨리 나타나요. Day로 돌아오면 계정에 동기화를 요청하고 변경 사항을 다시 읽어요. Mac에서는 5분마다도 해요.",
+          "기본값으로 되돌린 설정이 다른 기기에서도 그대로 유지돼요.",
+          "iCloud를 기다리는 사진은 연결 문제 후 자동으로 다시 전송돼요.",
+          "시간 민감 알림을 지원하고, 알림을 닫을 때까지 보이게 하는 방법을 설정에서 볼 수 있어요.",
+          "시스템 설정에서 접근을 허용한 뒤 Day로 돌아오면 다시 시작하지 않아도 미리 알림이 나타나요."
+        ],
+        "pt-BR": [
+          "As mudanças de outro dispositivo aparecem mais rápido: ao voltar ao Day, ele pede às suas contas que sincronizem e lê as mudanças de novo. No Mac, isso também acontece a cada cinco minutos.",
+          "Um ajuste que você volta ao padrão agora continua assim nos seus outros dispositivos.",
+          "Fotos à espera do iCloud são enviadas de novo automaticamente após um problema de conexão.",
+          "Há suporte para notificações de tempo urgente, e os Ajustes mostram como os alertas permanecem visíveis até você fechá-los.",
+          "Os lembretes aparecem assim que você volta ao Day após permitir o acesso nos Ajustes do Sistema, sem reiniciar."
+        ],
+        "zh-Hans": [
+          "其他设备上的更改更快出现：回到 Day 时，会请求账户同步并重新读取更改。 Mac 上每五分钟也会这样做。",
+          "恢复为默认值的设置，现在在你的其他设备上也会保持默认。",
+          "等待上传到 iCloud 的照片会在连接问题后自动重新发送。",
+          "支持时效性通知，设置中会显示提醒如何一直显示到你关闭为止。",
+          "在“系统设置”中允许访问后，回到 Day 时提醒事项会立即出现，无需重启。"
+        ],
+        "zh-Hant": [
+          "其他裝置上的更改更快出現：回到 Day 時，會請求帳號同步並重新讀取更改。 Mac 上每五分鐘也會這樣做。",
+          "恢復為預設值的設定，現在在你的其他裝置上也會保持預設。",
+          "等待上傳到 iCloud 的照片會在連線問題後自動重新傳送。",
+          "支援時效性通知，設定中會顯示提醒如何一直顯示到你關閉為止。",
+          "在「系統設定」中允許存取後，回到 Day 時提醒事項會立即出現，無需重新啟動。"
+        ]
+      },
+      "fixes": {
+        "en": [
+          "Deleting or moving one date of a repeating event that has changed elsewhere no longer hits another date or the whole series.",
+          "A repeating reminder’s next date is no longer ticked off by accident, by an out-of-date widget or by an end-of-day rule.",
+          "A snoozed notification no longer arrives once the item was ticked off or deleted in Day.",
+          "Day asks once for permission to send notifications if you were never asked, so your alerts arrive.",
+          "“Mark as Done” on an old notification no longer ticks off the next date of a repeating reminder.",
+          "An already scheduled leave-by alert stays when the route can’t be worked out again, for example without a connection.",
+          "Up Next: ticked-off items leave the list at once, even when only one is left.",
+          "Photos you change during an iCloud sync are no longer lost.",
+          "Month: the list of events does less work while it is open."
+        ],
+        "de": [
+          "Wird ein Termin einer Serie gelöscht oder verschoben, der sich inzwischen anderswo geändert hat, trifft das nicht mehr einen anderen Termin oder die ganze Serie.",
+          "Der nächste Termin einer wiederholten Erinnerung wird nicht mehr versehentlich abgehakt – weder durch ein veraltetes Widget noch durch eine Tagesende-Regel.",
+          "Eine geschlummerte Mitteilung kommt nicht mehr, wenn der Eintrag inzwischen in Day erledigt oder gelöscht wurde.",
+          "Day fragt einmal nach der Erlaubnis für Mitteilungen, falls du noch nie gefragt wurdest, damit deine Hinweise ankommen.",
+          "„Als erledigt markieren“ in einer alten Mitteilung hakt bei wiederholten Erinnerungen nicht mehr den nächsten Termin ab.",
+          "Ein bereits geplanter Hinweis zum Aufbrechen bleibt jetzt bestehen, wenn sich die Route nicht neu berechnen lässt, etwa ohne Verbindung.",
+          "Als Nächstes: Abgehaktes verschwindet sofort aus der Liste, auch wenn nur noch ein Eintrag übrig ist.",
+          "Fotos, die du während des iCloud-Abgleichs änderst, gehen nicht mehr verloren.",
+          "Monat: Die Terminliste tut weniger, während sie offen ist."
+        ],
+        "es": [
+          "Borrar o mover una fecha de un evento repetido que ha cambiado en otro sitio ya no afecta a otra fecha ni a toda la serie.",
+          "La siguiente fecha de un recordatorio repetido ya no se marca por error, ni por un widget desactualizado ni por una regla de fin de día.",
+          "Una notificación pospuesta ya no llega si el elemento se completó o se borró en Day.",
+          "Day pide una vez permiso para las notificaciones si nunca te lo han preguntado, para que lleguen tus avisos.",
+          "«Marcar como hecho» en una notificación antigua ya no completa la siguiente fecha de un recordatorio repetido.",
+          "Un aviso de salida ya programado se mantiene si la ruta no se puede recalcular, por ejemplo sin conexión.",
+          "A continuación: lo marcado sale al instante de la lista, aunque solo quede un elemento.",
+          "Las fotos que cambias durante una sincronización de iCloud ya no se pierden.",
+          "Mes: la lista de eventos trabaja menos mientras está abierta."
+        ],
+        "fr": [
+          "Supprimer ou déplacer une occurrence d’un événement récurrent modifiée entre-temps ailleurs n’atteint plus une autre occurrence ni toute la série.",
+          "La prochaine occurrence d’un rappel récurrent n’est plus cochée par erreur, ni par un widget périmé ni par une règle de fin de journée.",
+          "Une notification reportée n’arrive plus si l’élément a été coché ou supprimé dans Day.",
+          "Day demande une fois l’autorisation d’envoyer des notifications si on ne vous l’a jamais demandée, pour que vos alertes arrivent.",
+          "« Marquer comme fait » dans une ancienne notification ne coche plus l’occurrence suivante d’un rappel récurrent.",
+          "Une alerte de départ déjà programmée reste en place si l’itinéraire ne peut pas être recalculé, par exemple sans connexion.",
+          "À suivre : ce qui est coché quitte aussitôt la liste, même s’il n’en reste qu’un.",
+          "Les photos que vous modifiez pendant une synchronisation iCloud ne sont plus perdues.",
+          "Mois : la liste des événements en fait moins tant qu’elle est ouverte."
+        ],
+        "it": [
+          "Eliminare o spostare una data di un evento ripetuto che nel frattempo è cambiato altrove non colpisce più un’altra data né l’intera serie.",
+          "La data successiva di un promemoria ripetuto non viene più spuntata per errore, né da un widget non aggiornato né da una regola di fine giornata.",
+          "Una notifica posticipata non arriva più se l’elemento è stato completato o eliminato in Day.",
+          "Day chiede una volta il permesso per le notifiche se non ti è mai stato chiesto, così gli avvisi arrivano.",
+          "«Segna come completato» in una vecchia notifica non spunta più la data successiva di un promemoria ripetuto.",
+          "Un avviso di partenza già programmato resta se il percorso non può essere ricalcolato, ad esempio senza connessione.",
+          "Prossimi: ciò che spunti esce subito dalla lista, anche se ne resta uno solo.",
+          "Le foto che modifichi durante una sincronizzazione iCloud non vanno più perse.",
+          "Mese: la lista degli eventi lavora meno mentre è aperta."
+        ],
+        "ja": [
+          "別の場所で変更された繰り返しイベントの1回分を削除・移動しても、ほかの回やシリーズ全体には影響しなくなりました。",
+          "繰り返しリマインダーの次の回が、古いウィジェットや1日の終わりのルールで誤って完了にならなくなりました。",
+          "スヌーズした通知は、項目が Day で完了または削除されていれば届かなくなりました。",
+          "通知の許可をまだ求められていない場合、Day が一度だけ許可をたずねるので、アラートが届きます。",
+          "古い通知の「完了にする」で、繰り返しリマインダーの次の回が完了にならなくなりました。",
+          "すでに設定された出発のお知らせは、接続がないなどでルートを再計算できなくても残ります。",
+          "次の予定：完了にした項目は、1件しか残っていなくてもすぐに一覧から消えます。",
+          "iCloud の同期中に変更した写真が失われなくなりました。",
+          "月：イベント一覧は、開いている間の処理が減りました。"
+        ],
+        "ko": [
+          "다른 곳에서 바뀐 반복 일정의 한 회차를 삭제하거나 옮겨도 다른 회차나 전체 시리즈에는 영향을 주지 않아요.",
+          "반복 미리 알림의 다음 회차가 오래된 위젯나 하루 끝 규칙으로 실수로 완료되지 않아요.",
+          "다시 알림으로 미룬 알림은 항목을 Day에서 완료하거나 삭제했다면 더는 오지 않아요.",
+          "알림 허용을 한 번도 묻지 않았다면 Day가 한 번 물어봐서 알림이 도착하게 해요.",
+          "오래된 알림의 ‘완료로 표시’가 반복 미리 알림의 다음 회차를 완료하지 않아요.",
+          "이미 예약된 출발 알림은 연결이 없는 등 경로를 다시 계산할 수 없어도 그대로 유지돼요.",
+          "다음 일정: 완료한 항목은 하나만 남아 있어도 바로 목록에서 사라져요.",
+          "iCloud 동기화 중에 바꾼 사진이 더는 사라지지 않아요.",
+          "월: 일정 목록이 열려 있는 동안 하는 작업이 줄었어요."
+        ],
+        "pt-BR": [
+          "Excluir ou mover uma data de um evento repetido que mudou em outro lugar não atinge mais outra data nem a série inteira.",
+          "A próxima data de um lembrete repetido não é mais concluída por engano, nem por um widget desatualizado nem por uma regra de fim de dia.",
+          "Uma notificação adiada não chega mais se o item foi concluído ou excluído no Day.",
+          "O Day pede uma vez a permissão para notificações, caso nunca tenha sido pedida, para que seus alertas cheguem.",
+          "“Marcar como concluído” em uma notificação antiga não conclui mais a próxima data de um lembrete repetido.",
+          "Um aviso de saída já agendado permanece quando a rota não pode ser recalculada, por exemplo sem conexão.",
+          "A seguir: o que é concluído sai da lista na hora, mesmo quando resta só um item.",
+          "Fotos que você altera durante uma sincronização do iCloud não se perdem mais.",
+          "Mês: a lista de eventos trabalha menos enquanto está aberta."
+        ],
+        "zh-Hans": [
+          "删除或移动在别处已更改的重复日程的某一次，不再影响其他日期或整个系列。",
+          "重复提醒事项的下一次不会再被过时的小组件或日终规则误标为完成。",
+          "稍后提醒的通知在项目已于 Day 中完成或删除后不再送达。",
+          "如果从未询问过通知权限，Day 会询问一次，让你的提醒能够送达。",
+          "旧通知中的“标记为完成”不再把重复提醒事项的下一次标为完成。",
+          "已安排的出发提醒在无法重新计算路线时（例如没有网络）会保留。",
+          "接下来：已勾选的项目会立即从列表消失，即使只剩一项。",
+          "在 iCloud 同步期间更改的照片不再丢失。",
+          "月视图：事件列表打开时的处理更少。"
+        ],
+        "zh-Hant": [
+          "刪除或移動在別處已更改的重複行程的某一次，不再影響其他日期或整個系列。",
+          "重複提醒事項的下一次不會再被過時的小工具或日終規則誤標為完成。",
+          "稍後提醒的通知在項目已於 Day 中完成或刪除後不再送達。",
+          "如果從未詢問過通知權限，Day 會詢問一次，讓你的提醒能夠送達。",
+          "舊通知中的「標記為完成」不再把重複提醒事項的下一次標為完成。",
+          "已安排的出發提醒在無法重新計算路線時（例如沒有網路）會保留。",
+          "接下來：已勾選的項目會立即從列表消失，即使只剩一項。",
+          "在 iCloud 同步期間更改的照片不再遺失。",
+          "月檢視：事件列表開啟時的處理更少。"
+        ]
+      }
+    },
+    {
       "id": "ios-2.2.8",
       "version": "2.2.8",
       "platforms": [
