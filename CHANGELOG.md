@@ -6,7 +6,7 @@ What changed in each version of Day, newest first. Day comes from the [App Store
 
 ## 2.3.1 · iPhone and iPad
 
-- iPad: A new sidebar. Favorites and Reminders are tiles with their counts, the month marks busy days with dots in your calendars’ colors, and accounts fold away (a folded one says how many of its calendars are shown).
+- iPad: a new sidebar. Favorites and Reminders are tiles with their counts, the month marks busy days with dots in your calendars’ colors, and accounts fold away (a folded one says how many of its calendars are shown).
 - iPad: a calmer top bar. Up Next, Favorites and Reminders move to the bottom, and search is a magnifying glass.
 - iPad: the sidebar’s month grows with your text size, and a keyboard’s arrow keys move the day.
 - Touch and hold a calendar in the sidebar to show only that one, or all of them again.
