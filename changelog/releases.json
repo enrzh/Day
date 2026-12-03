@@ -1,6 +1,319 @@
 {
   "releases": [
     {
+      "id": "ios-2.3.1",
+      "version": "2.3.1",
+      "platforms": [
+        "ios",
+        "ipados"
+      ],
+      "features": {
+        "en": [
+          "iPad: a new sidebar. Favorites and Reminders are tiles with their counts, the month marks busy days with dots in your calendars’ colors, and accounts fold away (a folded one says how many of its calendars are shown).",
+          "iPad: a calmer top bar. Up Next, Favorites and Reminders move to the bottom, and search is a magnifying glass.",
+          "iPad: the sidebar’s month grows with your text size, and a keyboard’s arrow keys move the day.",
+          "Touch and hold a calendar in the sidebar to show only that one, or all of them again.",
+          "A reminder whose time has passed today counts as overdue and comes first, before ones left from earlier days: in the widgets, on the Lock Screen, on Apple Watch and in Siri.",
+          "Widgets pick up changes made in Calendar, Reminders or on another device sooner."
+        ],
+        "de": [
+          "iPad: eine neue Seitenleiste. Favoriten und Erinnerungen sind Kacheln mit ihrer Anzahl, der Monat markiert belegte Tage mit Punkten in den Farben deiner Kalender, und Konten lassen sich einklappen (ein eingeklapptes zeigt, wie viele seiner Kalender eingeblendet sind).",
+          "iPad: eine ruhigere obere Leiste. „Als Nächstes“, Favoriten und Erinnerungen wandern nach unten, die Suche ist eine Lupe.",
+          "iPad: Der Monat in der Seitenleiste wächst mit deiner Textgröße, und die Pfeiltasten einer Tastatur wechseln den Tag.",
+          "Halte einen Kalender in der Seitenleiste gedrückt, um nur diesen oder wieder alle einzublenden.",
+          "Eine Erinnerung, deren Uhrzeit heute vorbei ist, gilt als überfällig und steht vorn, vor denen aus früheren Tagen: in den Widgets, auf dem Sperrbildschirm, auf der Apple Watch und bei Siri.",
+          "Widgets zeigen Änderungen aus Kalender, Erinnerungen oder von einem anderen Gerät schneller."
+        ],
+        "es": [
+          "iPad: una barra lateral nueva. Favoritos y Recordatorios son mosaicos con su número, el mes marca los días ocupados con puntos en los colores de tus calendarios y las cuentas se pueden contraer (una contraída indica cuántos de sus calendarios se muestran).",
+          "iPad: una barra superior más tranquila. A continuación, Favoritos y Recordatorios pasan abajo, y la búsqueda es una lupa.",
+          "iPad: el mes de la barra lateral crece con el tamaño del texto, y las flechas de un teclado cambian de día.",
+          "Mantén pulsado un calendario en la barra lateral para mostrar solo ese, o todos de nuevo.",
+          "Un recordatorio cuya hora ya pasó hoy cuenta como vencido y va primero, antes de los que quedan de días anteriores: en los widgets, en la pantalla bloqueada, en el Apple Watch y en Siri.",
+          "Los widgets recogen antes los cambios hechos en Calendario, Recordatorios o en otro dispositivo."
+        ],
+        "fr": [
+          "iPad : une nouvelle barre latérale. Favoris et Rappels sont des tuiles avec leur nombre, le mois marque les jours occupés par des points aux couleurs de vos calendriers, et les comptes se replient (un compte replié indique combien de ses calendriers sont affichés).",
+          "iPad : une barre du haut plus calme. À suivre, Favoris et Rappels passent en bas, et la recherche devient une loupe.",
+          "iPad : le mois de la barre latérale grandit avec la taille du texte, et les flèches d’un clavier changent de jour.",
+          "Touchez longuement un calendrier dans la barre latérale pour n’afficher que celui-ci, ou tous à nouveau.",
+          "Un rappel dont l’heure est passée aujourd’hui compte comme en retard et passe en premier, avant ceux restés des jours précédents : dans les widgets, sur l’écran verrouillé, sur l’Apple Watch et dans Siri.",
+          "Les widgets prennent en compte plus vite les changements faits dans Calendrier, Rappels ou sur un autre appareil."
+        ],
+        "it": [
+          "iPad: una nuova barra laterale. Preferiti e Promemoria sono riquadri con il loro numero, il mese segna i giorni occupati con punti nei colori dei tuoi calendari e gli account si possono comprimere (uno compresso indica quanti dei suoi calendari sono mostrati).",
+          "iPad: una barra superiore più tranquilla. Prossimo, Preferiti e Promemoria passano in basso, e la ricerca è una lente.",
+          "iPad: il mese nella barra laterale cresce con la dimensione del testo, e le frecce di una tastiera cambiano giorno.",
+          "Tieni premuto un calendario nella barra laterale per mostrare solo quello, o di nuovo tutti.",
+          "Un promemoria la cui ora è passata oggi conta come scaduto e viene per primo, prima di quelli rimasti dai giorni precedenti: nei widget, nella schermata di blocco, su Apple Watch e in Siri.",
+          "I widget recepiscono prima le modifiche fatte in Calendario, Promemoria o su un altro dispositivo."
+        ],
+        "ja": [
+          "iPad：新しいサイドバー。お気に入りとリマインダーは件数付きのタイルになり、月表示は予定のある日をカレンダーの色の点で示し、アカウントは折りたためます（折りたたむと、表示中のカレンダーの数が出ます）。",
+          "iPad：上部バーがすっきりしました。次の予定、お気に入り、リマインダーは下に移り、検索は虫めがねになりました。",
+          "iPad：サイドバーの月表示が文字サイズに合わせて大きくなり、キーボードの矢印キーで日を移動できます。",
+          "サイドバーのカレンダーを長押しすると、それだけを表示したり、すべてを表示に戻したりできます。",
+          "今日の時刻を過ぎたリマインダーは期限切れとして扱われ、前の日から残っているものより先に表示されます。ウィジェット、ロック画面、Apple Watch、Siri で同じです。",
+          "カレンダー、リマインダー、ほかのデバイスでの変更が、ウィジェットに早く反映されます。"
+        ],
+        "ko": [
+          "iPad: 새로운 사이드바. 즐겨찾기와 미리 알림은 개수가 표시되는 타일이 되고, 월에는 일정이 있는 날이 캘린더 색상의 점으로 표시되며, 계정은 접을 수 있어요(접힌 계정에는 표시 중인 캘린더 수가 나와요).",
+          "iPad: 상단 막대가 더 차분해졌어요. 다음 일정, 즐겨찾기, 미리 알림이 아래로 옮겨지고, 검색은 돋보기가 되었어요.",
+          "iPad: 사이드바의 월이 텍스트 크기에 맞춰 커지고, 키보드의 화살표 키로 날짜를 옮길 수 있어요.",
+          "사이드바에서 캘린더를 길게 누르면 그 캘린더만 보거나 다시 모두 볼 수 있어요.",
+          "오늘 시간이 지난 미리 알림은 기한 지남으로 처리되어, 이전 날에 남은 것보다 먼저 나와요. 위젯, 잠금 화면, Apple Watch, Siri 모두 같아요.",
+          "캘린더, 미리 알림 또는 다른 기기에서 한 변경이 위젯에 더 빨리 반영돼요."
+        ],
+        "pt-BR": [
+          "iPad: uma nova barra lateral. Favoritos e Lembretes são blocos com a contagem, o mês marca os dias ocupados com pontos nas cores dos seus calendários e as contas podem ser recolhidas (uma recolhida mostra quantos dos seus calendários estão visíveis).",
+          "iPad: uma barra superior mais calma. A seguir, Favoritos e Lembretes vão para baixo, e a busca é uma lupa.",
+          "iPad: o mês da barra lateral cresce com o tamanho do texto, e as setas de um teclado mudam o dia.",
+          "Toque e segure um calendário na barra lateral para mostrar só ele, ou todos de novo.",
+          "Um lembrete cujo horário já passou hoje conta como vencido e vem primeiro, antes dos que sobraram de dias anteriores: nos widgets, na Tela Bloqueada, no Apple Watch e na Siri.",
+          "Os widgets mostram antes as mudanças feitas no Calendário, nos Lembretes ou em outro dispositivo."
+        ],
+        "zh-Hans": [
+          "iPad：全新侧边栏。收藏和提醒事项变为带数量的磁贴，月份用你日历的颜色圆点标出有安排的日子，账户可以折叠（折叠后会显示其中有几个日历正在显示）。",
+          "iPad：顶部栏更简洁。即将开始、收藏和提醒事项移到底部，搜索变为放大镜。",
+          "iPad：侧边栏中的月份会随文字大小变大，键盘的方向键可以切换日期。",
+          "在侧边栏中按住某个日历，即可仅显示它，或重新显示全部。",
+          "今天已过时间的提醒事项会算作已逾期，并排在前几天遗留的提醒之前：小组件、锁定屏幕、Apple Watch 和 Siri 中都是如此。",
+          "在日历、提醒事项或其他设备上所做的更改，会更快出现在小组件中。"
+        ],
+        "zh-Hant": [
+          "iPad：全新側邊欄。收藏和提醒事項變成帶數量的磚塊，月份會以你行事曆的顏色圓點標出有安排的日子，帳號可以收合（收合後會顯示其中有幾個行事曆正在顯示）。",
+          "iPad：頂部列更簡潔。接下來、收藏和提醒事項移到底部，搜尋變成放大鏡。",
+          "iPad：側邊欄中的月份會隨文字大小變大，鍵盤的方向鍵可以切換日期。",
+          "在側邊欄中按住某個行事曆，即可只顯示它，或重新顯示全部。",
+          "今天已過時間的提醒事項會算作已逾期，並排在前幾天留下的提醒之前：小工具、鎖定畫面、Apple Watch 和 Siri 中都是如此。",
+          "在行事曆、提醒事項或其他裝置上所做的變更，會更快出現在小工具中。"
+        ]
+      },
+      "fixes": {
+        "en": [
+          "A reminder you add with + in a list gets the time the day’s other reminders share.",
+          "Siri: today’s reminders follow Day’s Reminders setting and the lists you hide, and the next event and today’s plan include subscribed calendars.",
+          "Siri on Apple Watch leaves out the calendars you hide on iPhone.",
+          "Ticking off a reminder is quicker.",
+          "All-day times are labeled the same everywhere."
+        ],
+        "de": [
+          "Eine Erinnerung, die du in einer Liste mit + hinzufügst, bekommt die Uhrzeit, die die anderen Erinnerungen des Tages teilen.",
+          "Siri: Die heutigen Erinnerungen folgen Days Einstellung für Erinnerungen und den Listen, die du ausblendest; der nächste Termin und der heutige Plan zählen abonnierte Kalender mit.",
+          "Siri auf der Apple Watch lässt die Kalender weg, die du auf dem iPhone ausblendest.",
+          "Eine Erinnerung abzuhaken geht schneller.",
+          "Ganztägige Zeiten sind überall gleich beschriftet."
+        ],
+        "es": [
+          "Un recordatorio que añades con + en una lista recibe la hora que comparten los demás recordatorios del día.",
+          "Siri: los recordatorios de hoy siguen el ajuste de Recordatorios de Day y las listas que ocultas, y el próximo evento y el plan de hoy incluyen los calendarios suscritos.",
+          "Siri en el Apple Watch deja fuera los calendarios que ocultas en el iPhone.",
+          "Marcar un recordatorio como completado es más rápido.",
+          "Las horas de todo el día se indican igual en todas partes."
+        ],
+        "fr": [
+          "Un rappel ajouté avec + dans une liste prend l’heure que partagent les autres rappels du jour.",
+          "Siri : les rappels du jour suivent le réglage Rappels de Day et les listes que vous masquez, et le prochain événement et le programme du jour incluent les calendriers abonnés.",
+          "Siri sur l’Apple Watch laisse de côté les calendriers que vous masquez sur l’iPhone.",
+          "Cocher un rappel est plus rapide.",
+          "Les horaires « journée entière » sont libellés de la même façon partout."
+        ],
+        "it": [
+          "Un promemoria aggiunto con + in un elenco prende l’ora condivisa dagli altri promemoria del giorno.",
+          "Siri: i promemoria di oggi seguono l’impostazione Promemoria di Day e gli elenchi che nascondi, e il prossimo evento e il programma di oggi includono i calendari iscritti.",
+          "Siri su Apple Watch esclude i calendari che nascondi su iPhone.",
+          "Completare un promemoria è più rapido.",
+          "Gli orari di tutto il giorno sono indicati allo stesso modo ovunque."
+        ],
+        "ja": [
+          "リストで＋から追加したリマインダーには、その日のほかのリマインダーに共通する時刻が付きます。",
+          "Siri：今日のリマインダーは Day のリマインダー設定と非表示にしたリストに従い、次の予定と今日の予定には照会カレンダーも含まれます。",
+          "Apple Watch の Siri は、iPhone で非表示にしたカレンダーを除きます。",
+          "リマインダーの完了が速くなりました。",
+          "終日の表記がどこでも同じになりました。"
+        ],
+        "ko": [
+          "목록에서 +로 추가한 미리 알림은 그날 다른 미리 알림들이 공유하는 시간을 받아요.",
+          "Siri: 오늘의 미리 알림은 Day의 미리 알림 설정과 숨긴 목록을 따르고, 다음 일정과 오늘 일정에는 구독 캘린더도 포함돼요.",
+          "Apple Watch의 Siri는 iPhone에서 숨긴 캘린더를 빼요.",
+          "미리 알림 완료가 더 빨라졌어요.",
+          "하루 종일 표기가 어디서나 같아졌어요."
+        ],
+        "pt-BR": [
+          "Um lembrete adicionado com + em uma lista recebe o horário que os outros lembretes do dia compartilham.",
+          "Siri: os lembretes de hoje seguem o ajuste de Lembretes do Day e as listas que você oculta, e o próximo evento e a agenda de hoje incluem calendários assinados.",
+          "A Siri no Apple Watch deixa de fora os calendários que você oculta no iPhone.",
+          "Concluir um lembrete ficou mais rápido.",
+          "Os horários de dia inteiro aparecem iguais em todo lugar."
+        ],
+        "zh-Hans": [
+          "在列表中用 + 添加的提醒事项，会采用当天其他提醒共同的时间。",
+          "Siri：今天的提醒事项遵循 Day 的提醒事项设置和你隐藏的列表，下一个日程和今天的安排也会包含订阅日历。",
+          "Apple Watch 上的 Siri 会略去你在 iPhone 上隐藏的日历。",
+          "完成提醒事项更快了。",
+          "全天的标注在各处保持一致。"
+        ],
+        "zh-Hant": [
+          "在列表中用 + 加入的提醒事項，會採用當天其他提醒共同的時間。",
+          "Siri：今天的提醒事項遵循 Day 的提醒事項設定和你隱藏的列表，下一個行程和今天的安排也會包含訂閱行事曆。",
+          "Apple Watch 上的 Siri 會略過你在 iPhone 上隱藏的行事曆。",
+          "完成提醒事項更快了。",
+          "整日的標示在各處保持一致。"
+        ]
+      }
+    },
+    {
+      "id": "mac-2.3.1",
+      "version": "2.3.1",
+      "platforms": [
+        "mac"
+      ],
+      "features": {
+        "en": [
+          "A new sidebar. Favorites and Reminders are tiles with their counts, the month marks busy days with dots in your calendars’ colors, and accounts fold away (a folded one says how many of its calendars are shown). Tiles and days respond to the pointer.",
+          "A calmer top bar: search is a magnifying glass, and Favorites and Reminders are in the sidebar.",
+          "The menu bar item that stays after you quit Day now shows holidays and subscribed calendars too.",
+          "Right-click a calendar in the sidebar to show only that one, or all of them again.",
+          "A reminder whose time has passed today counts as overdue and comes first, before ones left from earlier days: in the widgets, on Apple Watch and in Siri.",
+          "Widgets pick up changes made in Calendar, Reminders or on another device sooner."
+        ],
+        "de": [
+          "Eine neue Seitenleiste. Favoriten und Erinnerungen sind Kacheln mit ihrer Anzahl, der Monat markiert belegte Tage mit Punkten in den Farben deiner Kalender, und Konten lassen sich einklappen (ein eingeklapptes zeigt, wie viele seiner Kalender eingeblendet sind). Kacheln und Tage reagieren auf den Mauszeiger.",
+          "Eine ruhigere obere Leiste: Die Suche ist eine Lupe, Favoriten und Erinnerungen stehen in der Seitenleiste.",
+          "Das Symbol in der Menüleiste, das nach dem Beenden von Day bleibt, zeigt jetzt auch Feiertage und abonnierte Kalender.",
+          "Klicke mit der rechten Maustaste auf einen Kalender in der Seitenleiste, um nur diesen oder wieder alle einzublenden.",
+          "Eine Erinnerung, deren Uhrzeit heute vorbei ist, gilt als überfällig und steht vorn, vor denen aus früheren Tagen: in den Widgets, auf der Apple Watch und bei Siri.",
+          "Widgets zeigen Änderungen aus Kalender, Erinnerungen oder von einem anderen Gerät schneller."
+        ],
+        "es": [
+          "Una barra lateral nueva. Favoritos y Recordatorios son mosaicos con su número, el mes marca los días ocupados con puntos en los colores de tus calendarios y las cuentas se pueden contraer (una contraída indica cuántos de sus calendarios se muestran). Los mosaicos y los días reaccionan al puntero.",
+          "Una barra superior más tranquila: la búsqueda es una lupa, y Favoritos y Recordatorios están en la barra lateral.",
+          "El icono de la barra de menús que se queda al salir de Day ahora también muestra festivos y calendarios suscritos.",
+          "Haz clic derecho en un calendario de la barra lateral para mostrar solo ese, o todos de nuevo.",
+          "Un recordatorio cuya hora ya pasó hoy cuenta como vencido y va primero, antes de los que quedan de días anteriores: en los widgets, en el Apple Watch y en Siri.",
+          "Los widgets recogen antes los cambios hechos en Calendario, Recordatorios o en otro dispositivo."
+        ],
+        "fr": [
+          "Une nouvelle barre latérale. Favoris et Rappels sont des tuiles avec leur nombre, le mois marque les jours occupés par des points aux couleurs de vos calendriers, et les comptes se replient (un compte replié indique combien de ses calendriers sont affichés). Les tuiles et les jours réagissent au pointeur.",
+          "Une barre du haut plus calme : la recherche devient une loupe, et Favoris et Rappels sont dans la barre latérale.",
+          "L’icône de la barre des menus qui reste après avoir quitté Day affiche maintenant aussi les jours fériés et les calendriers abonnés.",
+          "Faites un clic droit sur un calendrier dans la barre latérale pour n’afficher que celui-ci, ou tous à nouveau.",
+          "Un rappel dont l’heure est passée aujourd’hui compte comme en retard et passe en premier, avant ceux restés des jours précédents : dans les widgets, sur l’Apple Watch et dans Siri.",
+          "Les widgets prennent en compte plus vite les changements faits dans Calendrier, Rappels ou sur un autre appareil."
+        ],
+        "it": [
+          "Una nuova barra laterale. Preferiti e Promemoria sono riquadri con il loro numero, il mese segna i giorni occupati con punti nei colori dei tuoi calendari e gli account si possono comprimere (uno compresso indica quanti dei suoi calendari sono mostrati). Riquadri e giorni reagiscono al puntatore.",
+          "Una barra superiore più tranquilla: la ricerca è una lente, e Preferiti e Promemoria sono nella barra laterale.",
+          "L’icona nella barra dei menu che resta dopo aver chiuso Day ora mostra anche festività e calendari iscritti.",
+          "Fai clic destro su un calendario nella barra laterale per mostrare solo quello, o di nuovo tutti.",
+          "Un promemoria la cui ora è passata oggi conta come scaduto e viene per primo, prima di quelli rimasti dai giorni precedenti: nei widget, su Apple Watch e in Siri.",
+          "I widget recepiscono prima le modifiche fatte in Calendario, Promemoria o su un altro dispositivo."
+        ],
+        "ja": [
+          "新しいサイドバー。お気に入りとリマインダーは件数付きのタイルになり、月表示は予定のある日をカレンダーの色の点で示し、アカウントは折りたためます（折りたたむと、表示中のカレンダーの数が出ます）。タイルと日付がポインタに反応します。",
+          "上部バーがすっきりしました。検索は虫めがねになり、お気に入りとリマインダーはサイドバーにあります。",
+          "Day を終了しても残るメニューバーの項目に、祝日と照会カレンダーも表示されるようになりました。",
+          "サイドバーのカレンダーを右クリックすると、それだけを表示したり、すべてを表示に戻したりできます。",
+          "今日の時刻を過ぎたリマインダーは期限切れとして扱われ、前の日から残っているものより先に表示されます。ウィジェット、Apple Watch、Siri で同じです。",
+          "カレンダー、リマインダー、ほかのデバイスでの変更が、ウィジェットに早く反映されます。"
+        ],
+        "ko": [
+          "새로운 사이드바. 즐겨찾기와 미리 알림은 개수가 표시되는 타일이 되고, 월에는 일정이 있는 날이 캘린더 색상의 점으로 표시되며, 계정은 접을 수 있어요(접힌 계정에는 표시 중인 캘린더 수가 나와요). 타일과 날짜가 포인터에 반응해요.",
+          "상단 막대가 더 차분해졌어요. 검색은 돋보기가 되고, 즐겨찾기와 미리 알림은 사이드바에 있어요.",
+          "Day를 종료해도 남는 메뉴 막대 항목에 공휴일과 구독 캘린더도 표시돼요.",
+          "사이드바에서 캘린더를 오른쪽 클릭하면 그 캘린더만 보거나 다시 모두 볼 수 있어요.",
+          "오늘 시간이 지난 미리 알림은 기한 지남으로 처리되어, 이전 날에 남은 것보다 먼저 나와요. 위젯, Apple Watch, Siri 모두 같아요.",
+          "캘린더, 미리 알림 또는 다른 기기에서 한 변경이 위젯에 더 빨리 반영돼요."
+        ],
+        "pt-BR": [
+          "Uma nova barra lateral. Favoritos e Lembretes são blocos com a contagem, o mês marca os dias ocupados com pontos nas cores dos seus calendários e as contas podem ser recolhidas (uma recolhida mostra quantos dos seus calendários estão visíveis). Blocos e dias reagem ao ponteiro.",
+          "Uma barra superior mais calma: a busca é uma lupa, e Favoritos e Lembretes ficam na barra lateral.",
+          "O ícone da barra de menus que fica depois de encerrar o Day agora também mostra feriados e calendários assinados.",
+          "Clique com o botão direito em um calendário na barra lateral para mostrar só ele, ou todos de novo.",
+          "Um lembrete cujo horário já passou hoje conta como vencido e vem primeiro, antes dos que sobraram de dias anteriores: nos widgets, no Apple Watch e na Siri.",
+          "Os widgets mostram antes as mudanças feitas no Calendário, nos Lembretes ou em outro dispositivo."
+        ],
+        "zh-Hans": [
+          "全新侧边栏。收藏和提醒事项变为带数量的磁贴，月份用你日历的颜色圆点标出有安排的日子，账户可以折叠（折叠后会显示其中有几个日历正在显示）。磁贴和日期会响应指针。",
+          "顶部栏更简洁：搜索变为放大镜，收藏和提醒事项位于侧边栏。",
+          "退出 Day 后仍保留的菜单栏项目，现在也会显示节假日和订阅日历。",
+          "在侧边栏中右键点按某个日历，即可仅显示它，或重新显示全部。",
+          "今天已过时间的提醒事项会算作已逾期，并排在前几天遗留的提醒之前：小组件、Apple Watch 和 Siri 中都是如此。",
+          "在日历、提醒事项或其他设备上所做的更改，会更快出现在小组件中。"
+        ],
+        "zh-Hant": [
+          "全新側邊欄。收藏和提醒事項變成帶數量的磚塊，月份會以你行事曆的顏色圓點標出有安排的日子，帳號可以收合（收合後會顯示其中有幾個行事曆正在顯示）。磚塊和日期會回應指標。",
+          "頂部列更簡潔：搜尋變成放大鏡，收藏和提醒事項位於側邊欄。",
+          "結束 Day 後仍保留的選單列項目，現在也會顯示假日和訂閱行事曆。",
+          "在側邊欄中按右鍵點按某個行事曆，即可只顯示它，或重新顯示全部。",
+          "今天已過時間的提醒事項會算作已逾期，並排在前幾天留下的提醒之前：小工具、Apple Watch 和 Siri 中都是如此。",
+          "在行事曆、提醒事項或其他裝置上所做的變更，會更快出現在小工具中。"
+        ]
+      },
+      "fixes": {
+        "en": [
+          "A reminder you add with + in a list gets the time the day’s other reminders share.",
+          "Siri: today’s reminders follow Day’s Reminders setting and the lists you hide, and the next event and today’s plan include subscribed calendars.",
+          "Ticking off a reminder is quicker.",
+          "All-day times are labeled the same everywhere."
+        ],
+        "de": [
+          "Eine Erinnerung, die du in einer Liste mit + hinzufügst, bekommt die Uhrzeit, die die anderen Erinnerungen des Tages teilen.",
+          "Siri: Die heutigen Erinnerungen folgen Days Einstellung für Erinnerungen und den Listen, die du ausblendest; der nächste Termin und der heutige Plan zählen abonnierte Kalender mit.",
+          "Eine Erinnerung abzuhaken geht schneller.",
+          "Ganztägige Zeiten sind überall gleich beschriftet."
+        ],
+        "es": [
+          "Un recordatorio que añades con + en una lista recibe la hora que comparten los demás recordatorios del día.",
+          "Siri: los recordatorios de hoy siguen el ajuste de Recordatorios de Day y las listas que ocultas, y el próximo evento y el plan de hoy incluyen los calendarios suscritos.",
+          "Marcar un recordatorio como completado es más rápido.",
+          "Las horas de todo el día se indican igual en todas partes."
+        ],
+        "fr": [
+          "Un rappel ajouté avec + dans une liste prend l’heure que partagent les autres rappels du jour.",
+          "Siri : les rappels du jour suivent le réglage Rappels de Day et les listes que vous masquez, et le prochain événement et le programme du jour incluent les calendriers abonnés.",
+          "Cocher un rappel est plus rapide.",
+          "Les horaires « journée entière » sont libellés de la même façon partout."
+        ],
+        "it": [
+          "Un promemoria aggiunto con + in un elenco prende l’ora condivisa dagli altri promemoria del giorno.",
+          "Siri: i promemoria di oggi seguono l’impostazione Promemoria di Day e gli elenchi che nascondi, e il prossimo evento e il programma di oggi includono i calendari iscritti.",
+          "Completare un promemoria è più rapido.",
+          "Gli orari di tutto il giorno sono indicati allo stesso modo ovunque."
+        ],
+        "ja": [
+          "リストで＋から追加したリマインダーには、その日のほかのリマインダーに共通する時刻が付きます。",
+          "Siri：今日のリマインダーは Day のリマインダー設定と非表示にしたリストに従い、次の予定と今日の予定には照会カレンダーも含まれます。",
+          "リマインダーの完了が速くなりました。",
+          "終日の表記がどこでも同じになりました。"
+        ],
+        "ko": [
+          "목록에서 +로 추가한 미리 알림은 그날 다른 미리 알림들이 공유하는 시간을 받아요.",
+          "Siri: 오늘의 미리 알림은 Day의 미리 알림 설정과 숨긴 목록을 따르고, 다음 일정과 오늘 일정에는 구독 캘린더도 포함돼요.",
+          "미리 알림 완료가 더 빨라졌어요.",
+          "하루 종일 표기가 어디서나 같아졌어요."
+        ],
+        "pt-BR": [
+          "Um lembrete adicionado com + em uma lista recebe o horário que os outros lembretes do dia compartilham.",
+          "Siri: os lembretes de hoje seguem o ajuste de Lembretes do Day e as listas que você oculta, e o próximo evento e a agenda de hoje incluem calendários assinados.",
+          "Concluir um lembrete ficou mais rápido.",
+          "Os horários de dia inteiro aparecem iguais em todo lugar."
+        ],
+        "zh-Hans": [
+          "在列表中用 + 添加的提醒事项，会采用当天其他提醒共同的时间。",
+          "Siri：今天的提醒事项遵循 Day 的提醒事项设置和你隐藏的列表，下一个日程和今天的安排也会包含订阅日历。",
+          "完成提醒事项更快了。",
+          "全天的标注在各处保持一致。"
+        ],
+        "zh-Hant": [
+          "在列表中用 + 加入的提醒事項，會採用當天其他提醒共同的時間。",
+          "Siri：今天的提醒事項遵循 Day 的提醒事項設定和你隱藏的列表，下一個行程和今天的安排也會包含訂閱行事曆。",
+          "完成提醒事項更快了。",
+          "整日的標示在各處保持一致。"
+        ]
+      }
+    },
+    {
       "id": "ios-2.3.0",
       "version": "2.3.0",
       "platforms": [

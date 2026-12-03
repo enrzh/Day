@@ -4,6 +4,39 @@ The same notes as a page, which Day's Settings → What's New opens: <https://en
 
 What changed in each version of Day, newest first. Day comes from the [App Store](https://apps.apple.com/app/day-calendar/id6822896434), which delivers updates itself, so there is no separate update feed; these are the notes from the store's "What's New", with what each version added on top of the one before.
 
+## 2.3.1 · iPhone and iPad
+
+- iPad: A new sidebar. Favorites and Reminders are tiles with their counts, the month marks busy days with dots in your calendars’ colors, and accounts fold away (a folded one says how many of its calendars are shown).
+- iPad: a calmer top bar. Up Next, Favorites and Reminders move to the bottom, and search is a magnifying glass.
+- iPad: the sidebar’s month grows with your text size, and a keyboard’s arrow keys move the day.
+- Touch and hold a calendar in the sidebar to show only that one, or all of them again.
+- A reminder whose time has passed today counts as overdue and comes first, before ones left from earlier days: in the widgets, on the Lock Screen, on Apple Watch and in Siri.
+- Widgets pick up changes made in Calendar, Reminders or on another device sooner.
+
+Fixes:
+
+- A reminder you add with + in a list gets the time the day’s other reminders share.
+- Siri: today’s reminders follow Day’s Reminders setting and the lists you hide, and the next event and today’s plan include subscribed calendars.
+- Siri on Apple Watch leaves out the calendars you hide on iPhone.
+- Ticking off a reminder is quicker.
+- All-day times are labeled the same everywhere.
+
+## 2.3.1 · Mac
+
+- A new sidebar. Favorites and Reminders are tiles with their counts, the month marks busy days with dots in your calendars’ colors, and accounts fold away (a folded one says how many of its calendars are shown). Tiles and days respond to the pointer.
+- A calmer top bar: search is a magnifying glass, and Favorites and Reminders are in the sidebar.
+- The menu bar item that stays after you quit Day now shows holidays and subscribed calendars too.
+- Right-click a calendar in the sidebar to show only that one, or all of them again.
+- A reminder whose time has passed today counts as overdue and comes first, before ones left from earlier days: in the widgets, on Apple Watch and in Siri.
+- Widgets pick up changes made in Calendar, Reminders or on another device sooner.
+
+Fixes:
+
+- A reminder you add with + in a list gets the time the day’s other reminders share.
+- Siri: today’s reminders follow Day’s Reminders setting and the lists you hide, and the next event and today’s plan include subscribed calendars.
+- Ticking off a reminder is quicker.
+- All-day times are labeled the same everywhere.
+
 ## 2.3.0 · iPhone and iPad
 
 - New: Bulk Reminders. Type one reminder per line and Day makes a temporary list, shown as one element in the calendar and removed once everything is ticked off. Find it in New Reminder and in Quick Add.
