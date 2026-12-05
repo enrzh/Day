@@ -9,6 +9,9 @@
       ],
       "features": {
         "en": [
+          "New view: Week Overview. A card for each day and one for reminders without a date, the whole week at a glance. Drag an item onto another day to move it.",
+          "New widgets: This Week, with arrows to page through the weeks, and a large Month that shows event titles in its days.",
+          "Settings › Calendar › Views: choose which views Day offers.",
           "iPad: a new sidebar. Favorites and Reminders are tiles with their counts, the month marks busy days with dots in your calendars’ colors, and accounts fold away (a folded one says how many of its calendars are shown).",
           "iPad: a calmer top bar. Up Next, Favorites and Reminders move to the bottom, and search is a magnifying glass.",
           "iPad: the sidebar’s month grows with your text size, and a keyboard’s arrow keys move the day.",
@@ -17,6 +20,9 @@
           "Widgets pick up changes made in Calendar, Reminders or on another device sooner."
         ],
         "de": [
+          "Neue Ansicht: Wochenübersicht. Eine Karte für jeden Tag und eine für Erinnerungen ohne Datum, die ganze Woche auf einen Blick. Zieh einen Eintrag auf einen anderen Tag, um ihn zu verschieben.",
+          "Neue Widgets: „Diese Woche“ mit Pfeilen zum Blättern durch die Wochen und ein großer „Monat“, der Termintitel in den Tagen zeigt.",
+          "Einstellungen › Kalender › Ansichten: Wähle, welche Ansichten Day anbietet.",
           "iPad: eine neue Seitenleiste. Favoriten und Erinnerungen sind Kacheln mit ihrer Anzahl, der Monat markiert belegte Tage mit Punkten in den Farben deiner Kalender, und Konten lassen sich einklappen (ein eingeklapptes zeigt, wie viele seiner Kalender eingeblendet sind).",
           "iPad: eine ruhigere obere Leiste. „Als Nächstes“, Favoriten und Erinnerungen wandern nach unten, die Suche ist eine Lupe.",
           "iPad: Der Monat in der Seitenleiste wächst mit deiner Textgröße, und die Pfeiltasten einer Tastatur wechseln den Tag.",
@@ -25,6 +31,9 @@
           "Widgets zeigen Änderungen aus Kalender, Erinnerungen oder von einem anderen Gerät schneller."
         ],
         "es": [
+          "Nueva vista: Resumen semanal. Una tarjeta para cada día y otra para los recordatorios sin fecha, toda la semana de un vistazo. Arrastra un elemento a otro día para moverlo.",
+          "Widgets nuevos: Esta semana, con flechas para pasar de una semana a otra, y un Mes grande que muestra los títulos de los eventos en sus días.",
+          "Ajustes › Calendario › Vistas: elige qué vistas ofrece Day.",
           "iPad: una barra lateral nueva. Favoritos y Recordatorios son mosaicos con su número, el mes marca los días ocupados con puntos en los colores de tus calendarios y las cuentas se pueden contraer (una contraída indica cuántos de sus calendarios se muestran).",
           "iPad: una barra superior más tranquila. A continuación, Favoritos y Recordatorios pasan abajo, y la búsqueda es una lupa.",
           "iPad: el mes de la barra lateral crece con el tamaño del texto, y las flechas de un teclado cambian de día.",
@@ -33,6 +42,9 @@
           "Los widgets recogen antes los cambios hechos en Calendario, Recordatorios o en otro dispositivo."
         ],
         "fr": [
+          "Nouvelle vue : Aperçu de la semaine. Une carte pour chaque jour et une pour les rappels sans date, toute la semaine d’un coup d’œil. Faites glisser un élément sur un autre jour pour le déplacer.",
+          "Nouveaux widgets : Cette semaine, avec des flèches pour passer d’une semaine à l’autre, et un grand Mois qui affiche les titres des événements dans ses jours.",
+          "Réglages › Calendrier › Vues : choisissez les vues que Day propose.",
           "iPad : une nouvelle barre latérale. Favoris et Rappels sont des tuiles avec leur nombre, le mois marque les jours occupés par des points aux couleurs de vos calendriers, et les comptes se replient (un compte replié indique combien de ses calendriers sont affichés).",
           "iPad : une barre du haut plus calme. À suivre, Favoris et Rappels passent en bas, et la recherche devient une loupe.",
           "iPad : le mois de la barre latérale grandit avec la taille du texte, et les flèches d’un clavier changent de jour.",
@@ -41,6 +53,9 @@
           "Les widgets prennent en compte plus vite les changements faits dans Calendrier, Rappels ou sur un autre appareil."
         ],
         "it": [
+          "Nuova vista: Panoramica settimanale. Una scheda per ogni giorno e una per i promemoria senza data, tutta la settimana a colpo d’occhio. Trascina un elemento su un altro giorno per spostarlo.",
+          "Nuovi widget: Questa settimana, con frecce per passare da una settimana all’altra, e un Mese grande che mostra i titoli degli eventi nei giorni.",
+          "Impostazioni › Calendario › Viste: scegli quali viste offre Day.",
           "iPad: una nuova barra laterale. Preferiti e Promemoria sono riquadri con il loro numero, il mese segna i giorni occupati con punti nei colori dei tuoi calendari e gli account si possono comprimere (uno compresso indica quanti dei suoi calendari sono mostrati).",
           "iPad: una barra superiore più tranquilla. Prossimo, Preferiti e Promemoria passano in basso, e la ricerca è una lente.",
           "iPad: il mese nella barra laterale cresce con la dimensione del testo, e le frecce di una tastiera cambiano giorno.",
@@ -49,6 +64,9 @@
           "I widget recepiscono prima le modifiche fatte in Calendario, Promemoria o su un altro dispositivo."
         ],
         "ja": [
+          "新しい表示：週の概要。1日ごとのカードと、日付なしのリマインダー用のカードで、1週間をひと目で確認できます。項目を別の日にドラッグすると移動できます。",
+          "新しいウィジェット：矢印で週を切り替えられる「今週」と、各日にイベント名を表示する大きな「月」。",
+          "設定 › カレンダー › 表示：Day で使う表示を選べます。",
           "iPad：新しいサイドバー。お気に入りとリマインダーは件数付きのタイルになり、月表示は予定のある日をカレンダーの色の点で示し、アカウントは折りたためます（折りたたむと、表示中のカレンダーの数が出ます）。",
           "iPad：上部バーがすっきりしました。次の予定、お気に入り、リマインダーは下に移り、検索は虫めがねになりました。",
           "iPad：サイドバーの月表示が文字サイズに合わせて大きくなり、キーボードの矢印キーで日を移動できます。",
@@ -57,6 +75,9 @@
           "カレンダー、リマインダー、ほかのデバイスでの変更が、ウィジェットに早く反映されます。"
         ],
         "ko": [
+          "새로운 보기: 주간 개요. 날짜별 카드와 날짜 없는 미리 알림 카드로 한 주를 한눈에 볼 수 있어요. 항목을 다른 날로 드래그하면 옮길 수 있어요.",
+          "새로운 위젯: 화살표로 주를 넘길 수 있는 ‘이번 주’, 그리고 날짜마다 이벤트 제목을 보여 주는 큰 ‘월’.",
+          "설정 › 캘린더 › 보기: Day에서 사용할 보기를 고를 수 있어요.",
           "iPad: 새로운 사이드바. 즐겨찾기와 미리 알림은 개수가 표시되는 타일이 되고, 월에는 일정이 있는 날이 캘린더 색상의 점으로 표시되며, 계정은 접을 수 있어요(접힌 계정에는 표시 중인 캘린더 수가 나와요).",
           "iPad: 상단 막대가 더 차분해졌어요. 다음 일정, 즐겨찾기, 미리 알림이 아래로 옮겨지고, 검색은 돋보기가 되었어요.",
           "iPad: 사이드바의 월이 텍스트 크기에 맞춰 커지고, 키보드의 화살표 키로 날짜를 옮길 수 있어요.",
@@ -65,6 +86,9 @@
           "캘린더, 미리 알림 또는 다른 기기에서 한 변경이 위젯에 더 빨리 반영돼요."
         ],
         "pt-BR": [
+          "Nova visualização: Visão geral da semana. Um cartão para cada dia e um para os lembretes sem data, a semana inteira de relance. Arraste um item para outro dia para movê-lo.",
+          "Novos widgets: Esta semana, com setas para passar de uma semana para outra, e um Mês grande que mostra os títulos dos eventos nos dias.",
+          "Ajustes › Calendário › Visualizações: escolha quais visualizações o Day oferece.",
           "iPad: uma nova barra lateral. Favoritos e Lembretes são blocos com a contagem, o mês marca os dias ocupados com pontos nas cores dos seus calendários e as contas podem ser recolhidas (uma recolhida mostra quantos dos seus calendários estão visíveis).",
           "iPad: uma barra superior mais calma. A seguir, Favoritos e Lembretes vão para baixo, e a busca é uma lupa.",
           "iPad: o mês da barra lateral cresce com o tamanho do texto, e as setas de um teclado mudam o dia.",
@@ -73,6 +97,9 @@
           "Os widgets mostram antes as mudanças feitas no Calendário, nos Lembretes ou em outro dispositivo."
         ],
         "zh-Hans": [
+          "新视图：周概览。每天一张卡片，另有一张放无日期的提醒事项，一周安排一目了然。把项目拖到另一天即可移动。",
+          "新小组件：“本周”可用箭头翻看前后几周；大号“月”会在每天里显示日程标题。",
+          "设置 › 日历 › 视图：选择 Day 提供哪些视图。",
           "iPad：全新侧边栏。收藏和提醒事项变为带数量的磁贴，月份用你日历的颜色圆点标出有安排的日子，账户可以折叠（折叠后会显示其中有几个日历正在显示）。",
           "iPad：顶部栏更简洁。即将开始、收藏和提醒事项移到底部，搜索变为放大镜。",
           "iPad：侧边栏中的月份会随文字大小变大，键盘的方向键可以切换日期。",
@@ -81,6 +108,9 @@
           "在日历、提醒事项或其他设备上所做的更改，会更快出现在小组件中。"
         ],
         "zh-Hant": [
+          "新檢視：週概覽。每天一張卡片，另有一張放無日期的提醒事項，一週安排一目了然。把項目拖到另一天即可移動。",
+          "新小工具：「本週」可用箭頭翻看前後幾週；大型「月」會在每天裡顯示行程標題。",
+          "設定 › 行事曆 › 檢視：選擇 Day 提供哪些檢視。",
           "iPad：全新側邊欄。收藏和提醒事項變成帶數量的磚塊，月份會以你行事曆的顏色圓點標出有安排的日子，帳號可以收合（收合後會顯示其中有幾個行事曆正在顯示）。",
           "iPad：頂部列更簡潔。接下來、收藏和提醒事項移到底部，搜尋變成放大鏡。",
           "iPad：側邊欄中的月份會隨文字大小變大，鍵盤的方向鍵可以切換日期。",
@@ -170,6 +200,9 @@
       ],
       "features": {
         "en": [
+          "New view: Week Overview. A card for each day and one for reminders without a date, the whole week at a glance. Drag an item onto another day to move it.",
+          "New widgets: This Week, with arrows to page through the weeks, and a large Month that shows event titles in its days.",
+          "Settings › Calendar › Views: choose which views Day offers.",
           "A new sidebar. Favorites and Reminders are tiles with their counts, the month marks busy days with dots in your calendars’ colors, and accounts fold away (a folded one says how many of its calendars are shown). Tiles and days respond to the pointer.",
           "A calmer top bar: search is a magnifying glass, and Favorites and Reminders are in the sidebar.",
           "The menu bar item that stays after you quit Day now shows holidays and subscribed calendars too.",
@@ -178,6 +211,9 @@
           "Widgets pick up changes made in Calendar, Reminders or on another device sooner."
         ],
         "de": [
+          "Neue Ansicht: Wochenübersicht. Eine Karte für jeden Tag und eine für Erinnerungen ohne Datum, die ganze Woche auf einen Blick. Zieh einen Eintrag auf einen anderen Tag, um ihn zu verschieben.",
+          "Neue Widgets: „Diese Woche“ mit Pfeilen zum Blättern durch die Wochen und ein großer „Monat“, der Termintitel in den Tagen zeigt.",
+          "Einstellungen › Kalender › Ansichten: Wähle, welche Ansichten Day anbietet.",
           "Eine neue Seitenleiste. Favoriten und Erinnerungen sind Kacheln mit ihrer Anzahl, der Monat markiert belegte Tage mit Punkten in den Farben deiner Kalender, und Konten lassen sich einklappen (ein eingeklapptes zeigt, wie viele seiner Kalender eingeblendet sind). Kacheln und Tage reagieren auf den Mauszeiger.",
           "Eine ruhigere obere Leiste: Die Suche ist eine Lupe, Favoriten und Erinnerungen stehen in der Seitenleiste.",
           "Das Symbol in der Menüleiste, das nach dem Beenden von Day bleibt, zeigt jetzt auch Feiertage und abonnierte Kalender.",
@@ -186,6 +222,9 @@
           "Widgets zeigen Änderungen aus Kalender, Erinnerungen oder von einem anderen Gerät schneller."
         ],
         "es": [
+          "Nueva vista: Resumen semanal. Una tarjeta para cada día y otra para los recordatorios sin fecha, toda la semana de un vistazo. Arrastra un elemento a otro día para moverlo.",
+          "Widgets nuevos: Esta semana, con flechas para pasar de una semana a otra, y un Mes grande que muestra los títulos de los eventos en sus días.",
+          "Ajustes › Calendario › Vistas: elige qué vistas ofrece Day.",
           "Una barra lateral nueva. Favoritos y Recordatorios son mosaicos con su número, el mes marca los días ocupados con puntos en los colores de tus calendarios y las cuentas se pueden contraer (una contraída indica cuántos de sus calendarios se muestran). Los mosaicos y los días reaccionan al puntero.",
           "Una barra superior más tranquila: la búsqueda es una lupa, y Favoritos y Recordatorios están en la barra lateral.",
           "El icono de la barra de menús que se queda al salir de Day ahora también muestra festivos y calendarios suscritos.",
@@ -194,6 +233,9 @@
           "Los widgets recogen antes los cambios hechos en Calendario, Recordatorios o en otro dispositivo."
         ],
         "fr": [
+          "Nouvelle vue : Aperçu de la semaine. Une carte pour chaque jour et une pour les rappels sans date, toute la semaine d’un coup d’œil. Faites glisser un élément sur un autre jour pour le déplacer.",
+          "Nouveaux widgets : Cette semaine, avec des flèches pour passer d’une semaine à l’autre, et un grand Mois qui affiche les titres des événements dans ses jours.",
+          "Réglages › Calendrier › Vues : choisissez les vues que Day propose.",
           "Une nouvelle barre latérale. Favoris et Rappels sont des tuiles avec leur nombre, le mois marque les jours occupés par des points aux couleurs de vos calendriers, et les comptes se replient (un compte replié indique combien de ses calendriers sont affichés). Les tuiles et les jours réagissent au pointeur.",
           "Une barre du haut plus calme : la recherche devient une loupe, et Favoris et Rappels sont dans la barre latérale.",
           "L’icône de la barre des menus qui reste après avoir quitté Day affiche maintenant aussi les jours fériés et les calendriers abonnés.",
@@ -202,6 +244,9 @@
           "Les widgets prennent en compte plus vite les changements faits dans Calendrier, Rappels ou sur un autre appareil."
         ],
         "it": [
+          "Nuova vista: Panoramica settimanale. Una scheda per ogni giorno e una per i promemoria senza data, tutta la settimana a colpo d’occhio. Trascina un elemento su un altro giorno per spostarlo.",
+          "Nuovi widget: Questa settimana, con frecce per passare da una settimana all’altra, e un Mese grande che mostra i titoli degli eventi nei giorni.",
+          "Impostazioni › Calendario › Viste: scegli quali viste offre Day.",
           "Una nuova barra laterale. Preferiti e Promemoria sono riquadri con il loro numero, il mese segna i giorni occupati con punti nei colori dei tuoi calendari e gli account si possono comprimere (uno compresso indica quanti dei suoi calendari sono mostrati). Riquadri e giorni reagiscono al puntatore.",
           "Una barra superiore più tranquilla: la ricerca è una lente, e Preferiti e Promemoria sono nella barra laterale.",
           "L’icona nella barra dei menu che resta dopo aver chiuso Day ora mostra anche festività e calendari iscritti.",
@@ -210,6 +255,9 @@
           "I widget recepiscono prima le modifiche fatte in Calendario, Promemoria o su un altro dispositivo."
         ],
         "ja": [
+          "新しい表示：週の概要。1日ごとのカードと、日付なしのリマインダー用のカードで、1週間をひと目で確認できます。項目を別の日にドラッグすると移動できます。",
+          "新しいウィジェット：矢印で週を切り替えられる「今週」と、各日にイベント名を表示する大きな「月」。",
+          "設定 › カレンダー › 表示：Day で使う表示を選べます。",
           "新しいサイドバー。お気に入りとリマインダーは件数付きのタイルになり、月表示は予定のある日をカレンダーの色の点で示し、アカウントは折りたためます（折りたたむと、表示中のカレンダーの数が出ます）。タイルと日付がポインタに反応します。",
           "上部バーがすっきりしました。検索は虫めがねになり、お気に入りとリマインダーはサイドバーにあります。",
           "Day を終了しても残るメニューバーの項目に、祝日と照会カレンダーも表示されるようになりました。",
@@ -218,6 +266,9 @@
           "カレンダー、リマインダー、ほかのデバイスでの変更が、ウィジェットに早く反映されます。"
         ],
         "ko": [
+          "새로운 보기: 주간 개요. 날짜별 카드와 날짜 없는 미리 알림 카드로 한 주를 한눈에 볼 수 있어요. 항목을 다른 날로 드래그하면 옮길 수 있어요.",
+          "새로운 위젯: 화살표로 주를 넘길 수 있는 ‘이번 주’, 그리고 날짜마다 이벤트 제목을 보여 주는 큰 ‘월’.",
+          "설정 › 캘린더 › 보기: Day에서 사용할 보기를 고를 수 있어요.",
           "새로운 사이드바. 즐겨찾기와 미리 알림은 개수가 표시되는 타일이 되고, 월에는 일정이 있는 날이 캘린더 색상의 점으로 표시되며, 계정은 접을 수 있어요(접힌 계정에는 표시 중인 캘린더 수가 나와요). 타일과 날짜가 포인터에 반응해요.",
           "상단 막대가 더 차분해졌어요. 검색은 돋보기가 되고, 즐겨찾기와 미리 알림은 사이드바에 있어요.",
           "Day를 종료해도 남는 메뉴 막대 항목에 공휴일과 구독 캘린더도 표시돼요.",
@@ -226,6 +277,9 @@
           "캘린더, 미리 알림 또는 다른 기기에서 한 변경이 위젯에 더 빨리 반영돼요."
         ],
         "pt-BR": [
+          "Nova visualização: Visão geral da semana. Um cartão para cada dia e um para os lembretes sem data, a semana inteira de relance. Arraste um item para outro dia para movê-lo.",
+          "Novos widgets: Esta semana, com setas para passar de uma semana para outra, e um Mês grande que mostra os títulos dos eventos nos dias.",
+          "Ajustes › Calendário › Visualizações: escolha quais visualizações o Day oferece.",
           "Uma nova barra lateral. Favoritos e Lembretes são blocos com a contagem, o mês marca os dias ocupados com pontos nas cores dos seus calendários e as contas podem ser recolhidas (uma recolhida mostra quantos dos seus calendários estão visíveis). Blocos e dias reagem ao ponteiro.",
           "Uma barra superior mais calma: a busca é uma lupa, e Favoritos e Lembretes ficam na barra lateral.",
           "O ícone da barra de menus que fica depois de encerrar o Day agora também mostra feriados e calendários assinados.",
@@ -234,6 +288,9 @@
           "Os widgets mostram antes as mudanças feitas no Calendário, nos Lembretes ou em outro dispositivo."
         ],
         "zh-Hans": [
+          "新视图：周概览。每天一张卡片，另有一张放无日期的提醒事项，一周安排一目了然。把项目拖到另一天即可移动。",
+          "新小组件：“本周”可用箭头翻看前后几周；大号“月”会在每天里显示日程标题。",
+          "设置 › 日历 › 视图：选择 Day 提供哪些视图。",
           "全新侧边栏。收藏和提醒事项变为带数量的磁贴，月份用你日历的颜色圆点标出有安排的日子，账户可以折叠（折叠后会显示其中有几个日历正在显示）。磁贴和日期会响应指针。",
           "顶部栏更简洁：搜索变为放大镜，收藏和提醒事项位于侧边栏。",
           "退出 Day 后仍保留的菜单栏项目，现在也会显示节假日和订阅日历。",
@@ -242,6 +299,9 @@
           "在日历、提醒事项或其他设备上所做的更改，会更快出现在小组件中。"
         ],
         "zh-Hant": [
+          "新檢視：週概覽。每天一張卡片，另有一張放無日期的提醒事項，一週安排一目了然。把項目拖到另一天即可移動。",
+          "新小工具：「本週」可用箭頭翻看前後幾週；大型「月」會在每天裡顯示行程標題。",
+          "設定 › 行事曆 › 檢視：選擇 Day 提供哪些檢視。",
           "全新側邊欄。收藏和提醒事項變成帶數量的磚塊，月份會以你行事曆的顏色圓點標出有安排的日子，帳號可以收合（收合後會顯示其中有幾個行事曆正在顯示）。磚塊和日期會回應指標。",
           "頂部列更簡潔：搜尋變成放大鏡，收藏和提醒事項位於側邊欄。",
           "結束 Day 後仍保留的選單列項目，現在也會顯示假日和訂閱行事曆。",
