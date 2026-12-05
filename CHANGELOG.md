@@ -6,6 +6,9 @@ What changed in each version of Day, newest first. Day comes from the [App Store
 
 ## 2.3.1 · iPhone and iPad
 
+- New view: Week Overview. A card for each day and one for reminders without a date, the whole week at a glance. Drag an item onto another day to move it.
+- New widgets: This Week, with arrows to page through the weeks, and a large Month that shows event titles in its days.
+- Settings › Calendar › Views: choose which views Day offers.
 - iPad: a new sidebar. Favorites and Reminders are tiles with their counts, the month marks busy days with dots in your calendars’ colors, and accounts fold away (a folded one says how many of its calendars are shown).
 - iPad: a calmer top bar. Up Next, Favorites and Reminders move to the bottom, and search is a magnifying glass.
 - iPad: the sidebar’s month grows with your text size, and a keyboard’s arrow keys move the day.
@@ -23,6 +26,9 @@ Fixes:
 
 ## 2.3.1 · Mac
 
+- New view: Week Overview. A card for each day and one for reminders without a date, the whole week at a glance. Drag an item onto another day to move it.
+- New widgets: This Week, with arrows to page through the weeks, and a large Month that shows event titles in its days.
+- Settings › Calendar › Views: choose which views Day offers.
 - A new sidebar. Favorites and Reminders are tiles with their counts, the month marks busy days with dots in your calendars’ colors, and accounts fold away (a folded one says how many of its calendars are shown). Tiles and days respond to the pointer.
 - A calmer top bar: search is a magnifying glass, and Favorites and Reminders are in the sidebar.
 - The menu bar item that stays after you quit Day now shows holidays and subscribed calendars too.
