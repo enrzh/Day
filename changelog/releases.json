@@ -125,70 +125,80 @@
           "Siri: today’s reminders follow Day’s Reminders setting and the lists you hide, and the next event and today’s plan include subscribed calendars.",
           "Siri on Apple Watch leaves out the calendars you hide on iPhone.",
           "Ticking off a reminder is quicker.",
-          "All-day times are labeled the same everywhere."
+          "All-day times are labeled the same everywhere.",
+          "A short event in Day or Week view is easier to tap when the hours are zoomed small."
         ],
         "de": [
           "Eine Erinnerung, die du in einer Liste mit + hinzufügst, bekommt die Uhrzeit, die die anderen Erinnerungen des Tages teilen.",
           "Siri: Die heutigen Erinnerungen folgen Days Einstellung für Erinnerungen und den Listen, die du ausblendest; der nächste Termin und der heutige Plan zählen abonnierte Kalender mit.",
           "Siri auf der Apple Watch lässt die Kalender weg, die du auf dem iPhone ausblendest.",
           "Eine Erinnerung abzuhaken geht schneller.",
-          "Ganztägige Zeiten sind überall gleich beschriftet."
+          "Ganztägige Zeiten sind überall gleich beschriftet.",
+          "Ein kurzer Termin in der Tages- oder Wochenansicht lässt sich leichter antippen, wenn die Stunden klein gezoomt sind."
         ],
         "es": [
           "Un recordatorio que añades con + en una lista recibe la hora que comparten los demás recordatorios del día.",
           "Siri: los recordatorios de hoy siguen el ajuste de Recordatorios de Day y las listas que ocultas, y el próximo evento y el plan de hoy incluyen los calendarios suscritos.",
           "Siri en el Apple Watch deja fuera los calendarios que ocultas en el iPhone.",
           "Marcar un recordatorio como completado es más rápido.",
-          "Las horas de todo el día se indican igual en todas partes."
+          "Las horas de todo el día se indican igual en todas partes.",
+          "Un evento corto en la vista de día o de semana es más fácil de tocar cuando las horas están muy reducidas."
         ],
         "fr": [
           "Un rappel ajouté avec + dans une liste prend l’heure que partagent les autres rappels du jour.",
           "Siri : les rappels du jour suivent le réglage Rappels de Day et les listes que vous masquez, et le prochain événement et le programme du jour incluent les calendriers abonnés.",
           "Siri sur l’Apple Watch laisse de côté les calendriers que vous masquez sur l’iPhone.",
           "Cocher un rappel est plus rapide.",
-          "Les horaires « journée entière » sont libellés de la même façon partout."
+          "Les horaires « journée entière » sont libellés de la même façon partout.",
+          "Un événement court en vue Jour ou Semaine est plus facile à toucher quand les heures sont très réduites."
         ],
         "it": [
           "Un promemoria aggiunto con + in un elenco prende l’ora condivisa dagli altri promemoria del giorno.",
           "Siri: i promemoria di oggi seguono l’impostazione Promemoria di Day e gli elenchi che nascondi, e il prossimo evento e il programma di oggi includono i calendari iscritti.",
           "Siri su Apple Watch esclude i calendari che nascondi su iPhone.",
           "Completare un promemoria è più rapido.",
-          "Gli orari di tutto il giorno sono indicati allo stesso modo ovunque."
+          "Gli orari di tutto il giorno sono indicati allo stesso modo ovunque.",
+          "Un evento breve nella vista Giorno o Settimana è più facile da toccare quando le ore sono molto ridotte."
         ],
         "ja": [
           "リストで＋から追加したリマインダーには、その日のほかのリマインダーに共通する時刻が付きます。",
           "Siri：今日のリマインダーは Day のリマインダー設定と非表示にしたリストに従い、次の予定と今日の予定には照会カレンダーも含まれます。",
           "Apple Watch の Siri は、iPhone で非表示にしたカレンダーを除きます。",
           "リマインダーの完了が速くなりました。",
-          "終日の表記がどこでも同じになりました。"
+          "終日の表記がどこでも同じになりました。",
+          "日表示や週表示で時間軸を小さく縮めていても、短い予定をタップしやすくなりました。"
         ],
         "ko": [
           "목록에서 +로 추가한 미리 알림은 그날 다른 미리 알림들이 공유하는 시간을 받아요.",
           "Siri: 오늘의 미리 알림은 Day의 미리 알림 설정과 숨긴 목록을 따르고, 다음 일정과 오늘 일정에는 구독 캘린더도 포함돼요.",
           "Apple Watch의 Siri는 iPhone에서 숨긴 캘린더를 빼요.",
           "미리 알림 완료가 더 빨라졌어요.",
-          "하루 종일 표기가 어디서나 같아졌어요."
+          "하루 종일 표기가 어디서나 같아졌어요.",
+          "일 보기나 주 보기에서 시간을 작게 줄여도 짧은 일정을 탭하기 쉬워졌어요."
         ],
         "pt-BR": [
           "Um lembrete adicionado com + em uma lista recebe o horário que os outros lembretes do dia compartilham.",
           "Siri: os lembretes de hoje seguem o ajuste de Lembretes do Day e as listas que você oculta, e o próximo evento e a agenda de hoje incluem calendários assinados.",
           "A Siri no Apple Watch deixa de fora os calendários que você oculta no iPhone.",
           "Concluir um lembrete ficou mais rápido.",
-          "Os horários de dia inteiro aparecem iguais em todo lugar."
+          "Os horários de dia inteiro aparecem iguais em todo lugar.",
+          "Um evento curto na visualização de dia ou de semana ficou mais fácil de tocar quando as horas estão bem reduzidas."
         ],
         "zh-Hans": [
           "在列表中用 + 添加的提醒事项，会采用当天其他提醒共同的时间。",
           "Siri：今天的提醒事项遵循 Day 的提醒事项设置和你隐藏的列表，下一个日程和今天的安排也会包含订阅日历。",
           "Apple Watch 上的 Siri 会略去你在 iPhone 上隐藏的日历。",
           "完成提醒事项更快了。",
-          "全天的标注在各处保持一致。"
+          "全天的标注在各处保持一致。",
+          "在日视图或周视图中把小时缩得很小时，短日程更容易点到了。"
         ],
         "zh-Hant": [
           "在列表中用 + 加入的提醒事項，會採用當天其他提醒共同的時間。",
           "Siri：今天的提醒事項遵循 Day 的提醒事項設定和你隱藏的列表，下一個行程和今天的安排也會包含訂閱行事曆。",
           "Apple Watch 上的 Siri 會略過你在 iPhone 上隱藏的行事曆。",
           "完成提醒事項更快了。",
-          "整日的標示在各處保持一致。"
+          "整日的標示在各處保持一致。",
+          "在日顯示或週顯示中把小時縮得很小時，短行程更容易點到了。"
         ]
       }
     },
@@ -315,61 +325,71 @@
           "A reminder you add with + in a list gets the time the day’s other reminders share.",
           "Siri: today’s reminders follow Day’s Reminders setting and the lists you hide, and the next event and today’s plan include subscribed calendars.",
           "Ticking off a reminder is quicker.",
-          "All-day times are labeled the same everywhere."
+          "All-day times are labeled the same everywhere.",
+          "A short event in Day or Week view is easier to click when the hours are zoomed small."
         ],
         "de": [
           "Eine Erinnerung, die du in einer Liste mit + hinzufügst, bekommt die Uhrzeit, die die anderen Erinnerungen des Tages teilen.",
           "Siri: Die heutigen Erinnerungen folgen Days Einstellung für Erinnerungen und den Listen, die du ausblendest; der nächste Termin und der heutige Plan zählen abonnierte Kalender mit.",
           "Eine Erinnerung abzuhaken geht schneller.",
-          "Ganztägige Zeiten sind überall gleich beschriftet."
+          "Ganztägige Zeiten sind überall gleich beschriftet.",
+          "Ein kurzer Termin in der Tages- oder Wochenansicht lässt sich leichter anklicken, wenn die Stunden klein gezoomt sind."
         ],
         "es": [
           "Un recordatorio que añades con + en una lista recibe la hora que comparten los demás recordatorios del día.",
           "Siri: los recordatorios de hoy siguen el ajuste de Recordatorios de Day y las listas que ocultas, y el próximo evento y el plan de hoy incluyen los calendarios suscritos.",
           "Marcar un recordatorio como completado es más rápido.",
-          "Las horas de todo el día se indican igual en todas partes."
+          "Las horas de todo el día se indican igual en todas partes.",
+          "Un evento corto en la vista de día o de semana es más fácil de pulsar con el puntero cuando las horas están muy reducidas."
         ],
         "fr": [
           "Un rappel ajouté avec + dans une liste prend l’heure que partagent les autres rappels du jour.",
           "Siri : les rappels du jour suivent le réglage Rappels de Day et les listes que vous masquez, et le prochain événement et le programme du jour incluent les calendriers abonnés.",
           "Cocher un rappel est plus rapide.",
-          "Les horaires « journée entière » sont libellés de la même façon partout."
+          "Les horaires « journée entière » sont libellés de la même façon partout.",
+          "Un événement court en vue Jour ou Semaine est plus facile à cliquer quand les heures sont très réduites."
         ],
         "it": [
           "Un promemoria aggiunto con + in un elenco prende l’ora condivisa dagli altri promemoria del giorno.",
           "Siri: i promemoria di oggi seguono l’impostazione Promemoria di Day e gli elenchi che nascondi, e il prossimo evento e il programma di oggi includono i calendari iscritti.",
           "Completare un promemoria è più rapido.",
-          "Gli orari di tutto il giorno sono indicati allo stesso modo ovunque."
+          "Gli orari di tutto il giorno sono indicati allo stesso modo ovunque.",
+          "Un evento breve nella vista Giorno o Settimana è più facile da cliccare quando le ore sono molto ridotte."
         ],
         "ja": [
           "リストで＋から追加したリマインダーには、その日のほかのリマインダーに共通する時刻が付きます。",
           "Siri：今日のリマインダーは Day のリマインダー設定と非表示にしたリストに従い、次の予定と今日の予定には照会カレンダーも含まれます。",
           "リマインダーの完了が速くなりました。",
-          "終日の表記がどこでも同じになりました。"
+          "終日の表記がどこでも同じになりました。",
+          "日表示や週表示で時間軸を小さく縮めていても、短い予定をクリックしやすくなりました。"
         ],
         "ko": [
           "목록에서 +로 추가한 미리 알림은 그날 다른 미리 알림들이 공유하는 시간을 받아요.",
           "Siri: 오늘의 미리 알림은 Day의 미리 알림 설정과 숨긴 목록을 따르고, 다음 일정과 오늘 일정에는 구독 캘린더도 포함돼요.",
           "미리 알림 완료가 더 빨라졌어요.",
-          "하루 종일 표기가 어디서나 같아졌어요."
+          "하루 종일 표기가 어디서나 같아졌어요.",
+          "일 보기나 주 보기에서 시간을 작게 줄여도 짧은 일정을 클릭하기 쉬워졌어요."
         ],
         "pt-BR": [
           "Um lembrete adicionado com + em uma lista recebe o horário que os outros lembretes do dia compartilham.",
           "Siri: os lembretes de hoje seguem o ajuste de Lembretes do Day e as listas que você oculta, e o próximo evento e a agenda de hoje incluem calendários assinados.",
           "Concluir um lembrete ficou mais rápido.",
-          "Os horários de dia inteiro aparecem iguais em todo lugar."
+          "Os horários de dia inteiro aparecem iguais em todo lugar.",
+          "Um evento curto na visualização de dia ou de semana ficou mais fácil de clicar quando as horas estão bem reduzidas."
         ],
         "zh-Hans": [
           "在列表中用 + 添加的提醒事项，会采用当天其他提醒共同的时间。",
           "Siri：今天的提醒事项遵循 Day 的提醒事项设置和你隐藏的列表，下一个日程和今天的安排也会包含订阅日历。",
           "完成提醒事项更快了。",
-          "全天的标注在各处保持一致。"
+          "全天的标注在各处保持一致。",
+          "在日视图或周视图中把小时缩得很小时，短日程更容易点按了。"
         ],
         "zh-Hant": [
           "在列表中用 + 加入的提醒事項，會採用當天其他提醒共同的時間。",
           "Siri：今天的提醒事項遵循 Day 的提醒事項設定和你隱藏的列表，下一個行程和今天的安排也會包含訂閱行事曆。",
           "完成提醒事項更快了。",
-          "整日的標示在各處保持一致。"
+          "整日的標示在各處保持一致。",
+          "在日顯示或週顯示中把小時縮得很小時，短行程更容易按到了。"
         ]
       }
     },
