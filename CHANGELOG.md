@@ -23,6 +23,7 @@ Fixes:
 - Siri on Apple Watch leaves out the calendars you hide on iPhone.
 - Ticking off a reminder is quicker.
 - All-day times are labeled the same everywhere.
+- A short event in Day or Week view is easier to tap when the hours are zoomed small.
 
 ## 2.3.1 · Mac
 
@@ -42,6 +43,7 @@ Fixes:
 - Siri: today’s reminders follow Day’s Reminders setting and the lists you hide, and the next event and today’s plan include subscribed calendars.
 - Ticking off a reminder is quicker.
 - All-day times are labeled the same everywhere.
+- A short event in Day or Week view is easier to click when the hours are zoomed small.
 
 ## 2.3.0 · iPhone and iPad
 
