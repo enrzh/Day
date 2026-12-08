@@ -1,6 +1,299 @@
 {
   "releases": [
     {
+      "id": "ios-2.3.2",
+      "version": "2.3.2",
+      "platforms": [
+        "ios",
+        "ipados"
+      ],
+      "features": {
+        "en": [
+          "Settings › Reminders › Late Repeats Move Along: a repeating reminder you tick off days late comes again counted from the day you did it, also when it repeats on several days.",
+          "A repeating reminder that is days late offers “Done, Repeat from Today” on its card, to move the series on just this once.",
+          "A reminder’s card: If Not Done › When marks it done or skips it right after its time, instead of the next day.",
+          "Settings › Event Alerts › Also for Events with Their Own Alert: Day notifies for an event even when its own alert is at the same time (on by default on the Mac). An event’s card says when Calendar notifies instead."
+        ],
+        "de": [
+          "Einstellungen › Erinnerungen › Verspätete Wiederholungen verschieben: Eine wiederkehrende Erinnerung, die du Tage zu spät abhakst, kommt wieder ab dem Tag, an dem du sie erledigt hast, auch wenn sie an mehreren Tagen wiederkehrt.",
+          "Eine wiederkehrende Erinnerung, die Tage überfällig ist, bietet auf ihrer Karte „Erledigt, ab heute wiederholen“, um die Serie nur dieses eine Mal zu verschieben.",
+          "Auf der Karte einer Erinnerung: Wenn nicht erledigt › Wann hakt sie direkt nach ihrer Uhrzeit ab oder überspringt sie, statt erst am nächsten Tag.",
+          "Einstellungen › Ereignis-Hinweise › Auch bei Terminen mit eigenem Hinweis: Day meldet einen Termin auch, wenn sein eigener Hinweis zur selben Zeit liegt (auf dem Mac standardmäßig an). Die Karte eines Termins sagt, wenn stattdessen die App „Kalender“ meldet."
+        ],
+        "es": [
+          "Ajustes › Recordatorios › Mover repeticiones atrasadas: un recordatorio repetido que marcas con días de retraso vuelve a contar desde el día en que lo hiciste, también si se repite varios días.",
+          "Un recordatorio repetido con días de retraso ofrece “Hecho, repetir desde hoy” en su tarjeta, para desplazar la serie solo esta vez.",
+          "En la tarjeta de un recordatorio: Si no está hecho › Cuándo lo marca como hecho o lo omite justo después de su hora, en vez de al día siguiente.",
+          "Ajustes › Avisos de eventos › También para eventos con su propio aviso: Day avisa de un evento aunque su propio aviso sea a la misma hora (activado por omisión en el Mac). La tarjeta del evento indica cuándo avisa Calendario en su lugar."
+        ],
+        "fr": [
+          "Réglages › Rappels › Décaler les répétitions en retard : un rappel répété coché avec des jours de retard revient en comptant à partir du jour où vous l’avez fait, même s’il se répète plusieurs jours.",
+          "Un rappel répété en retard de plusieurs jours propose « Fait, répéter à partir d’aujourd’hui » sur sa carte, pour décaler la série cette fois seulement.",
+          "Sur la carte d’un rappel : Si non terminé › Quand le coche ou le passe juste après son heure, au lieu du lendemain.",
+          "Réglages › Alertes d’événements › Aussi pour les événements avec leur propre alerte : Day vous prévient même si l’alerte de l’événement tombe au même moment (activé par défaut sur Mac). La carte de l’événement indique quand c’est Calendrier qui prévient."
+        ],
+        "it": [
+          "Impostazioni › Promemoria › Sposta le ripetizioni in ritardo: un promemoria ripetuto spuntato con giorni di ritardo torna contando dal giorno in cui l’hai fatto, anche se si ripete in più giorni.",
+          "Un promemoria ripetuto in ritardo di giorni offre “Fatto, ripeti da oggi” sulla sua scheda, per spostare la serie solo questa volta.",
+          "Nella scheda di un promemoria: Se non completato › Quando lo spunta o lo salta subito dopo l’orario, invece del giorno dopo.",
+          "Impostazioni › Avvisi eventi › Anche per eventi con un proprio avviso: Day ti avvisa anche se l’avviso dell’evento è alla stessa ora (attivo di default sul Mac). La scheda dell’evento dice quando invece avvisa Calendario."
+        ],
+        "ja": [
+          "設定 › リマインダー › 遅れた繰り返しをずらす：数日遅れて完了した繰り返しのリマインダーは、完了した日から数えて次が来ます。複数の曜日で繰り返す場合も同様です。",
+          "数日遅れている繰り返しのリマインダーは、カードに「完了、今日から繰り返す」が表示され、今回だけシリーズをずらせます。",
+          "リマインダーのカード：「未完了の場合 › 日時」で、翌日ではなく時刻を過ぎたらすぐに完了またはスキップできます。",
+          "設定 › イベントの通知 › 独自の通知がある予定にも：予定自身の通知が同じ時刻にあってもDayが通知します（Macでは標準でオン）。代わりにカレンダーが通知する場合は予定のカードに表示されます。"
+        ],
+        "ko": [
+          "설정 › 미리 알림 › 늦은 반복 미루기: 며칠 늦게 완료한 반복 미리 알림은 완료한 날부터 다시 셉니다. 여러 요일에 반복되는 경우에도 마찬가지입니다.",
+          "며칠 늦은 반복 미리 알림의 카드에 ‘완료, 오늘부터 반복’이 표시되어 이번 한 번만 반복을 미룰 수 있습니다.",
+          "미리 알림 카드: ‘완료하지 않으면 › 시간’에서 다음 날 대신 시간이 지나면 바로 완료하거나 건너뛸 수 있습니다.",
+          "설정 › 이벤트 알림 › 자체 알림이 있는 이벤트에도: 이벤트 자체 알림이 같은 시간에 있어도 Day가 알려 줍니다(Mac에서는 기본으로 켜짐). 대신 캘린더가 알려 줄 때는 이벤트 카드에 표시됩니다."
+        ],
+        "pt-BR": [
+          "Ajustes › Lembretes › Adiar repetições atrasadas: um lembrete recorrente marcado com dias de atraso volta a contar a partir do dia em que você o fez, também quando se repete em vários dias.",
+          "Um lembrete recorrente com dias de atraso oferece “Feito, repetir a partir de hoje” no cartão, para avançar a série só desta vez.",
+          "No cartão de um lembrete: Se não concluído › Quando marca como feito ou pula logo após o horário, em vez de no dia seguinte.",
+          "Ajustes › Alertas de eventos › Também para eventos com alerta próprio: o Day avisa mesmo quando o alerta do evento é no mesmo horário (ativado por padrão no Mac). O cartão do evento diz quando quem avisa é o Calendário."
+        ],
+        "zh-Hans": [
+          "设置 › 提醒事项 › 逾期重复顺延：晚了几天才完成的重复提醒，会从你完成的那天起重新计算，按多天重复的也一样。",
+          "晚了几天的重复提醒，在卡片上会出现“完成，从今天起重复”，只这一次把整个系列顺延。",
+          "提醒卡片：“未完成时 › 时间”可在到时间后立即标记完成或跳过，而不是等到第二天。",
+          "设置 › 事件通知 › 日程自带提醒时也通知：即使日程自带的提醒在同一时间，Day 也会通知（Mac 上默认开启）。改由“日历”通知时，日程卡片会注明。"
+        ],
+        "zh-Hant": [
+          "設定 › 提醒事項 › 逾期重複順延：晚了幾天才完成的重複提醒，會從你完成的那天起重新計算，按多天重複的也一樣。",
+          "晚了幾天的重複提醒，在卡片上會出現「完成，從今天起重複」，只這一次把整個系列順延。",
+          "提醒卡片：「未完成時 › 時間」可在到時間後立即標記完成或略過，而不是等到第二天。",
+          "設定 › 行程提示 › 行程自帶提示時也通知：即使行程自帶的提示在同一時間，Day 也會通知（Mac 上預設開啟）。改由「行事曆」通知時，行程卡片會註明。"
+        ]
+      },
+      "fixes": {
+        "en": [
+          "Apple Watch complications update right away when you change Day’s settings on iPhone.",
+          "Reminder cards, a list’s day and Quick Add follow Settings › Sheets (Liquid Glass or Solid).",
+          "An event’s card shows an alert the invitation brings twice only once.",
+          "Smaller fixes and a tidier inside."
+        ],
+        "de": [
+          "Die Komplikationen auf der Apple Watch aktualisieren sich sofort, wenn du Days Einstellungen auf dem iPhone änderst.",
+          "Erinnerungskarten, der Tag einer Liste und Schnell hinzufügen folgen Einstellungen › Blätter (Liquid Glass oder Deckend).",
+          "Die Karte eines Termins zeigt einen Hinweis, den die Einladung doppelt mitbringt, nur einmal.",
+          "Kleinere Korrekturen und aufgeräumter unter der Haube."
+        ],
+        "es": [
+          "Las complicaciones del Apple Watch se actualizan al instante cuando cambias los ajustes de Day en el iPhone.",
+          "Las tarjetas de recordatorios, el día de una lista y el Añadido rápido siguen Ajustes › Hojas (Liquid Glass u Opaco).",
+          "La tarjeta de un evento muestra una sola vez un aviso que la invitación trae duplicado.",
+          "Pequeñas correcciones y un interior más ordenado."
+        ],
+        "fr": [
+          "Les complications de l’Apple Watch se mettent à jour aussitôt lorsque vous modifiez les réglages de Day sur l’iPhone.",
+          "Les cartes de rappels, la journée d’une liste et l’Ajout rapide suivent Réglages › Feuilles (Liquid Glass ou Opaque).",
+          "La carte d’un événement n’affiche qu’une fois une alerte que l’invitation apporte en double.",
+          "Petites corrections et un intérieur plus ordonné."
+        ],
+        "it": [
+          "Le complicazioni di Apple Watch si aggiornano subito quando cambi le impostazioni di Day su iPhone.",
+          "Le schede dei promemoria, il giorno di una lista e l’Aggiunta rapida seguono Impostazioni › Fogli (Liquid Glass o Opaco).",
+          "La scheda di un evento mostra una sola volta un avviso che l’invito porta due volte.",
+          "Piccole correzioni e un interno più ordinato."
+        ],
+        "ja": [
+          "iPhoneでDayの設定を変えると、Apple Watchのコンプリケーションがすぐに更新されます。",
+          "リマインダーのカード、リストの1日、クイック追加が「設定 › シート」（Liquid Glass または不透明）に従います。",
+          "招待で重複して届いた通知は、予定のカードに1回だけ表示されます。",
+          "細かな修正と内部の整理。"
+        ],
+        "ko": [
+          "iPhone에서 Day 설정을 바꾸면 Apple Watch 컴플리케이션이 바로 업데이트됩니다.",
+          "미리 알림 카드, 목록의 하루, 빠른 추가가 설정 › 시트(Liquid Glass 또는 불투명)를 따릅니다.",
+          "초대에 두 번 들어 있는 알림은 이벤트 카드에 한 번만 표시됩니다.",
+          "자잘한 수정과 내부 정리."
+        ],
+        "pt-BR": [
+          "As complicações do Apple Watch são atualizadas na hora quando você muda os ajustes do Day no iPhone.",
+          "Os cartões de lembretes, o dia de uma lista e a Adição rápida seguem Ajustes › Folhas (Liquid Glass ou Opaco).",
+          "O cartão de um evento mostra só uma vez um alerta que o convite traz em dobro.",
+          "Pequenas correções e um interior mais organizado."
+        ],
+        "zh-Hans": [
+          "在 iPhone 上更改 Day 的设置后，Apple Watch 复杂功能会立即更新。",
+          "提醒卡片、列表的当天视图和快速添加会遵循“设置 › 表单”（Liquid Glass 或不透明）。",
+          "邀请中重复的提醒在日程卡片中只显示一次。",
+          "细节修正，内部更整洁。"
+        ],
+        "zh-Hant": [
+          "在 iPhone 上更改 Day 的設定後，Apple Watch 複雜功能會立即更新。",
+          "提醒卡片、列表的當天視圖和快速加入會遵循「設定 › 表單」（Liquid Glass 或不透明）。",
+          "邀請中重複的提示在行程卡片中只顯示一次。",
+          "細節修正，內部更整潔。"
+        ]
+      }
+    },
+    {
+      "id": "mac-2.3.2",
+      "version": "2.3.2",
+      "platforms": [
+        "mac"
+      ],
+      "features": {
+        "en": [
+          "Settings › Reminders › Late Repeats Move Along: a repeating reminder you tick off days late comes again counted from the day you did it, also when it repeats on several days.",
+          "A repeating reminder that is days late offers “Done, Repeat from Today” on its card, to move the series on just this once.",
+          "A reminder’s card: If Not Done › When marks it done or skips it right after its time, instead of the next day.",
+          "Settings › Event Alerts › Also for Events with Their Own Alert: Day notifies for an event even when its own alert is at the same time (on by default on the Mac). An event’s card says when Calendar notifies instead."
+        ],
+        "de": [
+          "Einstellungen › Erinnerungen › Verspätete Wiederholungen verschieben: Eine wiederkehrende Erinnerung, die du Tage zu spät abhakst, kommt wieder ab dem Tag, an dem du sie erledigt hast, auch wenn sie an mehreren Tagen wiederkehrt.",
+          "Eine wiederkehrende Erinnerung, die Tage überfällig ist, bietet auf ihrer Karte „Erledigt, ab heute wiederholen“, um die Serie nur dieses eine Mal zu verschieben.",
+          "Auf der Karte einer Erinnerung: Wenn nicht erledigt › Wann hakt sie direkt nach ihrer Uhrzeit ab oder überspringt sie, statt erst am nächsten Tag.",
+          "Einstellungen › Ereignis-Hinweise › Auch bei Terminen mit eigenem Hinweis: Day meldet einen Termin auch, wenn sein eigener Hinweis zur selben Zeit liegt (auf dem Mac standardmäßig an). Die Karte eines Termins sagt, wenn stattdessen die App „Kalender“ meldet."
+        ],
+        "es": [
+          "Ajustes › Recordatorios › Mover repeticiones atrasadas: un recordatorio repetido que marcas con días de retraso vuelve a contar desde el día en que lo hiciste, también si se repite varios días.",
+          "Un recordatorio repetido con días de retraso ofrece “Hecho, repetir desde hoy” en su tarjeta, para desplazar la serie solo esta vez.",
+          "En la tarjeta de un recordatorio: Si no está hecho › Cuándo lo marca como hecho o lo omite justo después de su hora, en vez de al día siguiente.",
+          "Ajustes › Avisos de eventos › También para eventos con su propio aviso: Day avisa de un evento aunque su propio aviso sea a la misma hora (activado por omisión en el Mac). La tarjeta del evento indica cuándo avisa Calendario en su lugar."
+        ],
+        "fr": [
+          "Réglages › Rappels › Décaler les répétitions en retard : un rappel répété coché avec des jours de retard revient en comptant à partir du jour où vous l’avez fait, même s’il se répète plusieurs jours.",
+          "Un rappel répété en retard de plusieurs jours propose « Fait, répéter à partir d’aujourd’hui » sur sa carte, pour décaler la série cette fois seulement.",
+          "Sur la carte d’un rappel : Si non terminé › Quand le coche ou le passe juste après son heure, au lieu du lendemain.",
+          "Réglages › Alertes d’événements › Aussi pour les événements avec leur propre alerte : Day vous prévient même si l’alerte de l’événement tombe au même moment (activé par défaut sur Mac). La carte de l’événement indique quand c’est Calendrier qui prévient."
+        ],
+        "it": [
+          "Impostazioni › Promemoria › Sposta le ripetizioni in ritardo: un promemoria ripetuto spuntato con giorni di ritardo torna contando dal giorno in cui l’hai fatto, anche se si ripete in più giorni.",
+          "Un promemoria ripetuto in ritardo di giorni offre “Fatto, ripeti da oggi” sulla sua scheda, per spostare la serie solo questa volta.",
+          "Nella scheda di un promemoria: Se non completato › Quando lo spunta o lo salta subito dopo l’orario, invece del giorno dopo.",
+          "Impostazioni › Avvisi eventi › Anche per eventi con un proprio avviso: Day ti avvisa anche se l’avviso dell’evento è alla stessa ora (attivo di default sul Mac). La scheda dell’evento dice quando invece avvisa Calendario."
+        ],
+        "ja": [
+          "設定 › リマインダー › 遅れた繰り返しをずらす：数日遅れて完了した繰り返しのリマインダーは、完了した日から数えて次が来ます。複数の曜日で繰り返す場合も同様です。",
+          "数日遅れている繰り返しのリマインダーは、カードに「完了、今日から繰り返す」が表示され、今回だけシリーズをずらせます。",
+          "リマインダーのカード：「未完了の場合 › 日時」で、翌日ではなく時刻を過ぎたらすぐに完了またはスキップできます。",
+          "設定 › イベントの通知 › 独自の通知がある予定にも：予定自身の通知が同じ時刻にあってもDayが通知します（Macでは標準でオン）。代わりにカレンダーが通知する場合は予定のカードに表示されます。"
+        ],
+        "ko": [
+          "설정 › 미리 알림 › 늦은 반복 미루기: 며칠 늦게 완료한 반복 미리 알림은 완료한 날부터 다시 셉니다. 여러 요일에 반복되는 경우에도 마찬가지입니다.",
+          "며칠 늦은 반복 미리 알림의 카드에 ‘완료, 오늘부터 반복’이 표시되어 이번 한 번만 반복을 미룰 수 있습니다.",
+          "미리 알림 카드: ‘완료하지 않으면 › 시간’에서 다음 날 대신 시간이 지나면 바로 완료하거나 건너뛸 수 있습니다.",
+          "설정 › 이벤트 알림 › 자체 알림이 있는 이벤트에도: 이벤트 자체 알림이 같은 시간에 있어도 Day가 알려 줍니다(Mac에서는 기본으로 켜짐). 대신 캘린더가 알려 줄 때는 이벤트 카드에 표시됩니다."
+        ],
+        "pt-BR": [
+          "Ajustes › Lembretes › Adiar repetições atrasadas: um lembrete recorrente marcado com dias de atraso volta a contar a partir do dia em que você o fez, também quando se repete em vários dias.",
+          "Um lembrete recorrente com dias de atraso oferece “Feito, repetir a partir de hoje” no cartão, para avançar a série só desta vez.",
+          "No cartão de um lembrete: Se não concluído › Quando marca como feito ou pula logo após o horário, em vez de no dia seguinte.",
+          "Ajustes › Alertas de eventos › Também para eventos com alerta próprio: o Day avisa mesmo quando o alerta do evento é no mesmo horário (ativado por padrão no Mac). O cartão do evento diz quando quem avisa é o Calendário."
+        ],
+        "zh-Hans": [
+          "设置 › 提醒事项 › 逾期重复顺延：晚了几天才完成的重复提醒，会从你完成的那天起重新计算，按多天重复的也一样。",
+          "晚了几天的重复提醒，在卡片上会出现“完成，从今天起重复”，只这一次把整个系列顺延。",
+          "提醒卡片：“未完成时 › 时间”可在到时间后立即标记完成或跳过，而不是等到第二天。",
+          "设置 › 事件通知 › 日程自带提醒时也通知：即使日程自带的提醒在同一时间，Day 也会通知（Mac 上默认开启）。改由“日历”通知时，日程卡片会注明。"
+        ],
+        "zh-Hant": [
+          "設定 › 提醒事項 › 逾期重複順延：晚了幾天才完成的重複提醒，會從你完成的那天起重新計算，按多天重複的也一樣。",
+          "晚了幾天的重複提醒，在卡片上會出現「完成，從今天起重複」，只這一次把整個系列順延。",
+          "提醒卡片：「未完成時 › 時間」可在到時間後立即標記完成或略過，而不是等到第二天。",
+          "設定 › 行程提示 › 行程自帶提示時也通知：即使行程自帶的提示在同一時間，Day 也會通知（Mac 上預設開啟）。改由「行事曆」通知時，行程卡片會註明。"
+        ]
+      },
+      "fixes": {
+        "en": [
+          "Reminder cards, a list’s day and Quick Add follow Settings › Sheets (Liquid Glass or Solid).",
+          "The card that opens beside an event or reminder is no longer cut off at the sides.",
+          "Event notifications are no longer set up again each time Day refreshes.",
+          "The Settings window opens where and as big as you last left it.",
+          "An event’s card shows an alert the invitation brings twice only once.",
+          "Settings says when macOS doesn’t start Day in the background, and a second window opens beside the first instead of on top of it.",
+          "Smaller fixes and a tidier inside."
+        ],
+        "de": [
+          "Erinnerungskarten, der Tag einer Liste und Schnell hinzufügen folgen Einstellungen › Blätter (Liquid Glass oder Deckend).",
+          "Die Karte, die neben einem Termin oder einer Erinnerung aufgeht, ist an den Seiten nicht mehr abgeschnitten.",
+          "Termin-Mitteilungen werden nicht mehr bei jeder Aktualisierung von Day neu angelegt.",
+          "Das Einstellungsfenster öffnet sich so groß und dort, wo du es zuletzt gelassen hast.",
+          "Die Karte eines Termins zeigt einen Hinweis, den die Einladung doppelt mitbringt, nur einmal.",
+          "Die Einstellungen sagen, wenn macOS Day nicht im Hintergrund startet, und ein zweites Fenster öffnet sich versetzt statt genau über dem ersten.",
+          "Kleinere Korrekturen und aufgeräumter unter der Haube."
+        ],
+        "es": [
+          "Las tarjetas de recordatorios, el día de una lista y el Añadido rápido siguen Ajustes › Hojas (Liquid Glass u Opaco).",
+          "La tarjeta que se abre junto a un evento o recordatorio ya no aparece cortada por los lados.",
+          "Las notificaciones de eventos ya no se vuelven a programar cada vez que Day se actualiza.",
+          "La ventana de Ajustes se abre donde y del tamaño en que la dejaste.",
+          "La tarjeta de un evento muestra una sola vez un aviso que la invitación trae duplicado.",
+          "Ajustes avisa cuando macOS no inicia Day en segundo plano, y una segunda ventana se abre desplazada en vez de encima de la primera.",
+          "Pequeñas correcciones y un interior más ordenado."
+        ],
+        "fr": [
+          "Les cartes de rappels, la journée d’une liste et l’Ajout rapide suivent Réglages › Feuilles (Liquid Glass ou Opaque).",
+          "La carte qui s’ouvre à côté d’un événement ou d’un rappel n’est plus coupée sur les côtés.",
+          "Les notifications d’événements ne sont plus reprogrammées à chaque actualisation de Day.",
+          "La fenêtre Réglages s’ouvre là où vous l’avez laissée, à la même taille.",
+          "La carte d’un événement n’affiche qu’une fois une alerte que l’invitation apporte en double.",
+          "Les Réglages signalent quand macOS ne lance pas Day en arrière-plan, et une deuxième fenêtre s’ouvre décalée au lieu de recouvrir la première.",
+          "Petites corrections et un intérieur plus ordonné."
+        ],
+        "it": [
+          "Le schede dei promemoria, il giorno di una lista e l’Aggiunta rapida seguono Impostazioni › Fogli (Liquid Glass o Opaco).",
+          "La scheda che si apre accanto a un evento o promemoria non è più tagliata ai lati.",
+          "Le notifiche degli eventi non vengono più riprogrammate a ogni aggiornamento di Day.",
+          "La finestra Impostazioni si apre dove e grande come l’hai lasciata.",
+          "La scheda di un evento mostra una sola volta un avviso che l’invito porta due volte.",
+          "Le Impostazioni avvisano quando macOS non avvia Day in background, e una seconda finestra si apre spostata invece che sopra la prima.",
+          "Piccole correzioni e un interno più ordinato."
+        ],
+        "ja": [
+          "リマインダーのカード、リストの1日、クイック追加が「設定 › シート」（Liquid Glass または不透明）に従います。",
+          "予定やリマインダーの横に開くカードの左右が切れなくなりました。",
+          "Dayが更新するたびに予定の通知が設定し直されることはなくなりました。",
+          "設定ウインドウが前回と同じ位置・サイズで開きます。",
+          "招待で重複して届いた通知は、予定のカードに1回だけ表示されます。",
+          "macOSがDayをバックグラウンドで起動しないときは設定に表示され、2つ目のウインドウは1つ目に重ならずずらして開きます。",
+          "細かな修正と内部の整理。"
+        ],
+        "ko": [
+          "미리 알림 카드, 목록의 하루, 빠른 추가가 설정 › 시트(Liquid Glass 또는 불투명)를 따릅니다.",
+          "일정이나 미리 알림 옆에 열리는 카드의 양옆이 더 이상 잘리지 않습니다.",
+          "Day가 새로 고칠 때마다 이벤트 알림을 다시 설정하지 않습니다.",
+          "설정 윈도우가 마지막으로 둔 위치와 크기로 열립니다.",
+          "초대에 두 번 들어 있는 알림은 이벤트 카드에 한 번만 표시됩니다.",
+          "macOS가 Day를 백그라운드에서 실행하지 않으면 설정에 표시되며, 두 번째 윈도우는 첫 번째 위에 겹치지 않고 비켜서 열립니다.",
+          "자잘한 수정과 내부 정리."
+        ],
+        "pt-BR": [
+          "Os cartões de lembretes, o dia de uma lista e a Adição rápida seguem Ajustes › Folhas (Liquid Glass ou Opaco).",
+          "O cartão que abre ao lado de um evento ou lembrete não fica mais cortado nas laterais.",
+          "As notificações de eventos não são mais reagendadas a cada atualização do Day.",
+          "A janela de Ajustes abre onde e do tamanho em que você a deixou.",
+          "O cartão de um evento mostra só uma vez um alerta que o convite traz em dobro.",
+          "Os Ajustes avisam quando o macOS não inicia o Day em segundo plano, e uma segunda janela abre deslocada em vez de em cima da primeira.",
+          "Pequenas correções e um interior mais organizado."
+        ],
+        "zh-Hans": [
+          "提醒卡片、列表的当天视图和快速添加会遵循“设置 › 表单”（Liquid Glass 或不透明）。",
+          "在日程或提醒旁打开的卡片不再被左右裁切。",
+          "Day 刷新时不再每次重新设置日程通知。",
+          "“设置”窗口会以上次的位置和大小打开。",
+          "邀请中重复的提醒在日程卡片中只显示一次。",
+          "当 macOS 没有在后台启动 Day 时，“设置”会提示；第二个窗口会错开打开，而不是盖在第一个上面。",
+          "细节修正，内部更整洁。"
+        ],
+        "zh-Hant": [
+          "提醒卡片、列表的當天視圖和快速加入會遵循「設定 › 表單」（Liquid Glass 或不透明）。",
+          "在行程或提醒旁開啟的卡片不再被左右裁切。",
+          "Day 重新整理時不再每次重新設定行程通知。",
+          "「設定」視窗會以上次的位置和大小開啟。",
+          "邀請中重複的提示在行程卡片中只顯示一次。",
+          "當 macOS 沒有在背景啟動 Day 時，「設定」會提示；第二個視窗會錯開開啟，而不是蓋在第一個上面。",
+          "細節修正，內部更整潔。"
+        ]
+      }
+    },
+    {
       "id": "ios-2.3.1",
       "version": "2.3.1",
       "platforms": [
