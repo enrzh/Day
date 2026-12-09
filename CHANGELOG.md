@@ -13,9 +13,15 @@ What changed in each version of Day, newest first. Day comes from the [App Store
 
 Fixes:
 
+- An Urgent reminder’s alarm stays set: Day no longer drops an alarm that is already right when it looks at your reminders again in the background, and the reminder’s details say when no alarm is set yet.
 - Apple Watch complications update right away when you change Day’s settings on iPhone.
 - Reminder cards, a list’s day and Quick Add follow Settings › Sheets (Liquid Glass or Solid).
 - An event’s card shows an alert the invitation brings twice only once.
+- On Liquid Glass, a reminder’s card is see-through like an event’s.
+- Undo after ticking off a late repeating reminder also puts its series back where it was.
+- If Not Done › Right After Its Time says that while Day is closed, it happens the next time iOS lets Day run.
+- Holiday and subscribed calendars are downloaded without cookies or stored credentials.
+- iPad: the buttons in the top bar are all the same height.
 - Smaller fixes and a tidier inside.
 
 ## 2.3.2 · Mac
@@ -24,15 +30,21 @@ Fixes:
 - A repeating reminder that is days late offers “Done, Repeat from Today” on its card, to move the series on just this once.
 - A reminder’s card: If Not Done › When marks it done or skips it right after its time, instead of the next day.
 - Settings › Event Alerts › Also for Events with Their Own Alert: Day notifies for an event even when its own alert is at the same time (on by default on the Mac). An event’s card says when Calendar notifies instead.
+- Day for Mac now runs on Macs with Apple silicon only, and the download is about half the size.
 
 Fixes:
 
+- Calendar › Refresh (⌘R) shows “Refreshing” at the top of the calendar while your accounts are asked for what’s new.
 - Reminder cards, a list’s day and Quick Add follow Settings › Sheets (Liquid Glass or Solid).
 - The card that opens beside an event or reminder is no longer cut off at the sides.
 - Event notifications are no longer set up again each time Day refreshes.
 - The Settings window opens where and as big as you last left it.
 - An event’s card shows an alert the invitation brings twice only once.
 - Settings says when macOS doesn’t start Day in the background, and a second window opens beside the first instead of on top of it.
+- Today, New Event and search always stay in the top bar, also in languages with longer words, instead of slipping into the » menu.
+- On Liquid Glass, a reminder’s card is see-through like an event’s.
+- Undo after ticking off a late repeating reminder also puts its series back where it was.
+- Holiday and subscribed calendars are downloaded without cookies or stored credentials.
 - Smaller fixes and a tidier inside.
 
 ## 2.3.1 · iPhone and iPad
