@@ -1,6 +1,269 @@
 {
   "releases": [
     {
+      "id": "ios-2.3.3",
+      "version": "2.3.3",
+      "platforms": [
+        "ios",
+        "ipados"
+      ],
+      "features": {
+        "en": [
+          "A habit’s card now shows its streak at a glance: a flame with the current run in days, weeks or months, and your latest days as a chain – done, missed, forgiven, and today if it’s still due.",
+          "Under the streak: how often it’s done, your best run, the weeks a weekly goal was met, and for a habit you track a number, its latest value (tap to log a new one). “Record!” shows when your current run is your best.",
+          "Milestones under the chain light up as your best run reaches them.",
+          "Mark as Completed fills today’s link in the chain before the card closes, so you see the streak grow.",
+          "A habit’s settings now fold away under Adjust Habit, and a free pass is part of the goal: choose “With a Free Pass a Week” instead of a separate switch."
+        ],
+        "de": [
+          "Die Karte einer Gewohnheit zeigt ihre Serie auf einen Blick: eine Flamme mit der aktuellen Serie in Tagen, Wochen oder Monaten und deine letzten Tage als Kette – erledigt, verpasst, verziehen und heute, falls noch fällig.",
+          "Unter der Serie: wie oft sie erledigt ist, deine beste Serie, die Wochen, in denen ein Wochenziel erreicht wurde, und bei einer Gewohnheit mit Wert der letzte Wert (tippen, um einen neuen einzutragen). „Rekord!“ erscheint, wenn die aktuelle Serie deine beste ist.",
+          "Meilensteine unter der Kette leuchten auf, sobald deine beste Serie sie erreicht.",
+          "„Als erledigt markieren“ füllt das heutige Glied der Kette, bevor sich die Karte schließt, damit du die Serie wachsen siehst.",
+          "Die Einstellungen einer Gewohnheit liegen jetzt eingeklappt unter „Gewohnheit anpassen“, und der Joker gehört zum Ziel: „Mit 1 Joker pro Woche“ statt eines eigenen Schalters."
+        ],
+        "es": [
+          "La tarjeta de un hábito muestra su racha de un vistazo: una llama con la racha actual en días, semanas o meses, y tus últimos días como una cadena: hecho, fallado, perdonado y hoy si aún toca.",
+          "Debajo de la racha: cuántas veces lo has hecho, tu mejor racha, las semanas en que se cumplió un objetivo semanal y, en un hábito con un valor, el último (tócalo para registrar uno nuevo). «¡Récord!» aparece cuando la racha actual es la mejor.",
+          "Los hitos bajo la cadena se iluminan cuando tu mejor racha los alcanza.",
+          "«Marcar como completado» rellena el eslabón de hoy antes de que se cierre la tarjeta, para que veas crecer la racha.",
+          "Los ajustes de un hábito se pliegan ahora en «Ajustar hábito», y el comodín forma parte del objetivo: elige «Con 1 comodín por semana» en lugar de un interruptor aparte."
+        ],
+        "fr": [
+          "La carte d’une habitude montre sa série d’un coup d’œil : une flamme avec la série en cours en jours, semaines ou mois, et vos derniers jours en chaîne – fait, manqué, pardonné, et aujourd’hui s’il reste à faire.",
+          "Sous la série : combien de fois c’est fait, votre meilleure série, les semaines où un objectif hebdomadaire a été atteint et, pour une habitude avec une valeur, la dernière (touchez pour en noter une nouvelle). « Record ! » s’affiche quand la série en cours est votre meilleure.",
+          "Les étapes sous la chaîne s’allument quand votre meilleure série les atteint.",
+          "« Marquer comme terminé » remplit le maillon du jour avant que la carte se ferme, pour voir la série grandir.",
+          "Les réglages d’une habitude se replient désormais sous « Ajuster l’habitude », et le joker fait partie de l’objectif : choisissez « Avec 1 joker par semaine » au lieu d’un interrupteur à part."
+        ],
+        "it": [
+          "La scheda di un’abitudine mostra la serie a colpo d’occhio: una fiamma con la serie attuale in giorni, settimane o mesi, e gli ultimi giorni come una catena: fatto, saltato, perdonato e oggi, se è ancora da fare.",
+          "Sotto la serie: quante volte è fatta, la tua serie migliore, le settimane in cui un obiettivo settimanale è stato raggiunto e, per un’abitudine con un valore, l’ultimo (tocca per registrarne uno nuovo). «Record!» compare quando la serie attuale è la migliore.",
+          "I traguardi sotto la catena si accendono quando la tua serie migliore li raggiunge.",
+          "«Segna come completato» riempie l’anello di oggi prima che la scheda si chiuda, così vedi crescere la serie.",
+          "Le impostazioni di un’abitudine ora si raccolgono sotto «Modifica abitudine», e il jolly fa parte dell’obiettivo: scegli «Con 1 jolly a settimana» invece di un interruttore a parte."
+        ],
+        "ja": [
+          "習慣のカードで連続記録がひと目でわかります。炎のアイコンに現在の連続記録が日・週・月で表示され、最近の日々が「完了」「未完了」「許した日」、まだ予定のある今日としてチェーン状に並びます。",
+          "連続記録の下には、完了回数、自己ベスト、週の目標を達成した週数、数値を記録する習慣では最新の値（タップで新しい値を記録）が表示されます。現在の連続記録が自己ベストのときは「自己ベスト!」が表示されます。",
+          "チェーンの下のマイルストーンは、自己ベストが届くと点灯します。",
+          "「完了にする」を押すと、カードが閉じる前に今日の分がチェーンに加わり、連続記録が伸びるのが見えます。",
+          "習慣の設定は「習慣を調整」の中にまとまりました。お休みパスは目標の一部になり、別のスイッチではなく「週1回お休みパスあり」を選びます。"
+        ],
+        "ko": [
+          "습관 카드에서 연속 기록을 한눈에 볼 수 있습니다. 불꽃 아이콘과 함께 현재 연속 기록이 일·주·월 단위로 표시되고, 최근 날들이 완료, 놓침, 봐준 날, 아직 해야 할 오늘로 사슬처럼 이어집니다.",
+          "연속 기록 아래에는 완료 횟수, 최고 기록, 주간 목표를 달성한 주 수, 그리고 값을 기록하는 습관이라면 최근 값(탭하여 새 값 기록)이 나옵니다. 현재 연속 기록이 최고 기록이면 “최고 기록!”이 표시됩니다.",
+          "사슬 아래의 마일스톤은 최고 기록이 닿으면 불이 켜집니다.",
+          "“완료로 표시”를 누르면 카드가 닫히기 전에 오늘 칸이 채워져, 연속 기록이 늘어나는 것을 볼 수 있습니다.",
+          "습관 설정은 이제 “습관 조정” 아래에 접혀 있고, 프리 패스는 목표의 일부입니다. 별도 스위치 대신 “주 1회 프리 패스”를 고르세요."
+        ],
+        "pt-BR": [
+          "O cartão de um hábito mostra a sequência num relance: uma chama com a sequência atual em dias, semanas ou meses, e seus últimos dias como uma corrente — feito, perdido, perdoado e hoje, se ainda estiver pendente.",
+          "Abaixo da sequência: quantas vezes foi feito, sua melhor sequência, as semanas em que uma meta semanal foi cumprida e, num hábito com valor, o último (toque para registrar um novo). “Recorde!” aparece quando a sequência atual é a melhor.",
+          "Os marcos abaixo da corrente acendem quando sua melhor sequência os alcança.",
+          "“Marcar como concluído” preenche o elo de hoje antes de o cartão fechar, para você ver a sequência crescer.",
+          "Os ajustes de um hábito agora ficam recolhidos em “Ajustar hábito”, e o coringa faz parte da meta: escolha “Com 1 coringa por semana” em vez de um botão separado."
+        ],
+        "zh-Hans": [
+          "习惯卡片一眼就能看到连续记录：火焰旁显示当前连续的天数、周数或月数，最近的日子连成一条链——已完成、错过、已豁免，以及今天（若仍待完成）。",
+          "连续记录下方：完成次数、最佳纪录、达成每周目标的周数；对于记录数值的习惯，还会显示最新数值（轻点即可记录新值）。当前连续记录就是最佳时，会显示“新纪录！”。",
+          "链条下方的里程碑会在最佳纪录达到时点亮。",
+          "“标记为已完成”会在卡片关闭前点亮今天这一环，让你看到连续记录增长。",
+          "习惯的设置现在收在“调整习惯”下，豁免券成为目标的一部分：选择“每周 1 张豁免券”，不再是单独的开关。"
+        ],
+        "zh-Hant": [
+          "習慣卡片一眼就能看到連續紀錄：火焰旁顯示目前連續的天數、週數或月數，最近的日子連成一條鏈——已完成、錯過、已豁免，以及今天（若仍待完成）。",
+          "連續紀錄下方：完成次數、最佳紀錄、達成每週目標的週數；對於記錄數值的習慣，還會顯示最新數值（點一下即可記錄新值）。目前連續紀錄就是最佳時，會顯示「新紀錄！」。",
+          "鏈條下方的里程碑會在最佳紀錄達到時亮起。",
+          "「標示為已完成」會在卡片關閉前點亮今天這一環，讓你看到連續紀錄增長。",
+          "習慣的設定現在收在「調整習慣」下，豁免券成為目標的一部分：選擇「每週 1 張豁免券」，不再是單獨的開關。"
+        ]
+      },
+      "fixes": {
+        "en": [
+          "A habit with a free pass a week could show a best run that was too short. It now counts the longest stretch with at most one missed day in each week.",
+          "New Event: switching between Event and Reminder keeps what you typed and the day and time. A time you picked in the timeline or in Free Time stays when you make it a reminder instead, in Quick Add and in the full form.",
+          "Smaller fixes and a tidier inside."
+        ],
+        "de": [
+          "Bei einer Gewohnheit mit 1 Joker pro Woche konnte die beste Serie zu kurz ausfallen. Jetzt zählt die längste Strecke mit höchstens einem verpassten Tag pro Woche.",
+          "Neues Ereignis: Beim Wechsel zwischen Ereignis und Erinnerung bleiben Text, Tag und Uhrzeit erhalten. Eine in der Zeitleiste oder unter „Freie Zeit“ gewählte Uhrzeit bleibt, wenn du stattdessen eine Erinnerung anlegst – beim schnellen Hinzufügen und im vollen Formular.",
+          "Kleinere Korrekturen und aufgeräumter Code."
+        ],
+        "es": [
+          "Un hábito con 1 comodín por semana podía mostrar una mejor racha demasiado corta. Ahora cuenta el tramo más largo con como mucho un día fallado por semana.",
+          "Nuevo evento: al cambiar entre Evento y Recordatorio se conservan el texto, el día y la hora. Una hora elegida en la línea de tiempo o en «Tiempo libre» se mantiene si lo conviertes en recordatorio, en el añadido rápido y en el formulario completo.",
+          "Pequeñas correcciones y un interior más ordenado."
+        ],
+        "fr": [
+          "Une habitude avec 1 joker par semaine pouvait afficher une meilleure série trop courte. Elle compte maintenant la plus longue période avec au plus un jour manqué par semaine.",
+          "Nouvel événement : passer d’Événement à Rappel garde le texte saisi, le jour et l’heure. Une heure choisie dans la chronologie ou dans « Temps libre » reste si vous en faites un rappel, en ajout rapide comme dans le formulaire complet.",
+          "Petites corrections et un intérieur plus soigné."
+        ],
+        "it": [
+          "Un’abitudine con 1 jolly a settimana poteva mostrare una serie migliore troppo corta. Ora conta il tratto più lungo con al massimo un giorno saltato per settimana.",
+          "Nuovo evento: passando da Evento a Promemoria restano il testo, il giorno e l’ora. Un orario scelto nella timeline o in «Tempo libero» resta se lo trasformi in promemoria, nell’aggiunta rapida e nel modulo completo.",
+          "Piccole correzioni e un interno più ordinato."
+        ],
+        "ja": [
+          "週1回お休みパスのある習慣で、自己ベストが短く表示されることがありました。各週の未達が1日以内である最長の期間を数えるようになりました。",
+          "新規イベント：「イベント」と「リマインダー」を切り替えても、入力した内容と日時が保たれます。タイムラインや「空き時間」で選んだ時刻は、リマインダーに切り替えてもそのまま残ります（クイック追加とフル入力の両方）。",
+          "細かな修正と内部の整理。"
+        ],
+        "ko": [
+          "주 1회 프리 패스가 있는 습관에서 최고 기록이 짧게 표시될 수 있었습니다. 이제 매주 놓친 날이 하루 이하인 가장 긴 구간을 셉니다.",
+          "새로운 이벤트: 이벤트와 미리 알림 사이를 전환해도 입력한 내용과 날짜, 시간이 유지됩니다. 타임라인이나 “빈 시간”에서 고른 시간은 미리 알림으로 바꿔도 그대로 남습니다(빠른 추가와 전체 양식 모두).",
+          "자잘한 수정과 내부 정리."
+        ],
+        "pt-BR": [
+          "Um hábito com 1 coringa por semana podia mostrar uma melhor sequência curta demais. Agora conta o trecho mais longo com no máximo um dia perdido por semana.",
+          "Novo evento: alternar entre Evento e Lembrete mantém o texto, o dia e a hora. Um horário escolhido na linha do tempo ou em “Tempo livre” continua lá se você criar um lembrete, na adição rápida e no formulário completo.",
+          "Pequenas correções e um interior mais organizado."
+        ],
+        "zh-Hans": [
+          "设有“每周 1 张豁免券”的习惯，最佳纪录可能显示得偏短。现在会计算每周最多错过一天的最长连续区间。",
+          "新建事件：在“事件”和“提醒事项”之间切换时，会保留输入的内容以及日期和时间。在时间线或“空闲时间”中选的时间，改为提醒事项后依然保留（快速添加和完整表单都适用）。",
+          "细节修正与内部整理。"
+        ],
+        "zh-Hant": [
+          "設有「每週 1 張豁免券」的習慣，最佳紀錄可能顯示得偏短。現在會計算每週最多錯過一天的最長連續區間。",
+          "新增行程：在「行程」和「提醒事項」之間切換時，會保留輸入的內容以及日期和時間。在時間軸或「空閒時間」中選的時間，改為提醒事項後依然保留（快速加入和完整表單皆適用）。",
+          "細節修正與內部整理。"
+        ]
+      }
+    },
+    {
+      "id": "mac-2.3.3",
+      "version": "2.3.3",
+      "platforms": [
+        "mac"
+      ],
+      "features": {
+        "en": [
+          "A habit’s card now shows its streak at a glance: a flame with the current run in days, weeks or months, and your latest days as a chain – done, missed, forgiven, and today if it’s still due.",
+          "Under the streak: how often it’s done, your best run, the weeks a weekly goal was met, and for a habit you track a number, its latest value (tap to log a new one). “Record!” shows when your current run is your best.",
+          "Milestones under the chain light up as your best run reaches them.",
+          "Mark as Completed fills today’s link in the chain before the card closes, so you see the streak grow.",
+          "A habit’s settings now fold away under Adjust Habit, and a free pass is part of the goal: choose “With a Free Pass a Week” instead of a separate switch."
+        ],
+        "de": [
+          "Die Karte einer Gewohnheit zeigt ihre Serie auf einen Blick: eine Flamme mit der aktuellen Serie in Tagen, Wochen oder Monaten und deine letzten Tage als Kette – erledigt, verpasst, verziehen und heute, falls noch fällig.",
+          "Unter der Serie: wie oft sie erledigt ist, deine beste Serie, die Wochen, in denen ein Wochenziel erreicht wurde, und bei einer Gewohnheit mit Wert der letzte Wert (tippen, um einen neuen einzutragen). „Rekord!“ erscheint, wenn die aktuelle Serie deine beste ist.",
+          "Meilensteine unter der Kette leuchten auf, sobald deine beste Serie sie erreicht.",
+          "„Als erledigt markieren“ füllt das heutige Glied der Kette, bevor sich die Karte schließt, damit du die Serie wachsen siehst.",
+          "Die Einstellungen einer Gewohnheit liegen jetzt eingeklappt unter „Gewohnheit anpassen“, und der Joker gehört zum Ziel: „Mit 1 Joker pro Woche“ statt eines eigenen Schalters."
+        ],
+        "es": [
+          "La tarjeta de un hábito muestra su racha de un vistazo: una llama con la racha actual en días, semanas o meses, y tus últimos días como una cadena: hecho, fallado, perdonado y hoy si aún toca.",
+          "Debajo de la racha: cuántas veces lo has hecho, tu mejor racha, las semanas en que se cumplió un objetivo semanal y, en un hábito con un valor, el último (tócalo para registrar uno nuevo). «¡Récord!» aparece cuando la racha actual es la mejor.",
+          "Los hitos bajo la cadena se iluminan cuando tu mejor racha los alcanza.",
+          "«Marcar como completado» rellena el eslabón de hoy antes de que se cierre la tarjeta, para que veas crecer la racha.",
+          "Los ajustes de un hábito se pliegan ahora en «Ajustar hábito», y el comodín forma parte del objetivo: elige «Con 1 comodín por semana» en lugar de un interruptor aparte."
+        ],
+        "fr": [
+          "La carte d’une habitude montre sa série d’un coup d’œil : une flamme avec la série en cours en jours, semaines ou mois, et vos derniers jours en chaîne – fait, manqué, pardonné, et aujourd’hui s’il reste à faire.",
+          "Sous la série : combien de fois c’est fait, votre meilleure série, les semaines où un objectif hebdomadaire a été atteint et, pour une habitude avec une valeur, la dernière (touchez pour en noter une nouvelle). « Record ! » s’affiche quand la série en cours est votre meilleure.",
+          "Les étapes sous la chaîne s’allument quand votre meilleure série les atteint.",
+          "« Marquer comme terminé » remplit le maillon du jour avant que la carte se ferme, pour voir la série grandir.",
+          "Les réglages d’une habitude se replient désormais sous « Ajuster l’habitude », et le joker fait partie de l’objectif : choisissez « Avec 1 joker par semaine » au lieu d’un interrupteur à part."
+        ],
+        "it": [
+          "La scheda di un’abitudine mostra la serie a colpo d’occhio: una fiamma con la serie attuale in giorni, settimane o mesi, e gli ultimi giorni come una catena: fatto, saltato, perdonato e oggi, se è ancora da fare.",
+          "Sotto la serie: quante volte è fatta, la tua serie migliore, le settimane in cui un obiettivo settimanale è stato raggiunto e, per un’abitudine con un valore, l’ultimo (tocca per registrarne uno nuovo). «Record!» compare quando la serie attuale è la migliore.",
+          "I traguardi sotto la catena si accendono quando la tua serie migliore li raggiunge.",
+          "«Segna come completato» riempie l’anello di oggi prima che la scheda si chiuda, così vedi crescere la serie.",
+          "Le impostazioni di un’abitudine ora si raccolgono sotto «Modifica abitudine», e il jolly fa parte dell’obiettivo: scegli «Con 1 jolly a settimana» invece di un interruttore a parte."
+        ],
+        "ja": [
+          "習慣のカードで連続記録がひと目でわかります。炎のアイコンに現在の連続記録が日・週・月で表示され、最近の日々が「完了」「未完了」「許した日」、まだ予定のある今日としてチェーン状に並びます。",
+          "連続記録の下には、完了回数、自己ベスト、週の目標を達成した週数、数値を記録する習慣では最新の値（タップで新しい値を記録）が表示されます。現在の連続記録が自己ベストのときは「自己ベスト!」が表示されます。",
+          "チェーンの下のマイルストーンは、自己ベストが届くと点灯します。",
+          "「完了にする」を押すと、カードが閉じる前に今日の分がチェーンに加わり、連続記録が伸びるのが見えます。",
+          "習慣の設定は「習慣を調整」の中にまとまりました。お休みパスは目標の一部になり、別のスイッチではなく「週1回お休みパスあり」を選びます。"
+        ],
+        "ko": [
+          "습관 카드에서 연속 기록을 한눈에 볼 수 있습니다. 불꽃 아이콘과 함께 현재 연속 기록이 일·주·월 단위로 표시되고, 최근 날들이 완료, 놓침, 봐준 날, 아직 해야 할 오늘로 사슬처럼 이어집니다.",
+          "연속 기록 아래에는 완료 횟수, 최고 기록, 주간 목표를 달성한 주 수, 그리고 값을 기록하는 습관이라면 최근 값(탭하여 새 값 기록)이 나옵니다. 현재 연속 기록이 최고 기록이면 “최고 기록!”이 표시됩니다.",
+          "사슬 아래의 마일스톤은 최고 기록이 닿으면 불이 켜집니다.",
+          "“완료로 표시”를 누르면 카드가 닫히기 전에 오늘 칸이 채워져, 연속 기록이 늘어나는 것을 볼 수 있습니다.",
+          "습관 설정은 이제 “습관 조정” 아래에 접혀 있고, 프리 패스는 목표의 일부입니다. 별도 스위치 대신 “주 1회 프리 패스”를 고르세요."
+        ],
+        "pt-BR": [
+          "O cartão de um hábito mostra a sequência num relance: uma chama com a sequência atual em dias, semanas ou meses, e seus últimos dias como uma corrente — feito, perdido, perdoado e hoje, se ainda estiver pendente.",
+          "Abaixo da sequência: quantas vezes foi feito, sua melhor sequência, as semanas em que uma meta semanal foi cumprida e, num hábito com valor, o último (toque para registrar um novo). “Recorde!” aparece quando a sequência atual é a melhor.",
+          "Os marcos abaixo da corrente acendem quando sua melhor sequência os alcança.",
+          "“Marcar como concluído” preenche o elo de hoje antes de o cartão fechar, para você ver a sequência crescer.",
+          "Os ajustes de um hábito agora ficam recolhidos em “Ajustar hábito”, e o coringa faz parte da meta: escolha “Com 1 coringa por semana” em vez de um botão separado."
+        ],
+        "zh-Hans": [
+          "习惯卡片一眼就能看到连续记录：火焰旁显示当前连续的天数、周数或月数，最近的日子连成一条链——已完成、错过、已豁免，以及今天（若仍待完成）。",
+          "连续记录下方：完成次数、最佳纪录、达成每周目标的周数；对于记录数值的习惯，还会显示最新数值（轻点即可记录新值）。当前连续记录就是最佳时，会显示“新纪录！”。",
+          "链条下方的里程碑会在最佳纪录达到时点亮。",
+          "“标记为已完成”会在卡片关闭前点亮今天这一环，让你看到连续记录增长。",
+          "习惯的设置现在收在“调整习惯”下，豁免券成为目标的一部分：选择“每周 1 张豁免券”，不再是单独的开关。"
+        ],
+        "zh-Hant": [
+          "習慣卡片一眼就能看到連續紀錄：火焰旁顯示目前連續的天數、週數或月數，最近的日子連成一條鏈——已完成、錯過、已豁免，以及今天（若仍待完成）。",
+          "連續紀錄下方：完成次數、最佳紀錄、達成每週目標的週數；對於記錄數值的習慣，還會顯示最新數值（點一下即可記錄新值）。目前連續紀錄就是最佳時，會顯示「新紀錄！」。",
+          "鏈條下方的里程碑會在最佳紀錄達到時亮起。",
+          "「標示為已完成」會在卡片關閉前點亮今天這一環，讓你看到連續紀錄增長。",
+          "習慣的設定現在收在「調整習慣」下，豁免券成為目標的一部分：選擇「每週 1 張豁免券」，不再是單獨的開關。"
+        ]
+      },
+      "fixes": {
+        "en": [
+          "A habit with a free pass a week could show a best run that was too short. It now counts the longest stretch with at most one missed day in each week.",
+          "New Event: switching between Event and Reminder keeps what you typed and the day and time. A time you picked in the timeline or in Free Time stays when you make it a reminder instead, in Quick Add and in the full form.",
+          "Smaller fixes and a tidier inside."
+        ],
+        "de": [
+          "Bei einer Gewohnheit mit 1 Joker pro Woche konnte die beste Serie zu kurz ausfallen. Jetzt zählt die längste Strecke mit höchstens einem verpassten Tag pro Woche.",
+          "Neues Ereignis: Beim Wechsel zwischen Ereignis und Erinnerung bleiben Text, Tag und Uhrzeit erhalten. Eine in der Zeitleiste oder unter „Freie Zeit“ gewählte Uhrzeit bleibt, wenn du stattdessen eine Erinnerung anlegst – beim schnellen Hinzufügen und im vollen Formular.",
+          "Kleinere Korrekturen und aufgeräumter Code."
+        ],
+        "es": [
+          "Un hábito con 1 comodín por semana podía mostrar una mejor racha demasiado corta. Ahora cuenta el tramo más largo con como mucho un día fallado por semana.",
+          "Nuevo evento: al cambiar entre Evento y Recordatorio se conservan el texto, el día y la hora. Una hora elegida en la línea de tiempo o en «Tiempo libre» se mantiene si lo conviertes en recordatorio, en el añadido rápido y en el formulario completo.",
+          "Pequeñas correcciones y un interior más ordenado."
+        ],
+        "fr": [
+          "Une habitude avec 1 joker par semaine pouvait afficher une meilleure série trop courte. Elle compte maintenant la plus longue période avec au plus un jour manqué par semaine.",
+          "Nouvel événement : passer d’Événement à Rappel garde le texte saisi, le jour et l’heure. Une heure choisie dans la chronologie ou dans « Temps libre » reste si vous en faites un rappel, en ajout rapide comme dans le formulaire complet.",
+          "Petites corrections et un intérieur plus soigné."
+        ],
+        "it": [
+          "Un’abitudine con 1 jolly a settimana poteva mostrare una serie migliore troppo corta. Ora conta il tratto più lungo con al massimo un giorno saltato per settimana.",
+          "Nuovo evento: passando da Evento a Promemoria restano il testo, il giorno e l’ora. Un orario scelto nella timeline o in «Tempo libero» resta se lo trasformi in promemoria, nell’aggiunta rapida e nel modulo completo.",
+          "Piccole correzioni e un interno più ordinato."
+        ],
+        "ja": [
+          "週1回お休みパスのある習慣で、自己ベストが短く表示されることがありました。各週の未達が1日以内である最長の期間を数えるようになりました。",
+          "新規イベント：「イベント」と「リマインダー」を切り替えても、入力した内容と日時が保たれます。タイムラインや「空き時間」で選んだ時刻は、リマインダーに切り替えてもそのまま残ります（クイック追加とフル入力の両方）。",
+          "細かな修正と内部の整理。"
+        ],
+        "ko": [
+          "주 1회 프리 패스가 있는 습관에서 최고 기록이 짧게 표시될 수 있었습니다. 이제 매주 놓친 날이 하루 이하인 가장 긴 구간을 셉니다.",
+          "새로운 이벤트: 이벤트와 미리 알림 사이를 전환해도 입력한 내용과 날짜, 시간이 유지됩니다. 타임라인이나 “빈 시간”에서 고른 시간은 미리 알림으로 바꿔도 그대로 남습니다(빠른 추가와 전체 양식 모두).",
+          "자잘한 수정과 내부 정리."
+        ],
+        "pt-BR": [
+          "Um hábito com 1 coringa por semana podia mostrar uma melhor sequência curta demais. Agora conta o trecho mais longo com no máximo um dia perdido por semana.",
+          "Novo evento: alternar entre Evento e Lembrete mantém o texto, o dia e a hora. Um horário escolhido na linha do tempo ou em “Tempo livre” continua lá se você criar um lembrete, na adição rápida e no formulário completo.",
+          "Pequenas correções e um interior mais organizado."
+        ],
+        "zh-Hans": [
+          "设有“每周 1 张豁免券”的习惯，最佳纪录可能显示得偏短。现在会计算每周最多错过一天的最长连续区间。",
+          "新建事件：在“事件”和“提醒事项”之间切换时，会保留输入的内容以及日期和时间。在时间线或“空闲时间”中选的时间，改为提醒事项后依然保留（快速添加和完整表单都适用）。",
+          "细节修正与内部整理。"
+        ],
+        "zh-Hant": [
+          "設有「每週 1 張豁免券」的習慣，最佳紀錄可能顯示得偏短。現在會計算每週最多錯過一天的最長連續區間。",
+          "新增行程：在「行程」和「提醒事項」之間切換時，會保留輸入的內容以及日期和時間。在時間軸或「空閒時間」中選的時間，改為提醒事項後依然保留（快速加入和完整表單皆適用）。",
+          "細節修正與內部整理。"
+        ]
+      }
+    },
+    {
       "id": "ios-2.3.2",
       "version": "2.3.2",
       "platforms": [
