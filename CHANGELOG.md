@@ -4,6 +4,34 @@ The same notes as a page, which Day's Settings → What's New opens: <https://en
 
 What changed in each version of Day, newest first. Day comes from the [App Store](https://apps.apple.com/app/day-calendar/id6822896434), which delivers updates itself, so there is no separate update feed; these are the notes from the store's "What's New", with what each version added on top of the one before.
 
+## 2.3.3 · iPhone and iPad
+
+- A habit’s card now shows its streak at a glance: a flame with the current run in days, weeks or months, and your latest days as a chain – done, missed, forgiven, and today if it’s still due.
+- Under the streak: how often it’s done, your best run, the weeks a weekly goal was met, and for a habit you track a number, its latest value (tap to log a new one). “Record!” shows when your current run is your best.
+- Milestones under the chain light up as your best run reaches them.
+- Mark as Completed fills today’s link in the chain before the card closes, so you see the streak grow.
+- A habit’s settings now fold away under Adjust Habit, and a free pass is part of the goal: choose “With a Free Pass a Week” instead of a separate switch.
+
+Fixes:
+
+- A habit with a free pass a week could show a best run that was too short. It now counts the longest stretch with at most one missed day in each week.
+- New Event: switching between Event and Reminder keeps what you typed and the day and time. A time you picked in the timeline or in Free Time stays when you make it a reminder instead, in Quick Add and in the full form.
+- Smaller fixes and a tidier inside.
+
+## 2.3.3 · Mac
+
+- A habit’s card now shows its streak at a glance: a flame with the current run in days, weeks or months, and your latest days as a chain – done, missed, forgiven, and today if it’s still due.
+- Under the streak: how often it’s done, your best run, the weeks a weekly goal was met, and for a habit you track a number, its latest value (tap to log a new one). “Record!” shows when your current run is your best.
+- Milestones under the chain light up as your best run reaches them.
+- Mark as Completed fills today’s link in the chain before the card closes, so you see the streak grow.
+- A habit’s settings now fold away under Adjust Habit, and a free pass is part of the goal: choose “With a Free Pass a Week” instead of a separate switch.
+
+Fixes:
+
+- A habit with a free pass a week could show a best run that was too short. It now counts the longest stretch with at most one missed day in each week.
+- New Event: switching between Event and Reminder keeps what you typed and the day and time. A time you picked in the timeline or in Free Time stays when you make it a reminder instead, in Quick Add and in the full form.
+- Smaller fixes and a tidier inside.
+
 ## 2.3.2 · iPhone and iPad
 
 - Settings › Reminders › Late Repeats Move Along: a repeating reminder you tick off days late comes again counted from the day you did it, also when it repeats on several days.
