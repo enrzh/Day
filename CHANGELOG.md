@@ -4,6 +4,53 @@ The same notes as a page, which Day's Settings → What's New opens: <https://en
 
 What changed in each version of Day, newest first. Day comes from the [App Store](https://apps.apple.com/app/day-calendar/id6822896434), which delivers updates itself, so there is no separate update feed; these are the notes from the store's "What's New", with what each version added on top of the one before.
 
+## 2.3.4 · iPhone and iPad
+
+- Habits done several times a day: set Per Day (2× to 12×) on a repeating reminder’s card. Tap the circle in the list to count one; the card shows a ring with Count One, Take One Back and Skip, and the last one ticks the reminder off.
+- Remind Every (1 to 4 hours) nudges you after the habit’s time until 9 pm while the day isn’t done, says how far you’ve come, and lets you count one right from the notification.
+- With iCloud Sync on, habit counts and settings follow you to your other devices. Counting on your iPhone and Mac at the same time adds up.
+- A habit’s settings are grouped as in Settings: Rules, Goal (with this week as dots) and Values.
+- Siri works without Apple’s Reminders and Calendar apps (iOS 27): “Remind me …” and “Add to my calendar” go straight into Day’s default list and calendar.
+- Siri understands a whole sentence: “Remind me tomorrow at 1 pm to go to school” becomes “Go to school” at 1 pm. Add Reminder and Add Event ask the way Apple’s apps do and answer with a small card. Siri also knows Day as “Day Calendar”.
+- Siri Code Word (Settings › AI & Siri): pick a word of your own in your language and add it to Shortcuts. Say it, then the sentence, and Day tells a reminder from an event by itself.
+- Convert in the ⋯ menu: a reminder becomes an event and an event a reminder, with title, notes, link, time, repeat, alerts, place, star and photo. Day first tells you what the other kind can’t hold, and most of it comes back when you convert back. Undo works too.
+- On iPhone, Month folds to the selected week: drag the grabber, the month or the week up and the day’s list gets the screen; drag down for the whole month. The month follows your finger, and (i) unfolds it to show event names.
+- Up Next counts down: in the last quarter hour before an event its colour bar fills, and while the event is on the bar empties as it passes. Events that are on show the same in the day’s lists.
+- Pinching between Month, Week Overview and Year follows your fingers and springs back if you don’t go far; spreading a month on the year page opens it. An event card from Week Overview grows out of its row, and an event dragged on the timeline glides from one quarter hour to the next, its time counting along.
+- On-Device AI and the Siri Code Word are now one page in Settings: AI & Siri.
+- Swipes keep your finger’s speed: the week strip and the day’s list glide on from where you let go, and the next day comes in under your finger as you swipe the list.
+
+Fixes:
+
+- A habit done several times a day isn’t marked Overdue after its time (the card says “2 of 8 Today”), and its If Not Done rule waits until the day is over.
+- The card’s buttons fit on one line; Skip becomes its symbol when space is short.
+- A one-off reminder’s card no longer opens with a Reminder heading. Habits keep theirs.
+- A finger lifting at the end of a pinch no longer selects a day or a month.
+- Smaller fixes and a tidier inside.
+
+## 2.3.4 · Mac
+
+- Habits done several times a day: set Per Day (2× to 12×) on a repeating reminder’s card. Click the circle in the list to count one; the card shows a ring with Count One, Take One Back and Skip, and the last one ticks the reminder off.
+- Remind Every (1 to 4 hours) nudges you after the habit’s time until 9 pm while the day isn’t done, says how far you’ve come, and lets you count one right from the notification.
+- With iCloud Sync on, habit counts and settings follow you to your other devices. Counting on your Mac and iPhone at the same time adds up.
+- A habit’s settings are grouped as in Settings: Rules, Goal (with this week as dots) and Values.
+- Siri works without Apple’s Reminders and Calendar apps (macOS 27): “Remind me …” and “Add to my calendar” go straight into Day’s default list and calendar.
+- Siri understands a whole sentence: “Remind me tomorrow at 1 pm to go to school” becomes “Go to school” at 1 pm. Add Reminder and Add Event ask the way Apple’s apps do and answer with a small card. Siri also knows Day as “Day Calendar”.
+- Siri Code Word (Settings › AI & Siri): pick a word of your own in your language and add it to Shortcuts. Say it, then the sentence, and Day tells a reminder from an event by itself.
+- Convert in the ⋯ menu: a reminder becomes an event and an event a reminder, with title, notes, link, time, repeat, alerts, place, star and photo. Day first tells you what the other kind can’t hold, and most of it comes back when you convert back. Undo works too.
+- Up Next counts down: in the last quarter hour before an event its colour bar fills, and while the event is on the bar empties as it passes. Events that are on show the same in the day’s lists.
+- Pinching on the trackpad between Month, Week Overview and Year follows your fingers and springs back if you don’t go far. An event card from Week Overview grows out of its row, an event dragged on the timeline glides from one quarter hour to the next, and cards, menus and hover settle smoothly from where they are.
+- On-Device AI and the Siri Code Word are now one page in Settings: AI & Siri.
+- Swiping the week strip with the trackpad keeps your fingers’ speed and glides on from where you let go.
+
+Fixes:
+
+- A habit done several times a day isn’t marked Overdue after its time (the card says “2 of 8 Today”), and its If Not Done rule waits until the day is over.
+- The card’s buttons fit on one line; Skip becomes its symbol when space is short.
+- A one-off reminder’s card no longer opens with a Reminder heading. Habits keep theirs.
+- A finger lifting at the end of a pinch no longer selects a day or a month.
+- Smaller fixes and a tidier inside.
+
 ## 2.3.3 · iPhone and iPad
 
 - A habit’s card now shows its streak at a glance: a flame with the current run in days, weeks or months, and your latest days as a chain – done, missed, forgiven, and today if it’s still due.
