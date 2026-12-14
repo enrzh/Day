@@ -19,6 +19,7 @@
           "Convert in the ⋯ menu: a reminder becomes an event and an event a reminder, with title, notes, link, time, repeat, alerts, place, star and photo. Day first tells you what the other kind can’t hold, and most of it comes back when you convert back. Undo works too.",
           "On iPhone, Month folds to the selected week: drag the grabber, the month or the week up and the day’s list gets the screen; drag down for the whole month. The month follows your finger, and (i) unfolds it to show event names.",
           "Up Next counts down: in the last quarter hour before an event its colour bar fills, and while the event is on the bar empties as it passes. Events that are on show the same in the day’s lists.",
+          "Tapping something in the Up Next list opens its card right there, growing out of its row, and closing it takes you back to the list.",
           "Pinching between Month, Week Overview and Year follows your fingers and springs back if you don’t go far; spreading a month on the year page opens it. An event card from Week Overview grows out of its row, and an event dragged on the timeline glides from one quarter hour to the next, its time counting along.",
           "On-Device AI and the Siri Code Word are now one page in Settings: AI & Siri.",
           "Swipes keep your finger’s speed: the week strip and the day’s list glide on from where you let go, and the next day comes in under your finger as you swipe the list."
@@ -34,6 +35,7 @@
           "Umwandeln im ⋯-Menü: Aus einer Erinnerung wird ein Ereignis und umgekehrt, mit Titel, Notizen, Link, Uhrzeit, Wiederholung, Hinweisen, Ort, Stern und Foto. Day sagt vorher, was die andere Art nicht aufnehmen kann; das meiste kommt beim Zurückwandeln wieder. Widerrufen geht auch.",
           "Auf dem iPhone klappt der Monat auf die gewählte Woche zusammen: Zieh den Griff, den Monat oder die Woche nach oben, und die Tagesliste bekommt den Bildschirm; nach unten kommt der ganze Monat zurück. Der Monat folgt dabei dem Finger, und (i) klappt ihn mit den Terminnamen wieder auf.",
           "„Als Nächstes“ zählt herunter: In der letzten Viertelstunde vor einem Termin füllt sich sein Farbbalken, und während der Termin läuft, leert er sich. Laufende Termine zeigen das auch in den Tageslisten.",
+          "Ein Tipp auf einen Eintrag in der Liste „Als Nächstes“ öffnet seine Karte direkt dort, aus seiner Zeile heraus, und beim Schließen bist du wieder in der Liste.",
           "Das Zusammenziehen zwischen Monat, Wochenübersicht und Jahr folgt deinen Fingern und federt zurück, wenn du nicht weit genug gehst; ein Monat auf der Jahresseite öffnet sich durch Auseinanderziehen. Eine Terminkarte aus der Wochenübersicht wächst aus ihrer Zeile, und ein gezogener Termin gleitet auf der Zeitleiste von Viertelstunde zu Viertelstunde, die Uhrzeit zählt mit.",
           "„KI auf dem Gerät“ und das Siri-Codewort sind jetzt eine Seite in den Einstellungen: KI & Siri.",
           "Wischen behält das Tempo deines Fingers: Wochenstreifen und Tagesliste gleiten von dort weiter, wo du loslässt, und beim Wischen der Liste kommt der nächste Tag unter dem Finger herein."
@@ -49,6 +51,7 @@
           "Convertir en el menú ⋯: un recordatorio pasa a ser un evento y un evento un recordatorio, con título, notas, enlace, hora, repetición, avisos, lugar, estrella y foto. Day te dice antes lo que el otro tipo no puede guardar, y casi todo vuelve al convertirlo de nuevo. También se puede deshacer.",
           "En el iPhone, Mes se pliega a la semana seleccionada: arrastra hacia arriba el tirador, el mes o la semana y la lista del día ocupa la pantalla; hacia abajo vuelve el mes entero. El mes sigue a tu dedo, y (i) lo despliega para mostrar los nombres de los eventos.",
           "A continuación hace una cuenta atrás: en el último cuarto de hora antes de un evento su barra de color se llena, y mientras el evento está en curso se vacía. Los eventos en curso muestran lo mismo en las listas del día.",
+          "Al tocar algo en la lista de A continuación, su tarjeta se abre ahí mismo, creciendo desde su fila, y al cerrarla vuelves a la lista.",
           "Pellizcar entre Mes, Resumen semanal y Año sigue a tus dedos y vuelve atrás si no llegas lejos; separar los dedos sobre un mes en la página del año lo abre. La tarjeta de un evento del Resumen semanal crece desde su fila, y un evento arrastrado en la línea de tiempo se desliza de un cuarto de hora al siguiente mientras su hora cuenta.",
           "La IA en el dispositivo y la palabra clave de Siri son ahora una sola página en Ajustes: IA y Siri.",
           "Los deslizamientos conservan la velocidad de tu dedo: la tira de la semana y la lista del día siguen desde donde sueltas, y al deslizar la lista el día siguiente entra bajo tu dedo."
@@ -64,6 +67,7 @@
           "Convertir dans le menu ⋯ : un rappel devient un événement et un événement un rappel, avec titre, notes, lien, heure, répétition, alertes, lieu, étoile et photo. Day indique d’abord ce que l’autre type ne peut pas garder, et presque tout revient en reconvertissant. Annuler fonctionne aussi.",
           "Sur iPhone, Mois se replie sur la semaine choisie : faites glisser vers le haut la poignée, le mois ou la semaine, et la liste du jour prend l’écran ; vers le bas, le mois revient. Le mois suit votre doigt, et (i) le déplie pour afficher les noms des évènements.",
           "À suivre fait un compte à rebours : dans le dernier quart d’heure avant un évènement, sa barre de couleur se remplit, et pendant l’évènement elle se vide. Les évènements en cours font de même dans les listes du jour.",
+          "Toucher un élément de la liste À suivre ouvre sa fiche sur place, depuis sa ligne, et la fermer vous ramène à la liste.",
           "Le pincement entre Mois, Aperçu de la semaine et Année suit vos doigts et revient en place si vous n’allez pas assez loin ; écarter les doigts sur un mois de l’année l’ouvre. La fiche d’un évènement de l’Aperçu de la semaine grandit depuis sa ligne, et un évènement déplacé sur la chronologie glisse d’un quart d’heure à l’autre, son heure défilant.",
           "L’IA sur l’appareil et le mot-clé Siri forment désormais une seule page dans Réglages : IA et Siri.",
           "Les balayages gardent la vitesse de votre doigt : la bande de la semaine et la liste du jour continuent depuis l’endroit où vous lâchez, et le jour suivant arrive sous votre doigt quand vous balayez la liste."
@@ -79,6 +83,7 @@
           "Converti nel menu ⋯: un promemoria diventa un evento e un evento un promemoria, con titolo, note, link, ora, ripetizione, avvisi, luogo, stella e foto. Day dice prima cosa l’altro tipo non può tenere, e quasi tutto torna riconvertendo. Si può anche annullare.",
           "Su iPhone, Mese si chiude sulla settimana scelta: trascina verso l’alto la maniglia, il mese o la settimana e l’elenco del giorno prende lo schermo; verso il basso torna il mese intero. Il mese segue il dito, e (i) lo riapre per mostrare i nomi degli eventi.",
           "Prossimo fa il conto alla rovescia: nell’ultimo quarto d’ora prima di un evento la sua barra colorata si riempie, e mentre l’evento è in corso si svuota. Gli eventi in corso fanno lo stesso negli elenchi del giorno.",
+          "Toccando un elemento nell’elenco Prossimo, la sua scheda si apre lì, crescendo dalla sua riga, e chiudendola torni all’elenco.",
           "Il pinch tra Mese, Panoramica settimanale e Anno segue le dita e torna indietro se non vai abbastanza lontano; allargando le dita su un mese nella pagina dell’anno lo apri. La scheda di un evento dalla Panoramica settimanale cresce dalla sua riga, e un evento trascinato sulla timeline scorre da un quarto d’ora al successivo con l’orario che conta.",
           "L’IA sul dispositivo e la parola chiave di Siri sono ora un’unica pagina in Impostazioni: IA e Siri.",
           "Gli swipe mantengono la velocità del dito: la striscia della settimana e l’elenco del giorno proseguono da dove lasci, e scorrendo l’elenco il giorno dopo entra sotto il dito."
@@ -94,6 +99,7 @@
           "⋯メニューの「変換」：リマインダーをイベントに、イベントをリマインダーに。タイトル、メモ、リンク、時刻、繰り返し、通知、場所、スター、写真を引き継ぎます。変換前に相手の種類が保持できない項目を知らせ、元に戻す変換でほとんどが復元されます。取り消しもできます。",
           "iPhoneでは月表示を選んだ週に折りたためます。つまみ、月、または週を上にドラッグすると日のリストが画面を使い、下にドラッグすると月全体に戻ります。月は指についてきて、(i)を押すとイベント名を表示して広がります。",
           "「次の予定」がカウントダウン：イベント前の最後の15分でカラーバーが満ちていき、イベント中は進むにつれて減っていきます。進行中のイベントは日のリストでも同じように表示されます。",
+          "「次の予定」のリストで項目をタップすると、その行から広がるようにその場でカードが開き、閉じるとリストに戻ります。",
           "月、週の概要、年の間のピンチが指についてきて、十分に動かさなければ元に戻ります。年のページで月を広げると開きます。週の概要からのイベントカードは行から広がり、タイムライン上でドラッグしたイベントは15分ずつ滑らかに動き、時刻も一緒に進みます。",
           "「デバイス上のAI」とSiriのキーワードが、設定の1ページ「AIとSiri」にまとまりました。",
           "スワイプは指の速さを保ちます。週のストリップと日のリストは指を離したところから滑り続け、リストをスワイプすると次の日が指の下から入ってきます。"
@@ -109,6 +115,7 @@
           "⋯ 메뉴의 변환: 미리 알림을 이벤트로, 이벤트를 미리 알림으로 바꾸며 제목, 메모, 링크, 시간, 반복, 알림, 장소, 별표, 사진을 가져갑니다. 변환 전에 다른 종류가 담을 수 없는 항목을 알려 주고, 다시 변환하면 대부분 돌아옵니다. 실행 취소도 됩니다.",
           "iPhone에서 월 보기를 선택한 주로 접을 수 있습니다. 손잡이, 월 또는 주를 위로 드래그하면 그날의 목록이 화면을 차지하고, 아래로 드래그하면 월 전체가 돌아옵니다. 월이 손가락을 따라오며, (i)를 누르면 이벤트 이름과 함께 다시 펼쳐집니다.",
           "다음 일정이 카운트다운합니다. 이벤트 전 마지막 15분 동안 색상 막대가 차오르고, 이벤트가 진행되는 동안에는 줄어듭니다. 진행 중인 이벤트는 그날의 목록에서도 같이 표시됩니다.",
+          "다음 일정 목록에서 항목을 탭하면 그 행에서 펼쳐지듯 바로 카드가 열리고, 닫으면 목록으로 돌아갑니다.",
           "월, 주간 개요, 연도 사이의 핀치가 손가락을 따라오고 충분히 움직이지 않으면 되돌아갑니다. 연도 페이지에서 월을 벌리면 열립니다. 주간 개요의 이벤트 카드는 해당 줄에서 커지고, 타임라인에서 드래그한 이벤트는 15분 단위로 부드럽게 움직이며 시간도 함께 바뀝니다.",
           "기기 내 AI와 Siri 키워드가 이제 설정의 한 페이지, 'AI 및 Siri'입니다.",
           "스와이프가 손가락의 속도를 유지합니다. 주 스트립과 그날의 목록은 손을 뗀 곳에서 계속 미끄러지고, 목록을 스와이프하면 다음 날이 손가락 아래로 들어옵니다."
@@ -124,6 +131,7 @@
           "Converter no menu ⋯: um lembrete vira evento e um evento vira lembrete, com título, notas, link, horário, repetição, alertas, local, estrela e foto. Antes, o Day diz o que o outro tipo não consegue guardar, e quase tudo volta ao converter de novo. Também dá para desfazer.",
           "No iPhone, Mês se recolhe na semana selecionada: arraste para cima a alça, o mês ou a semana e a lista do dia ocupa a tela; para baixo, o mês inteiro volta. O mês acompanha o dedo, e (i) o abre para mostrar os nomes dos eventos.",
           "A Seguir faz contagem regressiva: no último quarto de hora antes de um evento sua barra colorida se enche, e enquanto o evento acontece ela se esvazia. Eventos em andamento mostram o mesmo nas listas do dia.",
+          "Tocar em algo na lista A seguir abre o cartão ali mesmo, crescendo a partir da linha, e fechá-lo leva você de volta à lista.",
           "O gesto de pinça entre Mês, Visão geral da semana e Ano acompanha seus dedos e volta se você não for longe; afastar os dedos sobre um mês na página do ano o abre. O cartão de um evento da Visão geral da semana cresce a partir da sua linha, e um evento arrastado na linha do tempo desliza de um quarto de hora ao próximo, com o horário acompanhando.",
           "A IA no dispositivo e a palavra-chave da Siri agora são uma só página em Ajustes: IA e Siri.",
           "Os deslizes mantêm a velocidade do dedo: a faixa da semana e a lista do dia seguem de onde você solta, e ao deslizar a lista o próximo dia entra sob o dedo."
@@ -139,6 +147,7 @@
           "⋯ 菜单中的“转换”：提醒事项变成日程，日程变成提醒事项，并带上标题、备注、链接、时间、重复、提醒、地点、星标和照片。转换前 Day 会告诉你另一类无法保存的内容，转换回来时大部分都会恢复。也可以撤销。",
           "在 iPhone 上，月视图可折叠为所选的一周：向上拖动把手、月份或这一周，当天列表便占满屏幕；向下拖动则回到整月。月份跟随手指移动，点 (i) 会展开并显示日程名称。",
           "“即将开始”会倒计时：日程开始前的最后一刻钟，它的颜色条逐渐填满；日程进行时，颜色条随时间减少。进行中的日程在当天列表中也会这样显示。",
+          "在“即将开始”列表中轻点一项，会从它所在的行就地展开卡片，关闭后回到列表。",
           "在月、周概览和年之间捏合会跟随手指，幅度不够时会弹回；在年页面上张开一个月即可打开它。从周概览打开的日程卡片会从所在行展开，在时间轴上拖动的日程会一刻钟一刻钟地平滑移动，时间也随之变化。",
           "“设备端 AI”和 Siri 口令现在合并为设置中的一页：AI 与 Siri。",
           "滑动保持手指的速度：周条和当天列表从你松手的地方继续滑动，滑动列表时下一天会从手指下方进入。"
@@ -154,6 +163,7 @@
           "⋯ 選單中的「轉換」：提醒事項變成行程，行程變成提醒事項，並帶上標題、備忘錄、連結、時間、重複、提醒、地點、星號和照片。轉換前 Day 會告訴你另一類無法保存的內容，轉換回來時大部分都會恢復。也可以撤銷。",
           "在 iPhone 上，月檢視可收合成所選的一週：向上拖移把手、月份或這一週，當天列表便佔滿螢幕；向下拖移則回到整個月。月份跟著手指移動，點 (i) 會展開並顯示行程名稱。",
           "「接下來」會倒數：行程開始前的最後一刻鐘，它的顏色條逐漸填滿；行程進行時，顏色條隨時間減少。進行中的行程在當天列表中也會這樣顯示。",
+          "在「接下來」列表中點一下項目，卡片會從該行就地展開，關閉後回到列表。",
           "在月、週概覽和年之間捏合會跟著手指，幅度不夠時會彈回；在年頁面上張開一個月即可打開它。從週概覽打開的行程卡片會從所在列展開，在時間軸上拖移的行程會一刻鐘一刻鐘地平滑移動，時間也隨之變化。",
           "「裝置端 AI」和 Siri 口令現在合併為設定中的一頁：AI 與 Siri。",
           "滑動保持手指的速度：週列和當天列表從你放開的地方繼續滑動，滑動列表時下一天會從手指下方進入。"
