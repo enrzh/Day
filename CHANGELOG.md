@@ -16,6 +16,7 @@ What changed in each version of Day, newest first. Day comes from the [App Store
 - Convert in the ⋯ menu: a reminder becomes an event and an event a reminder, with title, notes, link, time, repeat, alerts, place, star and photo. Day first tells you what the other kind can’t hold, and most of it comes back when you convert back. Undo works too.
 - On iPhone, Month folds to the selected week: drag the grabber, the month or the week up and the day’s list gets the screen; drag down for the whole month. The month follows your finger, and (i) unfolds it to show event names.
 - Up Next counts down: in the last quarter hour before an event its colour bar fills, and while the event is on the bar empties as it passes. Events that are on show the same in the day’s lists.
+- Tapping something in the Up Next list opens its card right there, growing out of its row, and closing it takes you back to the list.
 - Pinching between Month, Week Overview and Year follows your fingers and springs back if you don’t go far; spreading a month on the year page opens it. An event card from Week Overview grows out of its row, and an event dragged on the timeline glides from one quarter hour to the next, its time counting along.
 - On-Device AI and the Siri Code Word are now one page in Settings: AI & Siri.
 - Swipes keep your finger’s speed: the week strip and the day’s list glide on from where you let go, and the next day comes in under your finger as you swipe the list.
