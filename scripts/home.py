@@ -21,11 +21,29 @@ META = {
              "iOS 18 or macOS 15 (Apple silicon) and later · Buy once, no subscription · No Day account · No tracking"),
 }
 
-HERO = [
-    ("iphone-month", ("Monat mit den Terminen des Tages darunter", "Month with the day's events underneath")),
-    ("iphone-week", ("Woche mit Terminen als farbige Blöcke", "Week with events as colored blocks")),
-    ("iphone-event", ("Karte eines Termins mit Route und Karte", "An event's card with directions and a map")),
-    ("iphone-reminders", ("Erinnerungen mit Heute, Geplant, Alle und deinen Listen", "Reminders with Today, Scheduled, All and your lists")),
+# The Quick Add example the visitor can play: button, what is typed, then the rows Day shows.
+DEMO = {
+    "h2": ("Schreib es, wie du es sagst.", "Write it the way you say it."),
+    "p": ("Day macht aus einem Satz einen Termin oder eine Erinnerung und zeigt dir, was es verstanden hat.",
+          "Day turns a sentence into an event or a reminder and shows you what it understood."),
+    "try": ("Beispiel wählen", "Pick an example"),
+    "items": [
+        (("Essen", "Lunch"), ("Mittagessen mit Anna morgen um 13 Uhr", "Lunch with Anna tomorrow at 1pm"),
+         ("Ereignis", "Event"), ("Mittagessen mit Anna", "Lunch with Anna"), ("Morgen, 13:00 – 14:00", "Tomorrow, 1:00 – 2:00 PM"), "orange"),
+        (("Zahnarzt", "Dentist"), ("Zahnarzt am Freitag um 8:30", "Dentist on Friday at 8:30am"),
+         ("Ereignis", "Event"), ("Zahnarzt", "Dentist"), ("Freitag, 8:30 – 9:30", "Friday, 8:30 – 9:30 AM"), "blue"),
+        (("Packen", "Packing"), ("Für Lissabon packen morgen um 20 Uhr", "Pack for Lisbon tomorrow at 8pm"),
+         ("Erinnerung", "Reminder"), ("Für Lissabon packen", "Pack for Lisbon"), ("Morgen, 20:00", "Tomorrow, 8:00 PM"), "teal"),
+    ],
+}
+
+# The tiles under it: drawing, link to section (by position in SECTIONS), heading, text.
+TILES = [
+    ("habit", 4, ("Serien, die motivieren", "Streaks that keep you going"), ("Und ein Joker, wenn mal ein Tag ausfällt.", "And a free pass for the day you miss.")),
+    ("widget", 5, ("Das Nächste auf dem Home-Bildschirm", "What's next on your Home Screen"), ("Widgets in jeder Größe, mit deinen Terminen.", "Widgets in every size, with your events.")),
+    ("siri", 6, ("Frag einfach Siri", "Just ask Siri"), ("Auch auf der Apple Watch.", "On your Apple Watch too.")),
+    ("leave", 8, ("Pünktlich losgehen", "Leave on time"), ("Day kennt den Weg und sagt Bescheid.", "Day knows the way and tells you.")),
+    ("free", 9, ("Freie Zeit finden", "Find free time"), ("Die Lücken der nächsten fünf Tage.", "The gaps of the next five days.")),
 ]
 
 # id, short name for the list of contents, heading, intro, pictures, [(heading, text)]
@@ -33,7 +51,7 @@ SECTIONS = [
     ("ansichten", "views", ("Ansichten", "Views"), ("Sechs Ansichten, eine Geste", "Six views, one gesture"),
      ("Zieh zwei Finger zusammen oder auseinander, und du kommst vom Tag bis zum Jahr. Die Ansicht folgt deinen Fingern.",
       "Pinch in or spread two fingers to get from a day to the whole year. The view follows your fingers."),
-     [("iphone-overview", ("Wochenübersicht mit einer Karte je Tag", "Week Overview with a card for each day"))],
+     [("iphone-overview", ("Wochenübersicht mit einer Karte je Tag", "Week Overview with a card for each day")), ("iphone-week", ("Woche mit Terminen als farbige Blöcke", "Week with events as colored blocks"))],
      [(("Tag, 3 Tage und Woche", "Day, 3 Days and Week"),
        ("Eine Zeitleiste mit roter Linie für jetzt. Zieh senkrecht zusammen oder auseinander, um die Stunden zu zoomen. Auf Wunsch stehen die Stunden einer zweiten Zeitzone daneben, und lange Namen drehen sich in schmalen Blöcken senkrecht.",
         "A timeline with a red line at now. Pinch up and down to zoom the hours. If you like, a second time zone's hours stand beside yours, and long names turn upright in narrow blocks.")),
@@ -50,7 +68,7 @@ SECTIONS = [
     ("termine", "events", ("Termine", "Events"), ("Anlegen, verschieben, rückgängig machen", "Create, move, undo"),
      ("Day liest und schreibt die Kalender auf deinem Gerät. Was du änderst, zeigt jede andere Kalender-App auch.",
       "Day reads and writes the calendars on your device. Whatever you change shows in every other calendar app too."),
-     [("iphone-day", ("Tagesansicht mit Zeitleiste", "Day view with its timeline"))],
+     [("iphone-event", ("Karte eines Termins mit Route und Karte", "An event's card with directions and a map")), ("iphone-day", ("Tagesansicht mit Zeitleiste", "Day view with its timeline"))],
      [(("Verschieben per Ziehen", "Drag to move"),
        ("Halte einen Termin und zieh ihn auf eine andere Zeit oder oben auf einen anderen Tag. Halte eine freie Stelle für einen neuen Termin. „Widerrufen“ erscheint danach für ein paar Sekunden.",
         "Touch and hold an event, then drag it to another time, or up onto another day. Hold an empty spot for a new event. Undo shows for a few seconds afterwards.")),
@@ -90,7 +108,7 @@ SECTIONS = [
     ("erinnerungen", "reminders", ("Erinnerungen", "Reminders"), ("Erinnerungen, direkt im Kalender", "Reminders, right in the calendar"),
      ("Day zeigt die Erinnerungen aus Apples Erinnerungen-App neben deinen Terminen. Hakst du eine ab, ist sie auch dort erledigt. Das ist aus, bis du es einschaltest.",
       "Day shows the reminders from Apple's Reminders app beside your events. Tick one off and it's done there too. This is off until you turn it on."),
-     [("iphone-reminder", ("Karte einer Erinnerung", "A reminder's card"))],
+     [("iphone-reminders", ("Erinnerungen mit Heute, Geplant, Alle und deinen Listen", "Reminders with Today, Scheduled, All and your lists")), ("iphone-reminder", ("Karte einer Erinnerung", "A reminder's card"))],
      [(("Listen auf deine Art", "Lists your way"),
        ("Heute, Geplant, Alle und Erledigt als Karten, dazu jede Liste, die du magst. Sortiere sie, fasse sie in eigenen Gruppen zusammen und gib ihnen ein Emoji. Eine ganze Liste kann im Kalender als ein Eintrag mit Fortschritt stehen.",
         "Today, Scheduled, All and Completed as cards, plus any list you like. Sort them, put them in groups of your own and give them an emoji. A whole list can stand in the calendar as one entry with its progress.")),
@@ -303,7 +321,8 @@ def build(lang):
     sid = lambda s: s[0] if lang == "de" else s[1]
     w = {"skip": ("Zum Inhalt", "Skip to content"), "features": ("Funktionen", "Features"), "help": ("Hilfe", "Help"), "privacy": ("Datenschutz", "Privacy"),
          "get": ("Im App Store laden", "Download on the App Store"), "see": ("Was Day kann", "See what it does"), "toc": ("Auf dieser Seite", "On this page"),
-         "news": ("Neuigkeiten", "What's New"), "contact": ("Kontakt", "Contact"), "imprint": ("Impressum", "Legal notice")}
+         "news": ("Neuigkeiten", "What's New"), "contact": ("Kontakt", "Contact"), "imprint": ("Impressum", "Legal notice"), "now": ("Jetzt", "Now"),
+         "cta": ("Hol dir deinen Tag zurück.", "Get your day back.")}
     size = {"ipad-month": (1600, 1200), "mac-month": (1600, 1000)}
 
     def img(name, alt, lazy=True):
@@ -311,24 +330,47 @@ def build(lang):
         wd, ht = size.get(name, (506, 1100))
         return f'<img src="{base}{path}" width="{wd}" height="{ht}" alt="{t(alt)}"{" loading=" + chr(34) + "lazy" + chr(34) if lazy else ""}>'
 
+    def phone(name, alt, lazy=True):
+        return f'<div class="phone">{img(name, alt, lazy)}</div>'
+
+    def dot(text):  # The full stop is Day's red dot.
+        return text[:-1] + '<span class="dot">.</span>' if text.endswith(".") else text
+
+    def points(items):
+        return '<dl class="points">' + "".join(f"<div><dt>{t(h)}</dt><dd>{t(p)}</dd></div>" for h, p in items) + "</dl>"
+
+    flips = {"n": 0}
+
     def section(s):
-        pics = "".join(img(*p) for p in s[5])
-        items = "".join(f"<div><dt>{t(h)}</dt><dd>{t(p)}</dd></div>" for h, p in s[6])
         intro = f'<p class="intro">{t(s[4])}</p>' if t(s[4]) else ""
-        body = f'<dl class="points">{items}</dl>'
-        if pics:
-            body = f'<div class="split"><div class="phone">{pics}</div>{body}</div>'
-        return f'''    <section id="{sid(s)}" aria-labelledby="{sid(s)}-h"><div class="wrap">
-      <h2 id="{sid(s)}-h">{t(s[3])}</h2>{intro}
-      {body}
-    </div></section>
+        head = f'<h2 id="{sid(s)}-h">{t(s[3])}</h2>{intro}'
+        if s[5]:
+            flips["n"] += 1
+            cls = "split" + (" flip" if flips["n"] % 2 == 0 else "") + (" pair" if len(s[5]) > 1 else "")
+            body = f'<div class="{cls}"><div class="phones">{"".join(phone(*p) for p in s[5])}</div><div>{head}{points(s[6])}</div></div>'
+        else:
+            body = head + points(s[6]).replace('class="points"', 'class="points cards"')
+        return f'''    <section id="{sid(s)}" class="part" aria-labelledby="{sid(s)}-h"><div class="wrap">{body}</div></section>
 '''
+
     ids = {"devices": ("geraete", "devices")[n], "privacy": ("privat", "private")[n], "help": ("hilfe", "help")[n]}
     toc = [(sid(s), t(s[2])) for s in SECTIONS] + [(ids["devices"], t(DEVICES["nav"])), (sid(PERSONAL), t(PERSONAL[2])), (ids["privacy"], t(PRIVACY["nav"])), (ids["help"], t(w["help"]))]
-    devices = "".join(f'<div class="device{" flip" if i % 2 else ""}"><div><h3>{name}</h3><p>{t(text)}</p></div>{img(pic, alt)}</div>' for i, (name, text, pic, alt) in enumerate(DEVICES["items"]))
-    small = "".join(f"<div><dt>{t(h)}</dt><dd>{t(p)}</dd></div>" for h, p in DEVICES["small"])
+    devices = "".join(f'<figure class="device"><div class="screen">{img(pic, alt)}</div><figcaption><h3>{name}</h3><p>{t(text)}</p></figcaption></figure>' for name, text, pic, alt in DEVICES["items"])
     keys = "".join(f"<div><dt>{' '.join(f'<kbd>{k}</kbd>' if k != '–' else k for k in combo.split(' '))}</dt><dd>{t(what)}</dd></div>" for combo, what in KEYS["rows"])
     faq = "".join(f"<details><summary>{t(q)}</summary><p>{t(a)}</p></details>" for q, a in HELP)
+
+    art = {
+        "habit": f'<div class="streak"><p><b>7</b> {("Tage in Folge", "days in a row")[n]}</p><ol>{"<li></li>" * 7}<li class="today"></li></ol></div>',
+        "widget": f'<div class="mini"><p class="mini-date"><span data-weekday>{("Mi", "Wed")[n]}</span> <b data-day>16</b></p><p class="mini-card"><small>{t(w["now"])}</small><b>{("Fokuszeit", "Focus time")[n]}</b><span>{("bis 11:30", "until 11:30 AM")[n]}</span></p></div>'
+                  f'<div class="mini wide"><p class="row blue"><b>{("Design-Review", "Design review")[n]}</b><span>{("14:00 · Studio 2", "2:00 PM · Studio 2")[n]}</span></p><p class="row orange"><b>{("Mittagessen mit Anna", "Lunch with Anna")[n]}</b><span>{("12:30 · Café Luna", "12:30 PM · Café Luna")[n]}</span></p><p class="row green"><b>{("Laufen", "Run")[n]}</b><span>{("18:30", "6:30 PM")[n]}</span></p></div>',
+        "siri": f'<p class="say">{("„Was steht heute in Day an?“", "“What’s on today in Day?”")[n]}</p>',
+        "leave": f'<div class="route"><span>{("Los um 13:35", "Leave at 1:35")[n]}</span><i></i><span>{("Studio 2, 14:00", "Studio 2, 2:00")[n]}</span></div>',
+        "free": f'<div class="gaps" aria-hidden="true"><i style="--w:2"></i><em style="--w:3">{("45 Min.", "45 min")[n]}</em><i style="--w:1.6"></i><em style="--w:4">{("1 Std.", "1 hr")[n]}</em><i style="--w:2.4"></i></div>',
+    }
+    tiles = "".join(f'<li class="tile {kind}"><a href="#{sid(SECTIONS[at])}"><div class="art">{art[kind]}</div><h3>{t(h)}</h3><p>{t(p)}</p></a></li>' for kind, at, h, p in TILES)
+    first = DEMO["items"][0]
+    buttons = "".join(f'<button type="button" aria-pressed="{"true" if i == 0 else "false"}" data-say="{t(say)}" data-kind="{t(kind)}" data-title="{t(title)}" data-when="{t(when)}" data-color="{color}">{t(label)}</button>'
+                      for i, (label, say, kind, title, when, color) in enumerate(DEMO["items"]))
     nl = "\n"
     return f'''<!doctype html>
 <!-- Built by scripts/home.py: change the texts there. -->
@@ -339,51 +381,70 @@ def build(lang):
   <title>{t(META["title"])}</title>
   <meta name="description" content="{t(META["description"])}">
   <meta name="color-scheme" content="light dark">
+  <meta property="og:title" content="{t(META["title"])}">
+  <meta property="og:description" content="{t(META["description"])}">
   <link rel="alternate" hreflang="{"en" if lang == "de" else "de"}" href="{other}">
   <link rel="icon" href="{base}images/icon.png">
   <link rel="stylesheet" href="{base}site.css">
+  <link rel="stylesheet" href="{base}home.css">
 </head>
-<body>
+<body class="home">
   <a class="skip" href="#main">{t(w["skip"])}</a>
   <header class="top"><div class="wrap bar"><a class="brand" href="./"><img src="{base}images/icon.png" width="32" height="32" alt="">Day</a><nav aria-label="Navigation"><a href="#{sid(SECTIONS[0])}">{t(w["features"])}</a><a href="#{ids["devices"]}">{t(DEVICES["nav"])}</a><a href="{base}changelog/{"de/" if lang == "de" else ""}">{t(w["news"])}</a><a href="#{ids["help"]}">{t(w["help"])}</a><a href="{other}" hreflang="{"en" if lang == "de" else "de"}">{"English" if lang == "de" else "Deutsch"}</a><a class="btn small" href="{STORE}">App Store</a></nav></div></header>
   <main id="main">
-    <div class="wrap hero">
-      <h1>{t(META["h1"])}</h1>
-      <p class="lead">{t(META["lead"])}</p>
-      <div class="actions"><a class="btn" href="{STORE}">{t(w["get"])}</a><a class="btn ghost" href="#{sid(SECTIONS[0])}">{t(w["see"])}</a></div>
-      <p class="fine">{t(META["fine"])}</p>
-      <div class="shots">
-        {(nl + "        ").join(img(*p, lazy=False) for p in HERO)}
+    <div class="hero">
+      <div class="wrap">
+        <h1>{dot(t(META["h1"]))}</h1>
+        <p class="lead">{t(META["lead"])}</p>
+        <div class="actions"><a class="btn" href="{STORE}">{t(w["get"])}</a><a class="btn ghost" href="#{sid(SECTIONS[0])}">{t(w["see"])}</a></div>
+        <p class="fine">{t(META["fine"])}</p>
       </div>
-      <nav class="toc" aria-label="{t(w["toc"])}">{"".join(f'<a href="#{i}">{name}</a>' for i, name in toc)}</nav>
+      <div class="stage">
+        <p class="nowline" aria-hidden="true"><span data-now>{t(w["now"])}</span></p>
+        <div class="wrap devices"><div class="screen">{img("mac-month", DEVICES["items"][1][3], lazy=False)}</div>{phone("iphone-month", ("Monat mit den Terminen des Tages darunter", "Month with the day's events underneath"), lazy=False)}</div>
+      </div>
     </div>
 
+    <section class="demo" aria-labelledby="demo-h"><div class="wrap">
+      <h2 id="demo-h">{dot(t(DEMO["h2"]))}</h2>
+      <p class="intro">{t(DEMO["p"])}</p>
+      <div class="quick">
+        <p class="quick-say"><span data-demo="say">{t(first[1])}</span><i class="caret"></i></p>
+        <div class="quick-got" data-demo="got" data-color="{first[5]}"><span data-demo="kind">{t(first[2])}</span><b data-demo="title">{t(first[3])}</b><span data-demo="when">{t(first[4])}</span></div>
+      </div>
+      <div class="picks" role="group" aria-label="{t(DEMO["try"])}">{buttons}</div>
+    </div></section>
+
+    <div class="wrap"><ul class="tiles">{tiles}</ul></div>
+
+    <nav class="toc" aria-label="{t(w["toc"])}"><div class="wrap">{"".join(f'<a href="#{i}">{name}</a>' for i, name in toc)}</div></nav>
+
 {"".join(section(s) for s in SECTIONS)}
-    <section id="{ids["devices"]}" aria-labelledby="{ids["devices"]}-h"><div class="wrap">
+    <section id="{ids["devices"]}" class="part" aria-labelledby="{ids["devices"]}-h"><div class="wrap">
       <h2 id="{ids["devices"]}-h">{t(DEVICES["h2"])}</h2>
-      {devices}
-      <dl class="points">{small}</dl>
+      <div class="gear">{devices}</div>
+      {points(DEVICES["small"]).replace('class="points"', 'class="points cards"')}
       <h3 class="keys-h">{t(KEYS["h3"])}</h3>
       <dl class="keys">{keys}</dl>
       <p class="fine">{t(KEYS["note"])}</p>
     </div></section>
 {section(PERSONAL)}
-    <section id="{ids["privacy"]}" aria-labelledby="{ids["privacy"]}-h"><div class="narrow">
+    <section id="{ids["privacy"]}" class="part private" aria-labelledby="{ids["privacy"]}-h"><div class="wrap"><div class="panel">
       <h2 id="{ids["privacy"]}-h">{t(PRIVACY["h2"])}</h2>
-      <ul>{"".join(f"<li>{t(p)}</li>" for p in PRIVACY["points"])}</ul>
-      <p>{t(PRIVACY["more"])}</p>
-    </div></section>
+      <div><ul>{"".join(f"<li>{t(p)}</li>" for p in PRIVACY["points"])}</ul>
+      <p>{t(PRIVACY["more"])}</p></div>
+    </div></div></section>
 
-    <section id="{ids["help"]}" aria-labelledby="{ids["help"]}-h"><div class="narrow">
+    <section id="{ids["help"]}" class="part" aria-labelledby="{ids["help"]}-h"><div class="narrow">
       <h2 id="{ids["help"]}-h">{t(w["help"])}</h2>
       <div class="faq">{faq}</div>
       <p class="contact">{("Fragen, Fehler oder Ideen? Schreib an", "Questions, bugs or ideas? Write to")[n]} <a href="mailto:day@aiity.de?subject=Day">day@aiity.de</a>{(" und nenn am besten Gerät, iOS- oder macOS-Version und was genau passiert ist.", ". It helps to name your device, the iOS or macOS version and what exactly happened.")[n]}</p>
     </div></section>
+
+    <div class="end"><img src="{base}images/icon.png" width="96" height="96" alt="" loading="lazy"><h2>{dot(t(w["cta"]))}</h2><a class="btn" href="{STORE}">{t(w["get"])}</a></div>
   </main>
   <footer class="foot"><div class="wrap"><p>Day · {("Teil von", "Part of")[n]} <a href="https://aiity.de">aiity</a></p><nav aria-label="{("Fußzeile", "Footer")[n]}"><a href="{STORE}">App Store</a><a href="{base}changelog/{"de/" if lang == "de" else ""}">{t(w["news"])}</a><a href="privacy.html">{t(w["privacy"])}</a><a href="https://aiity.de/impressum">{t(w["imprint"])}</a><a href="mailto:day@aiity.de">{t(w["contact"])}</a></nav></div></footer>
-<script>(function(){{var K='dayLang',c=document.documentElement.lang,l=document.querySelector('header a[hreflang]');if(!l)return;
-l.addEventListener('click',function(){{try{{localStorage.setItem(K,l.hreflang)}}catch(e){{}}}});
-var s;try{{s=localStorage.getItem(K)}}catch(e){{}}if(s&&s!==c){{var t=document.querySelector('header a[hreflang="'+s+'"]');if(t)location.replace(t.href)}}}})();</script>
+<script src="{base}home.js"></script>
 </body>
 </html>
 '''
