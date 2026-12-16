@@ -157,3 +157,5 @@ Then open <http://localhost:8080/> (German) or <http://localhost:8080/en/> (Engl
 - New screenshots come from the app's demo calendar. Resize to the sizes above, as JPEG, and keep the file names.
 
 Part of [aiity](https://aiity.de) · [hAiity](https://enrzh.github.io/hAiity/)
+
+`access.json` is the app's emergency switch (from 2.4): `true` unlocks every Day whose trial is over. Change it only if telling who paid goes wrong, then push and run `scripts/mirror-aiity.sh`.
