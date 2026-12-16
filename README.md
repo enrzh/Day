@@ -136,7 +136,8 @@ GitHub Pages serves plain HTML and CSS from the root of `main`. No framework, tr
 | `index.html`, `en/index.html` | The home page in German (the site root) and English, both built by `scripts/home.py` |
 | `privacy.html`, `en/privacy.html` | The privacy policy in German and English |
 | `changelog/` | What's New in ten languages, built by `scripts/changelog.py` |
-| `site.css` | One stylesheet for every page, light and dark |
+| `site.css` | The stylesheet every page shares, light and dark |
+| `home.css`, `home.js` | The home page only: its layout, and small extras such as the Quick Add example. The page works without the script |
 | `images/` | The icon and the English screenshots, the German ones in `images/de/`: iPhone at 506 × 1100, iPad and Mac at 1600 wide, as JPEG |
 
 ### Preview
