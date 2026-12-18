@@ -1,6 +1,379 @@
 {
   "releases": [
     {
+      "id": "ios-2.4.0",
+      "version": "2.4.0",
+      "platforms": [
+        "ios",
+        "ipados"
+      ],
+      "features": {
+        "en": [
+          "Free for 3 days: everything in Day works for 3 days from when you start them. To keep it after that, Day Lifetime is one purchase, with Family Sharing and no subscription. Without it your calendar and reminders stay readable.",
+          "Bought Day before? It stays yours, with everything in it, at no extra cost.",
+          "Rewind, in Settings under Looking Back: the last twelve months, each day ringed in the colours of its calendars and lists. Tap a day for its events, their photos and the reminders you ticked off.",
+          "A second look for Day: Editorial. Choose it in Settings › Appearance › Design, and switch back to Classic any time.",
+          "Editorial sets Day on warm paper, with serif month names, dates and times, small spaced labels and fine hairlines instead of filled boxes.",
+          "The month on iPhone: the selected day's list under a \"Today\" heading with a summary, events on a timeline, and what's on now as a card with a progress bar and the minutes left.",
+          "Day, three days and week: serif hours, hairline grid lines and the running event highlighted. Week Overview and Year follow with cards on hairlines and today as a thin ring.",
+          "iPad and Mac: today's list in the sidebar under the small month, and a view switch whose highlight slides between views.",
+          "Event and reminder cards, Up Next, search, Week in Review, Settings, Reminders, the editor and Quick Add all take the new look.",
+          "Widgets and the Apple Watch follow the design you choose, automatically.",
+          "New widgets: Clock puts the next hours on a clock face, Digital Clock shows the time in large numerals with what's on or next.",
+          "Quick Add, Siri and the Watch understand more repeats: several weekdays, working days, every other week, the first or last weekday of a month, and an end date."
+        ],
+        "de": [
+          "3 Tage kostenlos: Alles in Day funktioniert 3 Tage lang, ab dem Moment, in dem du sie startest. Danach behältst du es mit Day Lifetime, einem einmaligen Kauf mit Familienfreigabe und ohne Abo. Ohne ihn bleiben Kalender und Erinnerungen lesbar.",
+          "Day schon gekauft? Dann bleibt alles deins, ohne zusätzliche Kosten.",
+          "Zeitreise, in den Einstellungen unter Rückblick: die letzten zwölf Monate, jeder Tag mit einem Ring in den Farben seiner Kalender und Listen. Ein Tipp auf einen Tag zeigt seine Termine, ihre Fotos und die abgehakten Erinnerungen.",
+          "Ein zweiter Look für Day: Editorial. Du wählst ihn unter Einstellungen › Darstellung › Design und kannst jederzeit zu Klassisch zurück.",
+          "Editorial setzt Day auf warmes Papier, mit Monatsnamen, Daten und Uhrzeiten in Serifenschrift, kleinen gesperrten Überschriften und feinen Haarlinien statt gefüllter Kästen.",
+          "Der Monat auf dem iPhone: die Liste des gewählten Tages unter „Heute“ mit Zusammenfassung, Termine auf einer Zeitleiste und was gerade läuft als Karte mit Fortschrittsbalken und den verbleibenden Minuten.",
+          "Tag, drei Tage und Woche: Stunden in Serifenschrift, Haarlinien im Raster und der laufende Termin hervorgehoben. Wochenübersicht und Jahr folgen mit Karten auf Haarlinien und heute als dünnem Ring.",
+          "iPad und Mac: die Liste von heute in der Seitenleiste unter dem kleinen Monat und eine Ansichtsauswahl, deren Markierung zwischen den Ansichten gleitet.",
+          "Termin- und Erinnerungskarten, „Als Nächstes“, Suche, Wochenrückblick, Einstellungen, Erinnerungen, der Editor und Schnell hinzufügen haben den neuen Look.",
+          "Widgets und die Apple Watch folgen automatisch dem Design, das du wählst.",
+          "Neue Widgets: Uhr zeigt die nächsten Stunden auf einem Zifferblatt, Digitaluhr die Uhrzeit in großen Ziffern mit dem, was gerade läuft oder als Nächstes kommt.",
+          "Schnell hinzufügen, Siri und die Watch verstehen mehr Wiederholungen: mehrere Wochentage, Werktage, jede zweite Woche, den ersten oder letzten Wochentag im Monat und ein Enddatum."
+        ],
+        "es": [
+          "Gratis durante 3 días: todo en Day funciona 3 días desde que los empiezas. Para seguir después, Day Lifetime es una sola compra, con En familia y sin suscripción. Sin ella, tu calendario y tus recordatorios se siguen pudiendo consultar.",
+          "¿Ya compraste Day? Sigue siendo tuyo, con todo, sin coste adicional.",
+          "Viaje al pasado, en Ajustes, en En retrospectiva: los últimos doce meses, cada día con un anillo en los colores de sus calendarios y listas. Toca un día para ver sus eventos, sus fotos y los recordatorios completados.",
+          "Un segundo estilo para Day: Editorial. Elígelo en Ajustes › Apariencia › Diseño y vuelve a Clásico cuando quieras.",
+          "Editorial pone Day sobre papel cálido, con meses, fechas y horas en tipografía con serifa, pequeñas etiquetas espaciadas y líneas finas en lugar de recuadros rellenos.",
+          "El mes en el iPhone: la lista del día elegido bajo «Hoy» con un resumen, los eventos en una línea de tiempo y lo que está pasando ahora en una tarjeta con barra de progreso y los minutos que quedan.",
+          "Día, tres días y semana: horas con serifa, cuadrícula de líneas finas y el evento en curso destacado. Resumen semanal y Año siguen con tarjetas de línea fina y hoy como un anillo fino.",
+          "iPad y Mac: la lista de hoy en la barra lateral bajo el mes pequeño y un selector de vista cuya marca se desliza entre vistas.",
+          "Las tarjetas de eventos y recordatorios, A continuación, la búsqueda, el Resumen de la semana, Ajustes, Recordatorios, el editor y Añadir rápido tienen el nuevo estilo.",
+          "Los widgets y el Apple Watch siguen automáticamente el diseño que elijas.",
+          "Nuevos widgets: Reloj muestra las próximas horas en una esfera; Reloj digital, la hora en números grandes con lo que está en curso o lo siguiente.",
+          "Añadir rápido, Siri y el Watch entienden más repeticiones: varios días de la semana, días laborables, cada dos semanas, el primer o último día de la semana del mes y una fecha de fin."
+        ],
+        "fr": [
+          "Gratuit pendant 3 jours : tout Day fonctionne pendant 3 jours à partir du moment où vous les lancez. Pour le garder ensuite, Day Lifetime est un achat unique, avec le partage familial et sans abonnement. Sans lui, votre calendrier et vos rappels restent consultables.",
+          "Vous avez déjà acheté Day ? Il reste à vous, avec tout ce qu’il contient, sans frais supplémentaires.",
+          "Remonter le temps, dans Réglages sous Rétrospective : les douze derniers mois, chaque jour entouré d’un anneau aux couleurs de ses calendriers et listes. Touchez un jour pour voir ses événements, leurs photos et les rappels cochés.",
+          "Un second style pour Day : Éditorial. Choisissez-le dans Réglages › Apparence › Design, et revenez à Classique quand vous voulez.",
+          "Éditorial pose Day sur un papier chaud, avec les mois, les dates et les heures en caractères à empattements, de petits intitulés espacés et de fins filets au lieu de cadres remplis.",
+          "Le mois sur iPhone : la liste du jour choisi sous « Aujourd’hui » avec un résumé, les événements sur une ligne du temps, et ce qui se passe maintenant dans une carte avec une barre de progression et les minutes restantes.",
+          "Jour, trois jours et semaine : heures à empattements, grille en filets fins et l’événement en cours mis en avant. Vue de la semaine et Année suivent, avec des cartes à filets et aujourd’hui en anneau fin.",
+          "iPad et Mac : la liste du jour dans la barre latérale sous le petit mois, et un sélecteur de vue dont la sélection glisse d’une vue à l’autre.",
+          "Fiches d’événement et de rappel, À suivre, Recherche, Bilan de la semaine, Réglages, Rappels, l’éditeur et l’ajout rapide adoptent le nouveau style.",
+          "Les widgets et l’Apple Watch suivent automatiquement le design choisi.",
+          "Nouveaux widgets : Horloge place les prochaines heures sur un cadran, Horloge numérique affiche l’heure en grands chiffres avec ce qui est en cours ou à venir.",
+          "L’ajout rapide, Siri et la Watch comprennent plus de répétitions : plusieurs jours de la semaine, les jours ouvrés, une semaine sur deux, le premier ou dernier jour de la semaine du mois et une date de fin."
+        ],
+        "it": [
+          "Gratis per 3 giorni: tutto in Day funziona per 3 giorni da quando li avvii. Per tenerlo dopo, Day Lifetime è un acquisto unico, con In famiglia e senza abbonamento. Senza, calendario e promemoria restano consultabili.",
+          "Hai già acquistato Day? Resta tuo, con tutto, senza costi aggiuntivi.",
+          "Indietro nel tempo, in Impostazioni sotto Uno sguardo indietro: gli ultimi dodici mesi, ogni giorno con un anello nei colori dei suoi calendari ed elenchi. Tocca un giorno per vedere eventi, foto e promemoria completati.",
+          "Un secondo stile per Day: Editoriale. Sceglilo in Impostazioni › Aspetto › Design e torna a Classico quando vuoi.",
+          "Editoriale mette Day su carta calda, con mesi, date e orari in carattere con grazie, piccole etichette spaziate e linee sottili al posto dei riquadri pieni.",
+          "Il mese su iPhone: l’elenco del giorno scelto sotto «Oggi» con un riepilogo, gli eventi su una linea del tempo e ciò che è in corso in una scheda con barra di avanzamento e i minuti rimasti.",
+          "Giorno, tre giorni e settimana: ore con grazie, griglia a linee sottili e l’evento in corso in evidenza. Panoramica settimanale e Anno seguono con schede a linee sottili e oggi come un anello sottile.",
+          "iPad e Mac: l’elenco di oggi nella barra laterale sotto il piccolo mese e un selettore di vista la cui selezione scorre tra le viste.",
+          "Schede di eventi e promemoria, Prossimi, Ricerca, Riepilogo settimanale, Impostazioni, Promemoria, l’editor e l’Aggiunta rapida hanno il nuovo stile.",
+          "I widget e Apple Watch seguono automaticamente il design che scegli.",
+          "Nuovi widget: Orologio mostra le prossime ore su un quadrante, Orologio digitale l’ora in cifre grandi con ciò che è in corso o il prossimo impegno.",
+          "Aggiunta rapida, Siri e Watch capiscono più ripetizioni: più giorni della settimana, giorni feriali, una settimana sì e una no, il primo o l’ultimo giorno della settimana del mese e una data di fine."
+        ],
+        "ja": [
+          "3日間無料：開始したときから3日間、Dayのすべての機能を使えます。その後も使い続けるには、Day Lifetimeを一度購入するだけ。ファミリー共有に対応し、サブスクリプションではありません。購入しなくても、カレンダーとリマインダーは引き続き表示できます。",
+          "以前にDayを購入した方は、追加料金なしですべての機能をそのままお使いいただけます。",
+          "「これまでの日々」（設定 › ふりかえり）：直近12か月を表示し、各日をそのカレンダーとリストの色のリングで示します。日をタップすると、その日の予定と写真、完了したリマインダーが見られます。",
+          "Dayに2つ目のデザイン「エディトリアル」が加わりました。設定 › 外観 › デザインで選べて、いつでもクラシックに戻せます。",
+          "エディトリアルは、温かみのある紙の背景に、月名・日付・時刻を際立たせた表示、小さなラベル、塗りつぶしの代わりに細い罫線を使います。",
+          "iPhoneの月表示：選んだ日のリストを「今日」の見出しと概要の下に表示し、予定はタイムラインに並び、進行中の予定は進捗バーと残り時間付きのカードで表示します。",
+          "日・3日・週表示：時刻の目盛り、細い罫線のグリッド、進行中の予定を強調。週の概要と年表示も、罫線のカードと細いリングで示す今日に揃いました。",
+          "iPadとMac：サイドバーの小さな月の下に今日のリスト、選択がビューの間をなめらかに移動する切り替え。",
+          "予定とリマインダーのカード、次の予定、検索、週のふりかえり、設定、リマインダー、編集画面、クイック追加も新しいデザインになります。",
+          "ウィジェットとApple Watchは、選んだデザインに自動で合わせます。",
+          "新しいウィジェット：「時計」は文字盤に今後数時間の予定を、「デジタル時計」は大きな数字の時刻と、進行中または次の予定を表示します。",
+          "クイック追加、Siri、Apple Watchが理解できる繰り返しが増えました：複数の曜日、平日、隔週、月の最初または最後の曜日、終了日。"
+        ],
+        "ko": [
+          "3일 무료: 시작한 순간부터 3일 동안 Day의 모든 기능이 작동합니다. 그 후에도 계속 사용하려면 Day Lifetime을 한 번만 구입하면 됩니다. 가족 공유를 지원하며 구독이 아닙니다. 구입하지 않아도 캘린더와 미리 알림은 계속 볼 수 있습니다.",
+          "이전에 Day를 구입했다면 추가 비용 없이 모든 기능을 그대로 사용할 수 있습니다.",
+          "지난 날들(설정 › 돌아보기): 지난 12개월을 보여 주며, 각 날짜에 해당 캘린더와 목록 색상의 링이 표시됩니다. 날짜를 탭하면 그날의 일정과 사진, 완료한 미리 알림을 볼 수 있습니다.",
+          "Day에 두 번째 디자인 ‘에디토리얼’이 추가되었습니다. 설정 › 모양 › 디자인에서 선택하고, 언제든 클래식으로 돌아갈 수 있습니다.",
+          "에디토리얼은 따뜻한 종이 배경에 월 이름·날짜·시간을 세리프체로, 작은 자간 넓은 레이블과 채워진 상자 대신 가는 선을 사용합니다.",
+          "iPhone의 월 보기: 선택한 날의 목록을 요약과 함께 ‘오늘’ 제목 아래에 보여 주고, 일정은 타임라인에, 진행 중인 일정은 진행 막대와 남은 시간이 있는 카드로 표시합니다.",
+          "일·3일·주 보기: 세리프체 시간, 가는 선의 격자, 진행 중인 일정 강조. 주 개요와 연 보기도 가는 선의 카드와 얇은 링으로 표시한 오늘로 맞췄습니다.",
+          "iPad와 Mac: 사이드바의 작은 달력 아래에 오늘 목록, 선택 표시가 보기 사이를 미끄러지듯 이동하는 보기 전환.",
+          "일정과 미리 알림 카드, 다음 일정, 검색, 주간 돌아보기, 설정, 미리 알림, 편집기, 빠른 추가도 새 디자인을 따릅니다.",
+          "위젯과 Apple Watch는 선택한 디자인을 자동으로 따릅니다.",
+          "새 위젯: ‘시계’는 앞으로 몇 시간의 일정을 시계 화면에, ‘디지털 시계’는 큰 숫자로 시간과 진행 중이거나 다음 일정을 보여 줍니다.",
+          "빠른 추가, Siri, Apple Watch가 더 많은 반복을 이해합니다: 여러 요일, 평일, 격주, 매월 첫째 또는 마지막 요일, 종료일."
+        ],
+        "pt-BR": [
+          "Grátis por 3 dias: tudo no Day funciona por 3 dias a partir de quando você os inicia. Para continuar depois, o Day Lifetime é uma compra única, com Compartilhamento Familiar e sem assinatura. Sem ele, seu calendário e seus lembretes continuam visíveis.",
+          "Já comprou o Day? Ele continua seu, com tudo, sem custo extra.",
+          "Volta no tempo, em Ajustes, em Retrospectiva: os últimos doze meses, cada dia com um anel nas cores dos seus calendários e listas. Toque em um dia para ver os eventos, as fotos e os lembretes concluídos.",
+          "Um segundo visual para o Day: Editorial. Escolha em Ajustes › Aparência › Design e volte ao Clássico quando quiser.",
+          "O Editorial coloca o Day sobre papel quente, com meses, datas e horários em fonte serifada, pequenos rótulos espaçados e linhas finas no lugar de caixas preenchidas.",
+          "O mês no iPhone: a lista do dia escolhido sob “Hoje” com um resumo, os eventos numa linha do tempo e o que está acontecendo agora num cartão com barra de progresso e os minutos restantes.",
+          "Dia, três dias e semana: horas serifadas, grade de linhas finas e o evento em andamento destacado. Visão da semana e Ano seguem com cartões de linhas finas e hoje como um anel fino.",
+          "iPad e Mac: a lista de hoje na barra lateral sob o mês pequeno e um seletor de visualização cujo destaque desliza entre as visualizações.",
+          "Cartões de eventos e lembretes, A seguir, busca, Resumo da semana, Ajustes, Lembretes, o editor e a Adição rápida ganham o novo visual.",
+          "Os widgets e o Apple Watch seguem automaticamente o design escolhido.",
+          "Novos widgets: Relógio mostra as próximas horas em um mostrador; Relógio digital, a hora em números grandes com o que está acontecendo ou vem a seguir.",
+          "Adição Rápida, Siri e o Watch entendem mais repetições: vários dias da semana, dias úteis, semana sim, semana não, o primeiro ou último dia da semana do mês e uma data de término."
+        ],
+        "zh-Hans": [
+          "免费试用 3 天：从你开始试用起，Day 的全部功能可使用 3 天。之后如需继续使用，只需购买一次 Day Lifetime，支持家人共享，不是订阅。未购买时，日历和提醒事项仍可查看。",
+          "以前买过 Day？所有功能照旧归你所有，无需额外付费。",
+          "往日时光（设置 › 回顾）：最近十二个月，每一天都带有其日历和列表颜色的圆环。轻点某一天，即可查看当天的日程、照片和已完成的提醒事项。",
+          "Day 新增第二种设计：「杂志风」。在“设置 › 外观 › 设计”中选择，随时可以切回“经典”。",
+          "「杂志风」把 Day 放在温暖的纸色背景上，月份、日期和时间更醒目，配以小号标签和细线，取代填充的方块。",
+          "iPhone 月视图：所选日期的列表位于“今天”标题和摘要之下，日程排在时间线上，正在进行的日程以卡片显示进度条和剩余分钟。",
+          "日、三天和周视图：时间刻度、细线网格，并突出正在进行的日程。周概览和年视图也随之采用细线卡片，今天以细圆环标出。",
+          "iPad 和 Mac：侧边栏小月历下方显示今天的列表，视图切换的选中标记会在视图间滑动。",
+          "日程和提醒卡片、接下来、搜索、本周回顾、设置、提醒事项、编辑器和快速添加都换上新设计。",
+          "小组件和 Apple Watch 会自动跟随你选择的设计。",
+          "新小组件：“时钟”在表盘上显示接下来几小时的日程，“数字时钟”以大号数字显示时间以及正在进行或即将到来的日程。",
+          "快速添加、Siri 和 Apple Watch 能理解更多重复方式：多个星期几、工作日、每隔一周、每月第一个或最后一个星期几，以及结束日期。"
+        ],
+        "zh-Hant": [
+          "免費試用 3 天：從你開始試用起，Day 的全部功能可使用 3 天。之後如需繼續使用，只需購買一次 Day Lifetime，支援家人共享，不是訂閱。未購買時，行事曆和提醒事項仍可查看。",
+          "以前買過 Day？所有功能照舊歸你所有，無需額外付費。",
+          "往日時光（設定 › 回顧）：最近十二個月，每一天都帶有其行事曆和列表顏色的圓環。點一下某一天，即可查看當天的行程、照片和已完成的提醒事項。",
+          "Day 新增第二種設計：「雜誌風」。在「設定 › 外觀 › 設計」中選擇，隨時可以切回「經典」。",
+          "「雜誌風」把 Day 放在溫暖的紙色背景上，月份、日期和時間更醒目，搭配小型標籤和細線，取代填滿的方塊。",
+          "iPhone 月檢視：所選日期的列表位於「今天」標題和摘要之下，行程排在時間軸上，正在進行的行程以卡片顯示進度列和剩餘分鐘。",
+          "日、三天和週檢視：時間刻度、細線格線，並突顯正在進行的行程。週概覽和年檢視也隨之採用細線卡片，今天以細圓環標示。",
+          "iPad 和 Mac：側邊欄小月曆下方顯示今天的列表，檢視切換的選取標記會在檢視間滑動。",
+          "行程和提醒卡片、接下來、搜尋、本週回顧、設定、提醒事項、編輯器和快速新增都換上新設計。",
+          "小工具和 Apple Watch 會自動跟隨你選擇的設計。",
+          "新小工具：「時鐘」在錶面上顯示接下來幾小時的行程，「數位時鐘」以大號數字顯示時間以及正在進行或即將到來的行程。",
+          "快速加入、Siri 和 Apple Watch 能理解更多重複方式：多個星期幾、工作日、每隔一週、每月第一個或最後一個星期幾，以及結束日期。"
+        ]
+      },
+      "fixes": {
+        "en": [
+          "Settings › Widgets shows the large widgets whole again.",
+          "Smaller fixes and a tidier inside."
+        ],
+        "de": [
+          "Einstellungen › Widgets zeigt die großen Widgets wieder vollständig.",
+          "Kleinere Korrekturen und aufgeräumter Code."
+        ],
+        "es": [
+          "Ajustes › Widgets vuelve a mostrar los widgets grandes completos.",
+          "Pequeñas correcciones y un interior más ordenado."
+        ],
+        "fr": [
+          "Réglages › Widgets affiche de nouveau les grands widgets en entier.",
+          "Petites corrections et un intérieur plus soigné."
+        ],
+        "it": [
+          "Impostazioni › Widget mostra di nuovo per intero i widget grandi.",
+          "Piccole correzioni e un interno più ordinato."
+        ],
+        "ja": [
+          "設定 › ウィジェットで、大きなウィジェットが再び全体表示されます。",
+          "細かな修正と内部の整理。"
+        ],
+        "ko": [
+          "설정 › 위젯에서 큰 위젯이 다시 전체로 보입니다.",
+          "작은 수정과 내부 정리."
+        ],
+        "pt-BR": [
+          "Ajustes › Widgets volta a mostrar os widgets grandes por inteiro.",
+          "Pequenas correções e um interior mais organizado."
+        ],
+        "zh-Hans": [
+          "“设置 › 小组件”重新完整显示大尺寸小组件。",
+          "细节修正，内部更整洁。"
+        ],
+        "zh-Hant": [
+          "「設定 › 小工具」重新完整顯示大尺寸小工具。",
+          "細節修正，內部更整潔。"
+        ]
+      }
+    },
+    {
+      "id": "mac-2.4.0",
+      "version": "2.4.0",
+      "platforms": [
+        "mac"
+      ],
+      "features": {
+        "en": [
+          "Free for 3 days: everything in Day works for 3 days from when you start them. To keep it after that, Day Lifetime is one purchase, with Family Sharing and no subscription. Without it your calendar and reminders stay readable.",
+          "Bought Day before? It stays yours, with everything in it, at no extra cost.",
+          "Rewind, in Settings under Looking Back: the last twelve months, each day ringed in the colours of its calendars and lists. Tap a day for its events, their photos and the reminders you ticked off.",
+          "A second look for Day: Editorial. Choose it in Settings › Appearance › Design, and switch back to Classic any time.",
+          "Editorial sets Day on warm paper, with serif month names, dates and times, small spaced labels and fine hairlines instead of filled boxes.",
+          "Day, three days and week: serif hours, hairline grid lines and the running event highlighted. Week Overview and Year follow with cards on hairlines and today as a thin ring.",
+          "iPad and Mac: today's list in the sidebar under the small month, and a view switch whose highlight slides between views.",
+          "Event and reminder cards, Up Next, search, Week in Review, Settings, Reminders, the editor and Quick Add all take the new look.",
+          "Widgets follow the design you choose, automatically.",
+          "New widgets: Clock puts the next hours on a clock face, Digital Clock shows the time in large numerals with what's on or next.",
+          "Quick Add and Siri understand more repeats: several weekdays, working days, every other week, the first or last weekday of a month, and an end date."
+        ],
+        "de": [
+          "3 Tage kostenlos: Alles in Day funktioniert 3 Tage lang, ab dem Moment, in dem du sie startest. Danach behältst du es mit Day Lifetime, einem einmaligen Kauf mit Familienfreigabe und ohne Abo. Ohne ihn bleiben Kalender und Erinnerungen lesbar.",
+          "Day schon gekauft? Dann bleibt alles deins, ohne zusätzliche Kosten.",
+          "Zeitreise, in den Einstellungen unter Rückblick: die letzten zwölf Monate, jeder Tag mit einem Ring in den Farben seiner Kalender und Listen. Ein Tipp auf einen Tag zeigt seine Termine, ihre Fotos und die abgehakten Erinnerungen.",
+          "Ein zweiter Look für Day: Editorial. Du wählst ihn unter Einstellungen › Darstellung › Design und kannst jederzeit zu Klassisch zurück.",
+          "Editorial setzt Day auf warmes Papier, mit Monatsnamen, Daten und Uhrzeiten in Serifenschrift, kleinen gesperrten Überschriften und feinen Haarlinien statt gefüllter Kästen.",
+          "Tag, drei Tage und Woche: Stunden in Serifenschrift, Haarlinien im Raster und der laufende Termin hervorgehoben. Wochenübersicht und Jahr folgen mit Karten auf Haarlinien und heute als dünnem Ring.",
+          "iPad und Mac: die Liste von heute in der Seitenleiste unter dem kleinen Monat und eine Ansichtsauswahl, deren Markierung zwischen den Ansichten gleitet.",
+          "Termin- und Erinnerungskarten, „Als Nächstes“, Suche, Wochenrückblick, Einstellungen, Erinnerungen, der Editor und Schnell hinzufügen haben den neuen Look.",
+          "Widgets folgen automatisch dem Design, das du wählst.",
+          "Neue Widgets: Uhr zeigt die nächsten Stunden auf einem Zifferblatt, Digitaluhr die Uhrzeit in großen Ziffern mit dem, was gerade läuft oder als Nächstes kommt.",
+          "Schnell hinzufügen und Siri verstehen mehr Wiederholungen: mehrere Wochentage, Werktage, jede zweite Woche, den ersten oder letzten Wochentag im Monat und ein Enddatum."
+        ],
+        "es": [
+          "Gratis durante 3 días: todo en Day funciona 3 días desde que los empiezas. Para seguir después, Day Lifetime es una sola compra, con En familia y sin suscripción. Sin ella, tu calendario y tus recordatorios se siguen pudiendo consultar.",
+          "¿Ya compraste Day? Sigue siendo tuyo, con todo, sin coste adicional.",
+          "Viaje al pasado, en Ajustes, en En retrospectiva: los últimos doce meses, cada día con un anillo en los colores de sus calendarios y listas. Toca un día para ver sus eventos, sus fotos y los recordatorios completados.",
+          "Un segundo estilo para Day: Editorial. Elígelo en Ajustes › Apariencia › Diseño y vuelve a Clásico cuando quieras.",
+          "Editorial pone Day sobre papel cálido, con meses, fechas y horas en tipografía con serifa, pequeñas etiquetas espaciadas y líneas finas en lugar de recuadros rellenos.",
+          "Día, tres días y semana: horas con serifa, cuadrícula de líneas finas y el evento en curso destacado. Resumen semanal y Año siguen con tarjetas de línea fina y hoy como un anillo fino.",
+          "iPad y Mac: la lista de hoy en la barra lateral bajo el mes pequeño y un selector de vista cuya marca se desliza entre vistas.",
+          "Las tarjetas de eventos y recordatorios, A continuación, la búsqueda, el Resumen de la semana, Ajustes, Recordatorios, el editor y Añadir rápido tienen el nuevo estilo.",
+          "Los widgets siguen automáticamente el diseño que elijas.",
+          "Nuevos widgets: Reloj muestra las próximas horas en una esfera; Reloj digital, la hora en números grandes con lo que está en curso o lo siguiente.",
+          "Añadir rápido y Siri entienden más repeticiones: varios días de la semana, días laborables, cada dos semanas, el primer o último día de la semana del mes y una fecha de fin."
+        ],
+        "fr": [
+          "Gratuit pendant 3 jours : tout Day fonctionne pendant 3 jours à partir du moment où vous les lancez. Pour le garder ensuite, Day Lifetime est un achat unique, avec le partage familial et sans abonnement. Sans lui, votre calendrier et vos rappels restent consultables.",
+          "Vous avez déjà acheté Day ? Il reste à vous, avec tout ce qu’il contient, sans frais supplémentaires.",
+          "Remonter le temps, dans Réglages sous Rétrospective : les douze derniers mois, chaque jour entouré d’un anneau aux couleurs de ses calendriers et listes. Touchez un jour pour voir ses événements, leurs photos et les rappels cochés.",
+          "Un second style pour Day : Éditorial. Choisissez-le dans Réglages › Apparence › Design, et revenez à Classique quand vous voulez.",
+          "Éditorial pose Day sur un papier chaud, avec les mois, les dates et les heures en caractères à empattements, de petits intitulés espacés et de fins filets au lieu de cadres remplis.",
+          "Jour, trois jours et semaine : heures à empattements, grille en filets fins et l’événement en cours mis en avant. Vue de la semaine et Année suivent, avec des cartes à filets et aujourd’hui en anneau fin.",
+          "iPad et Mac : la liste du jour dans la barre latérale sous le petit mois, et un sélecteur de vue dont la sélection glisse d’une vue à l’autre.",
+          "Fiches d’événement et de rappel, À suivre, Recherche, Bilan de la semaine, Réglages, Rappels, l’éditeur et l’ajout rapide adoptent le nouveau style.",
+          "Les widgets suivent automatiquement le design choisi.",
+          "Nouveaux widgets : Horloge place les prochaines heures sur un cadran, Horloge numérique affiche l’heure en grands chiffres avec ce qui est en cours ou à venir.",
+          "L’ajout rapide et Siri comprennent plus de répétitions : plusieurs jours de la semaine, les jours ouvrés, une semaine sur deux, le premier ou dernier jour de la semaine du mois et une date de fin."
+        ],
+        "it": [
+          "Gratis per 3 giorni: tutto in Day funziona per 3 giorni da quando li avvii. Per tenerlo dopo, Day Lifetime è un acquisto unico, con In famiglia e senza abbonamento. Senza, calendario e promemoria restano consultabili.",
+          "Hai già acquistato Day? Resta tuo, con tutto, senza costi aggiuntivi.",
+          "Indietro nel tempo, in Impostazioni sotto Uno sguardo indietro: gli ultimi dodici mesi, ogni giorno con un anello nei colori dei suoi calendari ed elenchi. Tocca un giorno per vedere eventi, foto e promemoria completati.",
+          "Un secondo stile per Day: Editoriale. Sceglilo in Impostazioni › Aspetto › Design e torna a Classico quando vuoi.",
+          "Editoriale mette Day su carta calda, con mesi, date e orari in carattere con grazie, piccole etichette spaziate e linee sottili al posto dei riquadri pieni.",
+          "Giorno, tre giorni e settimana: ore con grazie, griglia a linee sottili e l’evento in corso in evidenza. Panoramica settimanale e Anno seguono con schede a linee sottili e oggi come un anello sottile.",
+          "iPad e Mac: l’elenco di oggi nella barra laterale sotto il piccolo mese e un selettore di vista la cui selezione scorre tra le viste.",
+          "Schede di eventi e promemoria, Prossimi, Ricerca, Riepilogo settimanale, Impostazioni, Promemoria, l’editor e l’Aggiunta rapida hanno il nuovo stile.",
+          "I widget seguono automaticamente il design che scegli.",
+          "Nuovi widget: Orologio mostra le prossime ore su un quadrante, Orologio digitale l’ora in cifre grandi con ciò che è in corso o il prossimo impegno.",
+          "Aggiunta rapida e Siri capiscono più ripetizioni: più giorni della settimana, giorni feriali, una settimana sì e una no, il primo o l’ultimo giorno della settimana del mese e una data di fine."
+        ],
+        "ja": [
+          "3日間無料：開始したときから3日間、Dayのすべての機能を使えます。その後も使い続けるには、Day Lifetimeを一度購入するだけ。ファミリー共有に対応し、サブスクリプションではありません。購入しなくても、カレンダーとリマインダーは引き続き表示できます。",
+          "以前にDayを購入した方は、追加料金なしですべての機能をそのままお使いいただけます。",
+          "「これまでの日々」（設定 › ふりかえり）：直近12か月を表示し、各日をそのカレンダーとリストの色のリングで示します。日をタップすると、その日の予定と写真、完了したリマインダーが見られます。",
+          "Dayに2つ目のデザイン「エディトリアル」が加わりました。設定 › 外観 › デザインで選べて、いつでもクラシックに戻せます。",
+          "エディトリアルは、温かみのある紙の背景に、月名・日付・時刻を際立たせた表示、小さなラベル、塗りつぶしの代わりに細い罫線を使います。",
+          "日・3日・週表示：時刻の目盛り、細い罫線のグリッド、進行中の予定を強調。週の概要と年表示も、罫線のカードと細いリングで示す今日に揃いました。",
+          "iPadとMac：サイドバーの小さな月の下に今日のリスト、選択がビューの間をなめらかに移動する切り替え。",
+          "予定とリマインダーのカード、次の予定、検索、週のふりかえり、設定、リマインダー、編集画面、クイック追加も新しいデザインになります。",
+          "ウィジェットは、選んだデザインに自動で合わせます。",
+          "新しいウィジェット：「時計」は文字盤に今後数時間の予定を、「デジタル時計」は大きな数字の時刻と、進行中または次の予定を表示します。",
+          "クイック追加とSiriが理解できる繰り返しが増えました：複数の曜日、平日、隔週、月の最初または最後の曜日、終了日。"
+        ],
+        "ko": [
+          "3일 무료: 시작한 순간부터 3일 동안 Day의 모든 기능이 작동합니다. 그 후에도 계속 사용하려면 Day Lifetime을 한 번만 구입하면 됩니다. 가족 공유를 지원하며 구독이 아닙니다. 구입하지 않아도 캘린더와 미리 알림은 계속 볼 수 있습니다.",
+          "이전에 Day를 구입했다면 추가 비용 없이 모든 기능을 그대로 사용할 수 있습니다.",
+          "지난 날들(설정 › 돌아보기): 지난 12개월을 보여 주며, 각 날짜에 해당 캘린더와 목록 색상의 링이 표시됩니다. 날짜를 탭하면 그날의 일정과 사진, 완료한 미리 알림을 볼 수 있습니다.",
+          "Day에 두 번째 디자인 ‘에디토리얼’이 추가되었습니다. 설정 › 모양 › 디자인에서 선택하고, 언제든 클래식으로 돌아갈 수 있습니다.",
+          "에디토리얼은 따뜻한 종이 배경에 월 이름·날짜·시간을 세리프체로, 작은 자간 넓은 레이블과 채워진 상자 대신 가는 선을 사용합니다.",
+          "일·3일·주 보기: 세리프체 시간, 가는 선의 격자, 진행 중인 일정 강조. 주 개요와 연 보기도 가는 선의 카드와 얇은 링으로 표시한 오늘로 맞췄습니다.",
+          "iPad와 Mac: 사이드바의 작은 달력 아래에 오늘 목록, 선택 표시가 보기 사이를 미끄러지듯 이동하는 보기 전환.",
+          "일정과 미리 알림 카드, 다음 일정, 검색, 주간 돌아보기, 설정, 미리 알림, 편집기, 빠른 추가도 새 디자인을 따릅니다.",
+          "위젯은 선택한 디자인을 자동으로 따릅니다.",
+          "새 위젯: ‘시계’는 앞으로 몇 시간의 일정을 시계 화면에, ‘디지털 시계’는 큰 숫자로 시간과 진행 중이거나 다음 일정을 보여 줍니다.",
+          "빠른 추가와 Siri가 더 많은 반복을 이해합니다: 여러 요일, 평일, 격주, 매월 첫째 또는 마지막 요일, 종료일."
+        ],
+        "pt-BR": [
+          "Grátis por 3 dias: tudo no Day funciona por 3 dias a partir de quando você os inicia. Para continuar depois, o Day Lifetime é uma compra única, com Compartilhamento Familiar e sem assinatura. Sem ele, seu calendário e seus lembretes continuam visíveis.",
+          "Já comprou o Day? Ele continua seu, com tudo, sem custo extra.",
+          "Volta no tempo, em Ajustes, em Retrospectiva: os últimos doze meses, cada dia com um anel nas cores dos seus calendários e listas. Toque em um dia para ver os eventos, as fotos e os lembretes concluídos.",
+          "Um segundo visual para o Day: Editorial. Escolha em Ajustes › Aparência › Design e volte ao Clássico quando quiser.",
+          "O Editorial coloca o Day sobre papel quente, com meses, datas e horários em fonte serifada, pequenos rótulos espaçados e linhas finas no lugar de caixas preenchidas.",
+          "Dia, três dias e semana: horas serifadas, grade de linhas finas e o evento em andamento destacado. Visão da semana e Ano seguem com cartões de linhas finas e hoje como um anel fino.",
+          "iPad e Mac: a lista de hoje na barra lateral sob o mês pequeno e um seletor de visualização cujo destaque desliza entre as visualizações.",
+          "Cartões de eventos e lembretes, A seguir, busca, Resumo da semana, Ajustes, Lembretes, o editor e a Adição rápida ganham o novo visual.",
+          "Os widgets seguem automaticamente o design escolhido.",
+          "Novos widgets: Relógio mostra as próximas horas em um mostrador; Relógio digital, a hora em números grandes com o que está acontecendo ou vem a seguir.",
+          "Adição Rápida e Siri entendem mais repetições: vários dias da semana, dias úteis, semana sim, semana não, o primeiro ou último dia da semana do mês e uma data de término."
+        ],
+        "zh-Hans": [
+          "免费试用 3 天：从你开始试用起，Day 的全部功能可使用 3 天。之后如需继续使用，只需购买一次 Day Lifetime，支持家人共享，不是订阅。未购买时，日历和提醒事项仍可查看。",
+          "以前买过 Day？所有功能照旧归你所有，无需额外付费。",
+          "往日时光（设置 › 回顾）：最近十二个月，每一天都带有其日历和列表颜色的圆环。轻点某一天，即可查看当天的日程、照片和已完成的提醒事项。",
+          "Day 新增第二种设计：「杂志风」。在“设置 › 外观 › 设计”中选择，随时可以切回“经典”。",
+          "「杂志风」把 Day 放在温暖的纸色背景上，月份、日期和时间更醒目，配以小号标签和细线，取代填充的方块。",
+          "日、三天和周视图：时间刻度、细线网格，并突出正在进行的日程。周概览和年视图也随之采用细线卡片，今天以细圆环标出。",
+          "iPad 和 Mac：侧边栏小月历下方显示今天的列表，视图切换的选中标记会在视图间滑动。",
+          "日程和提醒卡片、接下来、搜索、本周回顾、设置、提醒事项、编辑器和快速添加都换上新设计。",
+          "小组件会自动跟随你选择的设计。",
+          "新小组件：“时钟”在表盘上显示接下来几小时的日程，“数字时钟”以大号数字显示时间以及正在进行或即将到来的日程。",
+          "快速添加和 Siri 能理解更多重复方式：多个星期几、工作日、每隔一周、每月第一个或最后一个星期几，以及结束日期。"
+        ],
+        "zh-Hant": [
+          "免費試用 3 天：從你開始試用起，Day 的全部功能可使用 3 天。之後如需繼續使用，只需購買一次 Day Lifetime，支援家人共享，不是訂閱。未購買時，行事曆和提醒事項仍可查看。",
+          "以前買過 Day？所有功能照舊歸你所有，無需額外付費。",
+          "往日時光（設定 › 回顧）：最近十二個月，每一天都帶有其行事曆和列表顏色的圓環。點一下某一天，即可查看當天的行程、照片和已完成的提醒事項。",
+          "Day 新增第二種設計：「雜誌風」。在「設定 › 外觀 › 設計」中選擇，隨時可以切回「經典」。",
+          "「雜誌風」把 Day 放在溫暖的紙色背景上，月份、日期和時間更醒目，搭配小型標籤和細線，取代填滿的方塊。",
+          "日、三天和週檢視：時間刻度、細線格線，並突顯正在進行的行程。週概覽和年檢視也隨之採用細線卡片，今天以細圓環標示。",
+          "iPad 和 Mac：側邊欄小月曆下方顯示今天的列表，檢視切換的選取標記會在檢視間滑動。",
+          "行程和提醒卡片、接下來、搜尋、本週回顧、設定、提醒事項、編輯器和快速新增都換上新設計。",
+          "小工具會自動跟隨你選擇的設計。",
+          "新小工具：「時鐘」在錶面上顯示接下來幾小時的行程，「數位時鐘」以大號數字顯示時間以及正在進行或即將到來的行程。",
+          "快速加入和 Siri 能理解更多重複方式：多個星期幾、工作日、每隔一週、每月第一個或最後一個星期幾，以及結束日期。"
+        ]
+      },
+      "fixes": {
+        "en": [
+          "Settings › Widgets shows the large widgets whole again.",
+          "Smaller fixes and a tidier inside."
+        ],
+        "de": [
+          "Einstellungen › Widgets zeigt die großen Widgets wieder vollständig.",
+          "Kleinere Korrekturen und aufgeräumter Code."
+        ],
+        "es": [
+          "Ajustes › Widgets vuelve a mostrar los widgets grandes completos.",
+          "Pequeñas correcciones y un interior más ordenado."
+        ],
+        "fr": [
+          "Réglages › Widgets affiche de nouveau les grands widgets en entier.",
+          "Petites corrections et un intérieur plus soigné."
+        ],
+        "it": [
+          "Impostazioni › Widget mostra di nuovo per intero i widget grandi.",
+          "Piccole correzioni e un interno più ordinato."
+        ],
+        "ja": [
+          "設定 › ウィジェットで、大きなウィジェットが再び全体表示されます。",
+          "細かな修正と内部の整理。"
+        ],
+        "ko": [
+          "설정 › 위젯에서 큰 위젯이 다시 전체로 보입니다.",
+          "작은 수정과 내부 정리."
+        ],
+        "pt-BR": [
+          "Ajustes › Widgets volta a mostrar os widgets grandes por inteiro.",
+          "Pequenas correções e um interior mais organizado."
+        ],
+        "zh-Hans": [
+          "“设置 › 小组件”重新完整显示大尺寸小组件。",
+          "细节修正，内部更整洁。"
+        ],
+        "zh-Hant": [
+          "「設定 › 小工具」重新完整顯示大尺寸小工具。",
+          "細節修正，內部更整潔。"
+        ]
+      }
+    },
+    {
       "id": "ios-2.3.4",
       "version": "2.3.4",
       "platforms": [
