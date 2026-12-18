@@ -17,8 +17,8 @@ META = {
     "h1": ("Dein Tag, auf einen Blick.", "Your day, at a glance."),
     "lead": ("Day zeigt die Kalender, die du schon hast, iCloud, Google, Exchange und andere, zusammen mit deinen Erinnerungen. Eine ruhige App für iPhone, iPad, Mac und Apple Watch.",
              "Day shows the calendars you already have, iCloud, Google, Exchange and more, together with your reminders. One calm app for iPhone, iPad, Mac and Apple Watch."),
-    "fine": ("Ab iOS 18 oder macOS 15 (Apple-Chip) · Einmal kaufen, kein Abo · Kein Day-Konto · Kein Tracking",
-             "iOS 18 or macOS 15 (Apple silicon) and later · Buy once, no subscription · No Day account · No tracking"),
+    "fine": ("Ab iOS 18 oder macOS 15 (Apple-Chip) · 3 Tage kostenlos, dann einmal kaufen, kein Abo · Kein Day-Konto · Kein Tracking",
+             "iOS 18 or macOS 15 (Apple silicon) and later · Free for 3 days, then buy once, no subscription · No Day account · No tracking"),
 }
 
 # The Quick Add example the visitor can play: button, what is typed, then the rows Day shows.
@@ -279,13 +279,17 @@ PRIVACY = {
         ("Deine Termine bleiben in deinen Kalendern. Day hat keinen Server für sie und kein Konto.", "Your events stay in your calendars. Day has no server for them and no account."),
         ("Keine Werbung, keine Analyse, kein Tracking.", "No ads, no analytics, no tracking."),
         ("Sprachmodelle laufen auf deinem Gerät. Nur Apples Spracherkennung nutzt je nach Gerät und Sprache Apples Server.", "Language models run on your device. Only Apple's speech recognition may use Apple's servers, depending on the device and language."),
-        ("Von unserem Server lädt Day nur Dateien: Neuigkeiten und, wenn du sie nutzt, Feiertage.", "Day only downloads files from our server: release notes and, if you use them, holidays."),
+        ("Von unserem Server lädt Day nur Dateien: Neuigkeiten, wenn du sie nutzt, Feiertage, und vor oder nach der Testzeit einen Schalter, der Day für alle freischalten kann.",
+         "Day only downloads files from our server: release notes, holidays if you use them, and, before or after the trial, a switch that can unlock Day for everyone."),
         ("Nur der Zugriff auf deine Kalender ist nötig. Erinnerungen, Standort, Mikrofon und Mitteilungen sind freiwillig.", "Only access to your calendars is needed. Reminders, location, the microphone and notifications are optional."),
     ],
     "more": ("Alles Weitere steht in der <a href=\"privacy.html\">Datenschutzerklärung</a>.", "The <a href=\"privacy.html\">privacy policy</a> has the rest."),
 }
 
 HELP = [
+    (("Was kostet Day?", "What does Day cost?"),
+     ("Day lädst du kostenlos. Wenn du zum ersten Mal etwas anlegst oder änderst, kannst du 3 Tage kostenlos alles nutzen. Danach bleiben Kalender und Erinnerungen lesbar; zum Anlegen, Ändern und Abhaken, für die Widgets, Siri und die Apple Watch brauchst du Day Lifetime, einen einmaligen In-App-Kauf. Kein Abo, nichts wird automatisch abgebucht, Familienfreigabe inklusive. Hast du Day früher als Kauf-App gekauft, gehört dir weiterhin alles, ohne weitere Kosten. Unter Einstellungen → Info → „Day freischalten“ findest du auch „Käufe wiederherstellen“.",
+      "Day is free to download. The first time you add or change something, you can use everything free for 3 days. After that your calendar and reminders stay readable; adding, changing and ticking off, the widgets, Siri and Apple Watch need Day Lifetime, a one-time in-app purchase. No subscription, nothing is charged by itself, Family Sharing included. If you bought Day as a paid app before, everything stays yours at no extra cost. Settings → About → Unlock Day also has Restore Purchases.")),
     (("Day zeigt keine oder nicht alle Termine.", "Day shows no events, or not all of them."),
      ("Day braucht vollen Zugriff auf deine Kalender: iOS-Einstellungen → Datenschutz &amp; Sicherheit → Kalender → Day → „Voller Zugriff“. In Day wählst du unter Einstellungen → Kalender → „Angezeigte Kalender“, was erscheint.",
       "Day needs full access to your calendars: iOS Settings → Privacy &amp; Security → Calendars → Day → Full Access. In Day, choose what shows under Settings → Calendars → Shown Calendars.")),
