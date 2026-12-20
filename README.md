@@ -11,9 +11,15 @@
   <img src="images/iphone-reminders.jpg" width="190" alt="Reminders with Today, Scheduled, All and Completed">
 </p>
 
-Day reads and writes the calendars already on your device (iCloud, Google, Exchange and others), so what you change in Day is what every other app shows. There is no Day account, your events never go to a server of Day's, and nothing is tracked. You buy it once; there is no subscription.
+Day reads and writes the calendars already on your device (iCloud, Google, Exchange and others), so what you change in Day is what every other app shows. There is no Day account, your events never go to a server of Day's, and nothing is tracked. Day is free to download, with no subscription.
 
-**Contents:** [Views](#views) · [Events](#events) · [Quick Add](#quick-add) · [Reminders](#reminders) · [Habits](#habits) · [Widgets](#widgets-and-up-next) · [Siri and AI](#siri-and-ai) · [Holidays](#holidays-and-other-calendars) · [Places and alerts](#places-and-alerts) · [Find and share](#find-and-share) · [Devices](#devices) · [Privacy](#privacy) · [Requirements](#requirements)
+**Contents:** [Trial and purchase](#trial-and-purchase) · [Views](#views) · [Events](#events) · [Quick Add](#quick-add) · [Reminders](#reminders) · [Habits](#habits) · [Widgets](#widgets-and-up-next) · [Siri and AI](#siri-and-ai) · [Holidays](#holidays-and-other-calendars) · [Places and alerts](#places-and-alerts) · [Find and share](#find-and-share) · [Devices](#devices) · [Appearance](#appearance) · [Privacy](#privacy) · [Requirements](#requirements)
+
+## Trial and purchase
+
+Everything in Day is free for 3 days, starting the first time you add or change something. Afterwards, your calendar and reminders stay readable. To add or change things, tick off reminders or use widgets, Siri and Apple Watch, you need Day Lifetime, a one-time in-app purchase with Family Sharing. Nothing is charged by itself.
+
+If you bought Day as a paid app before, everything stays yours at no extra cost. Restore Purchases is under Settings → About → Unlock Day.
 
 ## Views
 
@@ -38,6 +44,7 @@ Pinch to move between them. Settings decides which views Day offers.
 - Type or say "Lunch with Anna tomorrow at 1pm" and check what Day understood before it's added, as an event or a reminder.
 - Dates and times are always read on the device. Apple Intelligence, or a Qwen model you can download once, also finds the title, place, length and repeat, on the device too.
 - Dictation uses Apple's speech recognition or an optional on-device model.
+- Quick Add, Siri and the Apple Watch understand repeats on several weekdays, on working days, every other week, on the first or last weekday of a month, and with an end date.
 - Bulk Reminders makes a temporary list from one reminder per line.
 
 ## Reminders
@@ -65,6 +72,8 @@ Pinch to move between them. Settings decides which views Day offers.
 | Month | The month with dots, or event names when large | Home Screen, Lock Screen |
 | This Week | The week in columns, with arrows to page | Home Screen |
 | Days Counter | Days until or since an event, in four styles, with your photo | Small, medium, Lock Screen |
+| Clock | The coming hours on a clock face, with what's on now or next | Home Screen, Mac desktop |
+| Digital Clock | Time in large numerals, a strip of the coming hours and what's on now or next | Home Screen, Mac desktop |
 | Date | Today's date like Day's icon | Small, Lock Screen |
 | Reminders | Today's open reminders | Lock Screen |
 
@@ -93,6 +102,7 @@ Public and school holidays by country or region (data: [OpenHolidaysAPI.org](htt
 - Find Free Time lists the gaps of the next five days in the length you need.
 - Share a day or a week as a picture or as text, or only when you're free.
 - Week in Review and Reminder Summary look back at your time and what got done.
+- Rewind (Settings → Looking Back): the last twelve months, each day with a ring in the colors of its calendars and lists. Open a day to see its events, their photos and the reminders you ticked off.
 
 ## Devices
 
@@ -115,11 +125,19 @@ Public and school holidays by country or region (data: [OpenHolidaysAPI.org](htt
 | ⌘+, ⌘−, ⌘0 | Zoom |
 | ⌘, | Settings |
 
+## Appearance
+
+Choose Classic or Editorial under Settings → Appearance → Design. Editorial has warm paper, serif month names, dates and times, and fine lines in place of filled boxes.
+
+In Day, 3 Days and Week, the running event stands out against a fine grid. On iPhone the month's list becomes a timeline, with a progress bar and minutes left for what's on now. On iPad and Mac, today's list sits below the small month in the sidebar. Cards, Quick Add, Reminders, widgets and Apple Watch follow the design you choose.
+
 Make it yours with nine accent colors, sheets in Liquid Glass or solid, today's date as the app icon, and defaults for new events and reminders. With iCloud Sync, settings, favorites, templates and photos follow to your other devices.
 
 ## Privacy
 
-No account, no ads, no analytics, no tracking. Day downloads only files from its server: release notes and, if you use them, holidays. The [privacy policy](https://enrzh.github.io/Day/en/privacy.html) has the details.
+No account, no ads, no analytics, no tracking. Day downloads release notes and, if you use them, holidays from its server. Before the trial starts or after it ends, it also occasionally fetches [`access.json`](access.json) from aiity.de or GitHub Pages. It's an emergency switch that can unlock Day for everyone if earlier purchases aren't recognized. The request has no cookies or identifier; the server processes only the necessary connection data (IP address, time, requested file and user agent).
+
+Apple handles the trial and purchase through the App Store. Day checks purchases and the trial's start through StoreKit and keeps its access status on the device. The trial's start and a note if you paid already also follow your Apple ID through iCloud, even with iCloud Sync off. We have no access to this storage. The [privacy policy](https://enrzh.github.io/Day/en/privacy.html) has the details.
 
 ## Requirements
 
@@ -158,4 +176,4 @@ Then open <http://localhost:8080/> (German) or <http://localhost:8080/en/> (Engl
 
 Part of [aiity](https://aiity.de) · [hAiity](https://enrzh.github.io/hAiity/)
 
-`access.json` is the app's emergency switch (from 2.4): `true` unlocks every Day whose trial is over. Change it only if telling who paid goes wrong, then push and run `scripts/mirror-aiity.sh`.
+`access.json` is the app's emergency switch (from 2.4). Keep `openToAll` at `false` unless recognizing earlier purchases goes wrong; `true` unlocks Day for everyone. After a change, push and run `scripts/mirror-aiity.sh`.
