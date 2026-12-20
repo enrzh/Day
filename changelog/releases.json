@@ -3,6 +3,7 @@
     {
       "id": "ios-2.4.0",
       "version": "2.4.0",
+      "released": "2026-12-20",
       "platforms": [
         "ios",
         "ipados"
@@ -195,6 +196,7 @@
     {
       "id": "mac-2.4.0",
       "version": "2.4.0",
+      "released": "2026-12-20",
       "platforms": [
         "mac"
       ],
