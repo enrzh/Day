@@ -11,7 +11,7 @@
         "en": [
           "Three pages on iPhone, in a row under the bar: Calendar, Ask Day and Subscriptions. Tap a symbol, or draw your finger along the row. On iPad both new pages open from the sidebar and the view menu.",
           "Ask Day: ask what’s on today, what’s next or when you’re free tomorrow, or type something to add, like “Dentist Friday at 10 am”. Answers come from your calendar on this device.",
-          "Your own AI: under Settings › AI & Siri, choose “Your own API key” for Claude, OpenAI, Gemini, OpenRouter or another service. Ask Day then answers free questions and follow-ups, and New Event uses the same engine. Off until you connect a key and allow sending.",
+          "Your own AI: under Settings › AI & Siri, choose “Your own API key” for Claude, OpenAI, Gemini, Grok, Mistral, DeepSeek, OpenRouter or another service. Ask Day then answers free questions and follow-ups, and New Event uses the same engine. Off until you connect a key and allow sending.",
           "Subscriptions: turn on Subscription for a repeating event or reminder and give it an amount. The page shows the month with what’s still to pay, what will be charged and what’s paid, and every subscription per month and per year.",
           "A reminder can be a subscription you pay yourself, like rent: ticking it off marks it paid.",
           "New Event reads an amount: “Spotify 10.99 € monthly” becomes a monthly subscription.",
@@ -23,7 +23,7 @@
         "de": [
           "Drei Seiten auf dem iPhone, in einer Reihe unter der Leiste: Kalender, Frag Day und Abos. Tippe auf ein Symbol oder zieh den Finger die Reihe entlang. Auf dem iPad öffnest du beide neuen Seiten über die Seitenleiste und das Ansichtsmenü.",
           "Frag Day: Frag, was heute ansteht, was als Nächstes kommt oder wann du morgen frei hast, oder tippe etwas zum Anlegen ein, etwa „Zahnarzt Freitag um 10 Uhr“. Die Antworten kommen aus deinem Kalender auf diesem Gerät.",
-          "Deine eigene KI: Wähle unter Einstellungen › KI & Siri „Eigener API-Schlüssel“ für Claude, OpenAI, Gemini, OpenRouter oder einen anderen Dienst. Frag Day beantwortet dann freie Fragen und Nachfragen, und „Neues Ereignis“ nutzt dieselbe Engine. Aus, bis du einen Schlüssel verbindest und das Senden erlaubst.",
+          "Deine eigene KI: Wähle unter Einstellungen › KI & Siri „Eigener API-Schlüssel“ für Claude, OpenAI, Gemini, Grok, Mistral, DeepSeek, OpenRouter oder einen anderen Dienst. Frag Day beantwortet dann freie Fragen und Nachfragen, und „Neues Ereignis“ nutzt dieselbe Engine. Aus, bis du einen Schlüssel verbindest und das Senden erlaubst.",
           "Abos: Schalte bei einem wiederkehrenden Termin oder einer Erinnerung „Abo“ ein und gib einen Betrag an. Die Seite zeigt den Monat mit dem, was noch zu zahlen ist, was abgebucht wird und was bezahlt ist, dazu jedes Abo pro Monat und pro Jahr.",
           "Eine Erinnerung kann ein Abo sein, das du selbst zahlst, etwa die Miete: Abhaken markiert es als bezahlt.",
           "„Neues Ereignis“ liest einen Betrag: Aus „Spotify 10,99 € monatlich“ wird ein monatliches Abo.",
@@ -35,7 +35,7 @@
         "es": [
           "Tres páginas en el iPhone, en una fila bajo la barra: Calendario, Pregunta a Day y Suscripciones. Toca un símbolo o desliza el dedo por la fila. En el iPad, las dos páginas nuevas se abren desde la barra lateral y el menú de visualización.",
           "Pregunta a Day: pregunta qué tienes hoy, qué es lo siguiente o cuándo estás libre mañana, o escribe algo para añadirlo, como «Dentist Friday at 10 am». Las respuestas salen de tu calendario en este dispositivo.",
-          "Tu propia IA: en Ajustes › IA y Siri, elige «Clave de API propia» para Claude, OpenAI, Gemini, OpenRouter u otro servicio. Pregunta a Day responde entonces a preguntas libres y de seguimiento, y al añadir un evento se usa el mismo motor. Está desactivado hasta que conectes una clave y permitas el envío.",
+          "Tu propia IA: en Ajustes › IA y Siri, elige «Clave de API propia» para Claude, OpenAI, Gemini, Grok, Mistral, DeepSeek, OpenRouter u otro servicio. Pregunta a Day responde entonces a preguntas libres y de seguimiento, y al añadir un evento se usa el mismo motor. Está desactivado hasta que conectes una clave y permitas el envío.",
           "Suscripciones: activa Suscripción en un evento o recordatorio que se repite e indica un importe. La página muestra el mes con lo que falta por pagar, lo que se cobrará y lo que ya está pagado, además de cada suscripción por mes y por año.",
           "Un recordatorio puede ser una suscripción que pagas tú, como el alquiler: al marcarlo como hecho, queda pagado.",
           "Nuevo evento lee un importe: «Spotify 10,99 €» se convierte en una suscripción mensual.",
@@ -47,7 +47,7 @@
         "fr": [
           "Trois pages sur iPhone, en une rangée sous la barre : Calendrier, Demander à Day et Abonnements. Touche un symbole ou fais glisser ton doigt le long de la rangée. Sur iPad, les deux nouvelles pages s’ouvrent depuis la barre latérale et le menu d’affichage.",
           "Demander à Day : demande ce qui est prévu aujourd’hui, ce qui vient ensuite ou quand tu es libre demain, ou tape quelque chose à ajouter, par exemple « Dentist Friday at 10 am ». Les réponses viennent de ton calendrier sur cet appareil.",
-          "Votre propre IA : dans Réglages › IA et Siri, choisissez « Clé API personnelle » pour Claude, OpenAI, Gemini, OpenRouter ou un autre service. Demander à Day répond alors aux questions libres et complémentaires, et l’ajout d’événements utilise le même moteur. Désactivé tant que vous n’avez pas connecté une clé et autorisé l’envoi.",
+          "Votre propre IA : dans Réglages › IA et Siri, choisissez « Clé API personnelle » pour Claude, OpenAI, Gemini, Grok, Mistral, DeepSeek, OpenRouter ou un autre service. Demander à Day répond alors aux questions libres et complémentaires, et l’ajout d’événements utilise le même moteur. Désactivé tant que vous n’avez pas connecté une clé et autorisé l’envoi.",
           "Abonnements : active Abonnement pour un événement ou un rappel récurrent et indique un montant. La page montre le mois avec ce qu’il reste à payer, ce qui sera prélevé et ce qui est payé, ainsi que chaque abonnement par mois et par an.",
           "Un rappel peut être un abonnement que tu paies toi-même, comme le loyer : le cocher le marque comme payé.",
           "Nouvel événement lit un montant : « Spotify 10,99 € » devient un abonnement mensuel.",
@@ -59,7 +59,7 @@
         "it": [
           "Tre pagine su iPhone, in una riga sotto la barra: Calendario, Chiedi a Day e Abbonamenti. Tocca un simbolo o fai scorrere il dito lungo la riga. Su iPad le due nuove pagine si aprono dalla barra laterale e dal menu di visualizzazione.",
           "Chiedi a Day: chiedi cosa c’è oggi, cosa viene dopo o quando sei libero domani, oppure scrivi qualcosa da aggiungere, ad esempio «Dentist Friday at 10 am». Le risposte arrivano dal tuo calendario su questo dispositivo.",
-          "La tua IA: in Impostazioni › IA e Siri scegli “Chiave API personale” per Claude, OpenAI, Gemini, OpenRouter o un altro servizio. Chiedi a Day risponde allora a domande libere e successive, e l’aggiunta di eventi usa lo stesso motore. Disattivata finché non colleghi una chiave e consenti l’invio.",
+          "La tua IA: in Impostazioni › IA e Siri scegli “Chiave API personale” per Claude, OpenAI, Gemini, Grok, Mistral, DeepSeek, OpenRouter o un altro servizio. Chiedi a Day risponde allora a domande libere e successive, e l’aggiunta di eventi usa lo stesso motore. Disattivata finché non colleghi una chiave e consenti l’invio.",
           "Abbonamenti: attiva Abbonamento per un evento o un promemoria ripetuto e indica un importo. La pagina mostra il mese con ciò che resta da pagare, ciò che verrà addebitato e ciò che è pagato, più ogni abbonamento al mese e all’anno.",
           "Un promemoria può essere un abbonamento che paghi tu, come l’affitto: completarlo lo segna come pagato.",
           "Nuovo evento legge un importo: «Spotify 10,99 €» diventa un abbonamento mensile.",
@@ -71,7 +71,7 @@
         "pt-BR": [
           "Três páginas no iPhone, em uma fileira sob a barra: Calendário, Pergunte ao Day e Assinaturas. Toque em um símbolo ou deslize o dedo pela fileira. No iPad, as duas páginas novas abrem pela barra lateral e pelo menu de visualização.",
           "Pergunte ao Day: pergunte o que tem hoje, o que vem a seguir ou quando você está livre amanhã, ou digite algo para adicionar, como “Dentist Friday at 10 am”. As respostas vêm do seu calendário neste dispositivo.",
-          "Sua própria IA: em Ajustes › IA e Siri, escolha “Chave de API própria” para Claude, OpenAI, Gemini, OpenRouter ou outro serviço. Pergunte ao Day passa a responder a perguntas livres e de continuação, e a adição de eventos usa o mesmo motor. Desativada até você conectar uma chave e permitir o envio.",
+          "Sua própria IA: em Ajustes › IA e Siri, escolha “Chave de API própria” para Claude, OpenAI, Gemini, Grok, Mistral, DeepSeek, OpenRouter ou outro serviço. Pergunte ao Day passa a responder a perguntas livres e de continuação, e a adição de eventos usa o mesmo motor. Desativada até você conectar uma chave e permitir o envio.",
           "Assinaturas: ative Assinatura em um evento ou lembrete que se repete e informe um valor. A página mostra o mês com o que ainda falta pagar, o que será cobrado e o que já foi pago, além de cada assinatura por mês e por ano.",
           "Um lembrete pode ser uma assinatura que você mesmo paga, como o aluguel: concluí-lo o marca como pago.",
           "Novo evento lê um valor: “Spotify 10,99 €” vira uma assinatura mensal.",
@@ -83,7 +83,7 @@
         "ja": [
           "iPhoneではバーの下に3つのページが1列に並びます。カレンダー、Dayに聞く、サブスクです。記号をタップするか、列に沿って指をなぞってください。iPadでは、新しい2つのページをサイドバーと表示メニューから開けます。",
           "Dayに聞く：今日の予定、次の予定、明日の空き時間を聞けます。追加したい内容を入力することもできます。たとえば「Dentist Friday at 10 am」。回答は、このデバイス上のカレンダーから返ります。",
-          "自分のAI: 設定 › AIとSiriで「自分のAPIキー」を選ぶと、Claude、OpenAI、Gemini、OpenRouterなどを使えます。「Dayに聞く」が自由な質問や続けての質問に答え、イベントの追加にも同じエンジンが使われます。キーを接続して送信を許可するまではオフです。",
+          "自分のAI: 設定 › AIとSiriで「自分のAPIキー」を選ぶと、Claude、OpenAI、Gemini、Grok、Mistral、DeepSeek、OpenRouterなどを使えます。「Dayに聞く」が自由な質問や続けての質問に答え、イベントの追加にも同じエンジンが使われます。キーを接続して送信を許可するまではオフです。",
           "サブスク：繰り返しのイベントやリマインダーでサブスクをオンにして、金額を入力します。ページには、その月の支払い待ち、請求予定、支払い済みが表示され、すべてのサブスクを月ごと・年ごとに確認できます。",
           "リマインダーを、家賃のように自分で払うサブスクにできます。チェックすると支払い済みになります。",
           "新規イベントは金額を読み取ります。「Spotify 10.99 €」と入力すると、月払いのサブスクになります。",
@@ -95,7 +95,7 @@
         "ko": [
           "iPhone에서는 막대 아래에 세 페이지가 한 줄로 놓입니다. 캘린더, Day에게 묻기, 구독입니다. 기호를 탭하거나 줄을 따라 손가락을 밀어 보세요. iPad에서는 새 페이지 두 개를 사이드바와 보기 메뉴에서 열 수 있어요.",
           "Day에게 묻기: 오늘 일정, 다음 일정, 내일 언제 비는지 물어볼 수 있어요. 추가할 내용을 입력해도 되고요. 예를 들면 “Dentist Friday at 10 am”. 답변은 이 기기에 있는 캘린더에서 가져와요.",
-          "나만의 AI: 설정 › AI 및 Siri에서 ‘내 API 키’를 선택해 Claude, OpenAI, Gemini, OpenRouter 등을 사용하세요. Day에게 묻기가 자유로운 질문과 이어지는 질문에 답하고, 이벤트 추가에도 같은 엔진이 쓰입니다. 키를 연결하고 전송을 허용하기 전에는 꺼져 있습니다.",
+          "나만의 AI: 설정 › AI 및 Siri에서 ‘내 API 키’를 선택해 Claude, OpenAI, Gemini, Grok, Mistral, DeepSeek, OpenRouter 등을 사용하세요. Day에게 묻기가 자유로운 질문과 이어지는 질문에 답하고, 이벤트 추가에도 같은 엔진이 쓰입니다. 키를 연결하고 전송을 허용하기 전에는 꺼져 있습니다.",
           "구독: 반복되는 이벤트나 리마인더에서 구독을 켜고 금액을 입력하세요. 페이지에는 그달에 아직 낼 금액, 청구될 금액, 결제한 금액이 표시되고, 모든 구독을 월별과 연별로 볼 수 있어요.",
           "리마인더도 월세처럼 직접 내는 구독이 될 수 있어요. 체크하면 결제한 것으로 표시돼요.",
           "새로운 이벤트는 금액을 읽어요. “Spotify 10.99 €”라고 쓰면 월 구독이 돼요.",
@@ -107,7 +107,7 @@
         "zh-Hans": [
           "iPhone 上有三个页面，排成一行，位于栏下方：日历、问问 Day 和订阅。点一下符号，或用手指沿这一行滑动。在 iPad 上，两个新页面可从边栏和视图菜单打开。",
           "问问 Day：可以问今天有什么安排、接下来是什么，或明天什么时候有空，也可以输入要添加的内容，例如“Dentist Friday at 10 am”。回答来自这台设备上的日历。",
-          "使用你自己的 AI：在“设置 › AI 与 Siri”中选择“自己的 API 密钥”，即可使用 Claude、OpenAI、Gemini、OpenRouter 或其他服务。“问问 Day”便能回答自由提问和追问，添加日程也使用同一引擎。在你连接密钥并允许发送之前，此功能处于关闭状态。",
+          "一个引擎，两处通用：在“设置 › AI 与 Siri”中选择的引擎，现在同时用于新建日程和“问问 Day”。",
           "订阅：为重复事件或提醒事项打开“订阅”，并填写金额。页面按月显示还需支付的、将被扣款的和已支付的金额，并按月和按年列出每个订阅。",
           "提醒事项也可以是自己支付的订阅，比如房租：勾选后即标记为已支付。",
           "“新建事件”能识别金额：输入“Spotify 10.99 €”，就会变成按月订阅。",
@@ -119,7 +119,7 @@
         "zh-Hant": [
           "iPhone 上有三個頁面，排成一列，位於欄下方：行事曆、問問 Day 和訂閱。點一下符號，或用手指沿這一列滑動。在 iPad 上，兩個新頁面可從側邊欄和顯示方式選單開啟。",
           "問問 Day：可以問今天有什麼行程、接下來是什麼，或明天什麼時候有空，也可以輸入要新增的內容，例如「Dentist Friday at 10 am」。回答來自這台裝置上的行事曆。",
-          "使用你自己的 AI：在「設定 › AI 與 Siri」中選擇「自己的 API 密鑰」，即可使用 Claude、OpenAI、Gemini、OpenRouter 或其他服務。「問問 Day」便能回答自由提問和追問，加入行程也使用同一引擎。在你連接密鑰並允許傳送之前，此功能處於關閉狀態。",
+          "使用你自己的 AI：在「設定 › AI 與 Siri」中選擇「自己的 API 密鑰」，即可使用 Claude、OpenAI、Gemini、Grok、Mistral、DeepSeek、OpenRouter 或其他服務。「問問 Day」便能回答自由提問和追問，加入行程也使用同一引擎。在你連接密鑰並允許傳送之前，此功能處於關閉狀態。",
           "訂閱：為重複行程或提醒事項開啟「訂閱」，並填入金額。頁面依月份顯示還需支付、將會扣款和已支付的金額，並按月與按年列出每個訂閱。",
           "提醒事項也可以是自己支付的訂閱，例如房租：勾選後即標記為已支付。",
           "「新增行程」能辨識金額：輸入「Spotify 10.99 €」，就會變成按月訂閱。",
@@ -192,7 +192,7 @@
         "en": [
           "Two new pages: Ask Day and Subscriptions. Open them from the sidebar, the view menu or the Calendar menu.",
           "Ask Day: ask what’s on today, what’s next or when you’re free tomorrow, or type something to add, like “Dentist Friday at 10 am”. Answers come from your calendar on this Mac.",
-          "Your own AI: under Settings › AI & Siri, choose “Your own API key” for Claude, OpenAI, Gemini, OpenRouter or another service. Ask Day then answers free questions and follow-ups, and New Event uses the same engine. Off until you connect a key and allow sending.",
+          "Your own AI: under Settings › AI & Siri, choose “Your own API key” for Claude, OpenAI, Gemini, Grok, Mistral, DeepSeek, OpenRouter or another service. Ask Day then answers free questions and follow-ups, and New Event uses the same engine. Off until you connect a key and allow sending.",
           "Subscriptions: turn on Subscription for a repeating event or reminder and give it an amount. The page shows the month with what’s still to pay, what will be charged and what’s paid, and every subscription per month and per year.",
           "A reminder can be a subscription you pay yourself, like rent: ticking it off marks it paid.",
           "New Event reads an amount: “Spotify 10.99 € monthly” becomes a monthly subscription.",
@@ -202,7 +202,7 @@
         "de": [
           "Zwei neue Seiten: Frag Day und Abos. Du öffnest sie über die Seitenleiste, das Ansichtsmenü oder das Menü „Kalender“.",
           "Frag Day: Frag, was heute ansteht, was als Nächstes kommt oder wann du morgen frei hast, oder tippe etwas zum Anlegen ein, etwa „Zahnarzt Freitag um 10 Uhr“. Die Antworten kommen aus deinem Kalender auf diesem Mac.",
-          "Deine eigene KI: Wähle unter Einstellungen › KI & Siri „Eigener API-Schlüssel“ für Claude, OpenAI, Gemini, OpenRouter oder einen anderen Dienst. Frag Day beantwortet dann freie Fragen und Nachfragen, und „Neues Ereignis“ nutzt dieselbe Engine. Aus, bis du einen Schlüssel verbindest und das Senden erlaubst.",
+          "Deine eigene KI: Wähle unter Einstellungen › KI & Siri „Eigener API-Schlüssel“ für Claude, OpenAI, Gemini, Grok, Mistral, DeepSeek, OpenRouter oder einen anderen Dienst. Frag Day beantwortet dann freie Fragen und Nachfragen, und „Neues Ereignis“ nutzt dieselbe Engine. Aus, bis du einen Schlüssel verbindest und das Senden erlaubst.",
           "Abos: Schalte bei einem wiederkehrenden Termin oder einer Erinnerung „Abo“ ein und gib einen Betrag an. Die Seite zeigt den Monat mit dem, was noch zu zahlen ist, was abgebucht wird und was bezahlt ist, dazu jedes Abo pro Monat und pro Jahr.",
           "Eine Erinnerung kann ein Abo sein, das du selbst zahlst, etwa die Miete: Abhaken markiert es als bezahlt.",
           "„Neues Ereignis“ liest einen Betrag: Aus „Spotify 10,99 € monatlich“ wird ein monatliches Abo.",
@@ -212,7 +212,7 @@
         "es": [
           "Dos páginas nuevas: Pregunta a Day y Suscripciones. Ábrelas desde la barra lateral, el menú de visualización o el menú Calendario.",
           "Pregunta a Day: pregunta qué tienes hoy, qué es lo siguiente o cuándo estás libre mañana, o escribe algo para añadirlo, como «Dentist Friday at 10 am». Las respuestas salen de tu calendario en este Mac.",
-          "Tu propia IA: en Ajustes › IA y Siri, elige «Clave de API propia» para Claude, OpenAI, Gemini, OpenRouter u otro servicio. Pregunta a Day responde entonces a preguntas libres y de seguimiento, y al añadir un evento se usa el mismo motor. Está desactivado hasta que conectes una clave y permitas el envío.",
+          "Tu propia IA: en Ajustes › IA y Siri, elige «Clave de API propia» para Claude, OpenAI, Gemini, Grok, Mistral, DeepSeek, OpenRouter u otro servicio. Pregunta a Day responde entonces a preguntas libres y de seguimiento, y al añadir un evento se usa el mismo motor. Está desactivado hasta que conectes una clave y permitas el envío.",
           "Suscripciones: activa Suscripción en un evento o recordatorio que se repite e indica un importe. La página muestra el mes con lo que falta por pagar, lo que se cobrará y lo que ya está pagado, además de cada suscripción por mes y por año.",
           "Un recordatorio puede ser una suscripción que pagas tú, como el alquiler: al marcarlo como hecho, queda pagado.",
           "Nuevo evento lee un importe: «Spotify 10,99 €» se convierte en una suscripción mensual.",
@@ -222,7 +222,7 @@
         "fr": [
           "Deux nouvelles pages : Demander à Day et Abonnements. Ouvre-les depuis la barre latérale, le menu d’affichage ou le menu Calendrier.",
           "Demander à Day : demande ce qui est prévu aujourd’hui, ce qui vient ensuite ou quand tu es libre demain, ou tape quelque chose à ajouter, par exemple « Dentist Friday at 10 am ». Les réponses viennent de ton calendrier sur ce Mac.",
-          "Votre propre IA : dans Réglages › IA et Siri, choisissez « Clé API personnelle » pour Claude, OpenAI, Gemini, OpenRouter ou un autre service. Demander à Day répond alors aux questions libres et complémentaires, et l’ajout d’événements utilise le même moteur. Désactivé tant que vous n’avez pas connecté une clé et autorisé l’envoi.",
+          "Votre propre IA : dans Réglages › IA et Siri, choisissez « Clé API personnelle » pour Claude, OpenAI, Gemini, Grok, Mistral, DeepSeek, OpenRouter ou un autre service. Demander à Day répond alors aux questions libres et complémentaires, et l’ajout d’événements utilise le même moteur. Désactivé tant que vous n’avez pas connecté une clé et autorisé l’envoi.",
           "Abonnements : active Abonnement pour un événement ou un rappel récurrent et indique un montant. La page montre le mois avec ce qu’il reste à payer, ce qui sera prélevé et ce qui est payé, ainsi que chaque abonnement par mois et par an.",
           "Un rappel peut être un abonnement que tu paies toi-même, comme le loyer : le cocher le marque comme payé.",
           "Nouvel événement lit un montant : « Spotify 10,99 € » devient un abonnement mensuel.",
@@ -232,7 +232,7 @@
         "it": [
           "Due nuove pagine: Chiedi a Day e Abbonamenti. Aprile dalla barra laterale, dal menu di visualizzazione o dal menu Calendario.",
           "Chiedi a Day: chiedi cosa c’è oggi, cosa viene dopo o quando sei libero domani, oppure scrivi qualcosa da aggiungere, ad esempio «Dentist Friday at 10 am». Le risposte arrivano dal tuo calendario su questo Mac.",
-          "La tua IA: in Impostazioni › IA e Siri scegli “Chiave API personale” per Claude, OpenAI, Gemini, OpenRouter o un altro servizio. Chiedi a Day risponde allora a domande libere e successive, e l’aggiunta di eventi usa lo stesso motore. Disattivata finché non colleghi una chiave e consenti l’invio.",
+          "La tua IA: in Impostazioni › IA e Siri scegli “Chiave API personale” per Claude, OpenAI, Gemini, Grok, Mistral, DeepSeek, OpenRouter o un altro servizio. Chiedi a Day risponde allora a domande libere e successive, e l’aggiunta di eventi usa lo stesso motore. Disattivata finché non colleghi una chiave e consenti l’invio.",
           "Abbonamenti: attiva Abbonamento per un evento o un promemoria ripetuto e indica un importo. La pagina mostra il mese con ciò che resta da pagare, ciò che verrà addebitato e ciò che è pagato, più ogni abbonamento al mese e all’anno.",
           "Un promemoria può essere un abbonamento che paghi tu, come l’affitto: completarlo lo segna come pagato.",
           "Nuovo evento legge un importo: «Spotify 10,99 €» diventa un abbonamento mensile.",
@@ -242,7 +242,7 @@
         "pt-BR": [
           "Duas páginas novas: Pergunte ao Day e Assinaturas. Abra-as pela barra lateral, pelo menu de visualização ou pelo menu Calendário.",
           "Pergunte ao Day: pergunte o que tem hoje, o que vem a seguir ou quando você está livre amanhã, ou digite algo para adicionar, como “Dentist Friday at 10 am”. As respostas vêm do seu calendário neste Mac.",
-          "Sua própria IA: em Ajustes › IA e Siri, escolha “Chave de API própria” para Claude, OpenAI, Gemini, OpenRouter ou outro serviço. Pergunte ao Day passa a responder a perguntas livres e de continuação, e a adição de eventos usa o mesmo motor. Desativada até você conectar uma chave e permitir o envio.",
+          "Sua própria IA: em Ajustes › IA e Siri, escolha “Chave de API própria” para Claude, OpenAI, Gemini, Grok, Mistral, DeepSeek, OpenRouter ou outro serviço. Pergunte ao Day passa a responder a perguntas livres e de continuação, e a adição de eventos usa o mesmo motor. Desativada até você conectar uma chave e permitir o envio.",
           "Assinaturas: ative Assinatura em um evento ou lembrete que se repete e informe um valor. A página mostra o mês com o que ainda falta pagar, o que será cobrado e o que já foi pago, além de cada assinatura por mês e por ano.",
           "Um lembrete pode ser uma assinatura que você mesmo paga, como o aluguel: concluí-lo o marca como pago.",
           "Novo evento lê um valor: “Spotify 10,99 €” vira uma assinatura mensal.",
@@ -252,7 +252,7 @@
         "ja": [
           "新しいページが2つ加わりました。Dayに聞くとサブスクです。サイドバー、表示メニュー、カレンダーメニューから開けます。",
           "Dayに聞く：今日の予定、次の予定、明日の空き時間を聞けます。追加したい内容を入力することもできます。たとえば「Dentist Friday at 10 am」。回答は、このMac上のカレンダーから返ります。",
-          "自分のAI: 設定 › AIとSiriで「自分のAPIキー」を選ぶと、Claude、OpenAI、Gemini、OpenRouterなどを使えます。「Dayに聞く」が自由な質問や続けての質問に答え、イベントの追加にも同じエンジンが使われます。キーを接続して送信を許可するまではオフです。",
+          "自分のAI: 設定 › AIとSiriで「自分のAPIキー」を選ぶと、Claude、OpenAI、Gemini、Grok、Mistral、DeepSeek、OpenRouterなどを使えます。「Dayに聞く」が自由な質問や続けての質問に答え、イベントの追加にも同じエンジンが使われます。キーを接続して送信を許可するまではオフです。",
           "サブスク：繰り返しのイベントやリマインダーでサブスクをオンにして、金額を入力します。ページには、その月の支払い待ち、請求予定、支払い済みが表示され、すべてのサブスクを月ごと・年ごとに確認できます。",
           "リマインダーを、家賃のように自分で払うサブスクにできます。チェックすると支払い済みになります。",
           "新規イベントは金額を読み取ります。「Spotify 10.99 €」と入力すると、月払いのサブスクになります。",
@@ -262,7 +262,7 @@
         "ko": [
           "새 페이지가 두 개 생겼어요. Day에게 묻기와 구독입니다. 사이드바, 보기 메뉴 또는 캘린더 메뉴에서 열 수 있어요.",
           "Day에게 묻기: 오늘 일정, 다음 일정, 내일 언제 비는지 물어볼 수 있어요. 추가할 내용을 입력해도 되고요. 예를 들면 “Dentist Friday at 10 am”. 답변은 이 Mac에 있는 캘린더에서 가져와요.",
-          "나만의 AI: 설정 › AI 및 Siri에서 ‘내 API 키’를 선택해 Claude, OpenAI, Gemini, OpenRouter 등을 사용하세요. Day에게 묻기가 자유로운 질문과 이어지는 질문에 답하고, 이벤트 추가에도 같은 엔진이 쓰입니다. 키를 연결하고 전송을 허용하기 전에는 꺼져 있습니다.",
+          "나만의 AI: 설정 › AI 및 Siri에서 ‘내 API 키’를 선택해 Claude, OpenAI, Gemini, Grok, Mistral, DeepSeek, OpenRouter 등을 사용하세요. Day에게 묻기가 자유로운 질문과 이어지는 질문에 답하고, 이벤트 추가에도 같은 엔진이 쓰입니다. 키를 연결하고 전송을 허용하기 전에는 꺼져 있습니다.",
           "구독: 반복되는 이벤트나 리마인더에서 구독을 켜고 금액을 입력하세요. 페이지에는 그달에 아직 낼 금액, 청구될 금액, 결제한 금액이 표시되고, 모든 구독을 월별과 연별로 볼 수 있어요.",
           "리마인더도 월세처럼 직접 내는 구독이 될 수 있어요. 체크하면 결제한 것으로 표시돼요.",
           "새로운 이벤트는 금액을 읽어요. “Spotify 10.99 €”라고 쓰면 월 구독이 돼요.",
@@ -272,7 +272,7 @@
         "zh-Hans": [
           "两个新页面：问问 Day 和订阅。可从边栏、视图菜单或“日历”菜单打开。",
           "问问 Day：可以问今天有什么安排、接下来是什么，或明天什么时候有空，也可以输入要添加的内容，例如“Dentist Friday at 10 am”。回答来自这台 Mac 上的日历。",
-          "使用你自己的 AI：在“设置 › AI 与 Siri”中选择“自己的 API 密钥”，即可使用 Claude、OpenAI、Gemini、OpenRouter 或其他服务。“问问 Day”便能回答自由提问和追问，添加日程也使用同一引擎。在你连接密钥并允许发送之前，此功能处于关闭状态。",
+          "一个引擎，两处通用：在“设置 › AI 与 Siri”中选择的引擎，现在同时用于新建日程和“问问 Day”。",
           "订阅：为重复事件或提醒事项打开“订阅”，并填写金额。页面按月显示还需支付的、将被扣款的和已支付的金额，并按月和按年列出每个订阅。",
           "提醒事项也可以是自己支付的订阅，比如房租：勾选后即标记为已支付。",
           "“新建事件”能识别金额：输入“Spotify 10.99 €”，就会变成按月订阅。",
@@ -282,7 +282,7 @@
         "zh-Hant": [
           "兩個新頁面：問問 Day 和訂閱。可從側邊欄、顯示方式選單或「行事曆」選單開啟。",
           "問問 Day：可以問今天有什麼行程、接下來是什麼，或明天什麼時候有空，也可以輸入要新增的內容，例如「Dentist Friday at 10 am」。回答來自這台 Mac 上的行事曆。",
-          "使用你自己的 AI：在「設定 › AI 與 Siri」中選擇「自己的 API 密鑰」，即可使用 Claude、OpenAI、Gemini、OpenRouter 或其他服務。「問問 Day」便能回答自由提問和追問，加入行程也使用同一引擎。在你連接密鑰並允許傳送之前，此功能處於關閉狀態。",
+          "使用你自己的 AI：在「設定 › AI 與 Siri」中選擇「自己的 API 密鑰」，即可使用 Claude、OpenAI、Gemini、Grok、Mistral、DeepSeek、OpenRouter 或其他服務。「問問 Day」便能回答自由提問和追問，加入行程也使用同一引擎。在你連接密鑰並允許傳送之前，此功能處於關閉狀態。",
           "訂閱：為重複行程或提醒事項開啟「訂閱」，並填入金額。頁面依月份顯示還需支付、將會扣款和已支付的金額，並按月與按年列出每個訂閱。",
           "提醒事項也可以是自己支付的訂閱，例如房租：勾選後即標記為已支付。",
           "「新增行程」能辨識金額：輸入「Spotify 10.99 €」，就會變成按月訂閱。",
