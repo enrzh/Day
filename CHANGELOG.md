@@ -22,6 +22,8 @@ What changed in each version of Day, newest first. Day comes from the [App Store
 
 Fixes:
 
+- Repeating events: change, move or delete all of them at once, not only this one or those after it. Repeating reminders ask whether you mean this one or all upcoming ones.
+- Subscriptions: “Change Date…” moves the day you’re charged, and a moved date no longer lists the subscription twice.
 - A repeating reminder ticked off late comes back for today when today is one of its days, not for tomorrow.
 - Bulk Reminders opened from a new reminder start on that reminder’s day and time.
 - Texts that still appeared in English in other languages are translated.
@@ -45,6 +47,8 @@ Fixes:
 
 Fixes:
 
+- Repeating events: change, move or delete all of them at once, not only this one or those after it. Repeating reminders ask whether you mean this one or all upcoming ones.
+- Subscriptions: “Change Date…” moves the day you’re charged, and a moved date no longer lists the subscription twice.
 - A repeating reminder ticked off late comes back for today when today is one of its days, not for tomorrow.
 - Bulk Reminders opened from a new reminder start on that reminder’s day and time.
 - The symbols in Settings keep clear of the text, and in Editorial the title bar has the page’s color.
