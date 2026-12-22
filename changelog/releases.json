@@ -12,6 +12,7 @@
           "Three pages on iPhone, in a row under the bar: Calendar, Ask Day and Subscriptions. Tap a symbol, or draw your finger along the row. On iPad both new pages open from the sidebar and the view menu.",
           "Ask Day: ask what’s on today, what’s next or when you’re free tomorrow, or type something to add, like “Dentist Friday at 10 am”. Answers come from your calendar on this device.",
           "Your own AI: under Settings › AI & Siri, choose “Your own API key” for Claude, OpenAI, Gemini, Grok, Mistral, DeepSeek, OpenRouter or another service. Ask Day then answers free questions and follow-ups, and New Event uses the same engine. Off until you connect a key and allow sending.",
+          "More models that run on your device, under Settings › AI & Siri: Qwen 3, Granite 4, SmolLM3 and Phi-4 mini. They need 8 or 12 GB of memory and read dates less reliably than Qwen 2.5.",
           "Subscriptions: turn on Subscription for a repeating event or reminder and give it an amount. The page shows the month with what’s still to pay, what will be charged and what’s paid, and every subscription per month and per year.",
           "A reminder can be a subscription you pay yourself, like rent: ticking it off marks it paid.",
           "New Event reads an amount: “Spotify 10.99 € monthly” becomes a monthly subscription.",
@@ -19,12 +20,14 @@
           "With iCloud Sync on, amounts and symbols follow you to your other devices.",
           "Smoother all round: pages slide into place, a reminder’s details open out of its row, and lists move when you tick something off. With Reduce Motion on, they fade.",
           "With nothing coming up, the bar keeps a quiet line that opens the Up Next list, which then reaches on to your next event.",
+          "iPhone Duo unfolded: the pages have a place of their own, as a row under the month or as a column in the strip at the side.",
           "Surfaces under Settings: “Solid” now goes for buttons and bars too, not only for sheets. “Liquid Glass” stays the default."
         ],
         "de": [
           "Drei Seiten auf dem iPhone, in einer Reihe unter der Leiste: Kalender, Frag Day und Abos. Tippe auf ein Symbol oder zieh den Finger die Reihe entlang. Auf dem iPad öffnest du beide neuen Seiten über die Seitenleiste und das Ansichtsmenü.",
           "Frag Day: Frag, was heute ansteht, was als Nächstes kommt oder wann du morgen frei hast, oder tippe etwas zum Anlegen ein, etwa „Zahnarzt Freitag um 10 Uhr“. Die Antworten kommen aus deinem Kalender auf diesem Gerät.",
           "Deine eigene KI: Wähle unter Einstellungen › KI & Siri „Eigener API-Schlüssel“ für Claude, OpenAI, Gemini, Grok, Mistral, DeepSeek, OpenRouter oder einen anderen Dienst. Frag Day beantwortet dann freie Fragen und Nachfragen, und „Neues Ereignis“ nutzt dieselbe Engine. Aus, bis du einen Schlüssel verbindest und das Senden erlaubst.",
+          "Mehr Modelle, die auf deinem Gerät laufen, unter Einstellungen › KI & Siri: Qwen 3, Granite 4, SmolLM3 und Phi-4 mini. Sie brauchen 8 oder 12 GB Speicher und lesen Daten weniger zuverlässig als Qwen 2.5.",
           "Abos: Schalte bei einem wiederkehrenden Termin oder einer Erinnerung „Abo“ ein und gib einen Betrag an. Die Seite zeigt den Monat mit dem, was noch zu zahlen ist, was abgebucht wird und was bezahlt ist, dazu jedes Abo pro Monat und pro Jahr.",
           "Eine Erinnerung kann ein Abo sein, das du selbst zahlst, etwa die Miete: Abhaken markiert es als bezahlt.",
           "„Neues Ereignis“ liest einen Betrag: Aus „Spotify 10,99 € monatlich“ wird ein monatliches Abo.",
@@ -32,12 +35,14 @@
           "Ist iCloud-Sync eingeschaltet, folgen Beträge und Symbole auf deine anderen Geräte.",
           "Rundum flüssiger: Seiten gleiten an ihren Platz, die Details einer Erinnerung öffnen sich aus ihrer Zeile, und Listen bewegen sich beim Abhaken. Mit „Bewegung reduzieren“ blenden sie über.",
           "Steht nichts an, zeigt die Leiste eine ruhige Zeile, die die Liste „Als Nächstes“ öffnet; sie reicht dann bis zu deinem nächsten Termin.",
+          "iPhone Duo aufgeklappt: Die Seiten haben ihren eigenen Platz, als Reihe unter dem Monat oder als Spalte im Streifen am Rand.",
           "„Oberflächen“ in den Einstellungen: „Deckend“ gilt jetzt auch für Knöpfe und Leisten, nicht nur für Blätter. „Liquid Glass“ bleibt der Standard."
         ],
         "es": [
           "Tres páginas en el iPhone, en una fila bajo la barra: Calendario, Pregunta a Day y Suscripciones. Toca un símbolo o desliza el dedo por la fila. En el iPad, las dos páginas nuevas se abren desde la barra lateral y el menú de visualización.",
           "Pregunta a Day: pregunta qué tienes hoy, qué es lo siguiente o cuándo estás libre mañana, o escribe algo para añadirlo, como «Dentist Friday at 10 am». Las respuestas salen de tu calendario en este dispositivo.",
           "Tu propia IA: en Ajustes › IA y Siri, elige «Clave de API propia» para Claude, OpenAI, Gemini, Grok, Mistral, DeepSeek, OpenRouter u otro servicio. Pregunta a Day responde entonces a preguntas libres y de seguimiento, y al añadir un evento se usa el mismo motor. Está desactivado hasta que conectes una clave y permitas el envío.",
+          "Más modelos que funcionan en tu dispositivo, en Ajustes › IA y Siri: Qwen 3, Granite 4, SmolLM3 y Phi-4 mini. Necesitan 8 o 12 GB de memoria y leen las fechas con menos fiabilidad que Qwen 2.5.",
           "Suscripciones: activa Suscripción en un evento o recordatorio que se repite e indica un importe. La página muestra el mes con lo que falta por pagar, lo que se cobrará y lo que ya está pagado, además de cada suscripción por mes y por año.",
           "Un recordatorio puede ser una suscripción que pagas tú, como el alquiler: al marcarlo como hecho, queda pagado.",
           "Nuevo evento lee un importe: «Spotify 10,99 €» se convierte en una suscripción mensual.",
@@ -45,25 +50,29 @@
           "Con la sincronización con iCloud activada, los importes y los símbolos te siguen a tus otros dispositivos.",
           "Todo más fluido: las páginas se deslizan a su sitio, los detalles de un recordatorio se abren desde su fila y las listas se mueven al marcar algo como hecho. Con Reducir movimiento activado, se funden.",
           "Si no hay nada próximo, la barra mantiene una línea discreta que abre la lista A continuación, que llega hasta tu siguiente evento.",
+          "iPhone Duo desplegado: las páginas tienen su propio sitio, en una fila bajo el mes o en una columna en la franja lateral.",
           "«Superficies» en Ajustes: «Opaco» se aplica ahora también a los botones y las barras, no solo a las hojas. «Liquid Glass» sigue siendo lo predeterminado."
         ],
         "fr": [
-          "Trois pages sur iPhone, en une rangée sous la barre : Calendrier, Demander à Day et Abonnements. Touche un symbole ou fais glisser ton doigt le long de la rangée. Sur iPad, les deux nouvelles pages s’ouvrent depuis la barre latérale et le menu d’affichage.",
-          "Demander à Day : demande ce qui est prévu aujourd’hui, ce qui vient ensuite ou quand tu es libre demain, ou tape quelque chose à ajouter, par exemple « Dentist Friday at 10 am ». Les réponses viennent de ton calendrier sur cet appareil.",
+          "Trois pages sur iPhone, en une rangée sous la barre : Calendrier, Demander à Day et Abonnements. Touchez un symbole ou faites glisser votre doigt le long de la rangée. Sur iPad, les deux nouvelles pages s’ouvrent depuis la barre latérale et le menu d’affichage.",
+          "Demander à Day : demandez ce qui est prévu aujourd’hui, ce qui vient ensuite ou quand vous êtes libre demain, ou tapez quelque chose à ajouter, par exemple « Dentist Friday at 10 am ». Les réponses viennent de votre calendrier sur cet appareil.",
           "Votre propre IA : dans Réglages › IA et Siri, choisissez « Clé API personnelle » pour Claude, OpenAI, Gemini, Grok, Mistral, DeepSeek, OpenRouter ou un autre service. Demander à Day répond alors aux questions libres et complémentaires, et l’ajout d’événements utilise le même moteur. Désactivé tant que vous n’avez pas connecté une clé et autorisé l’envoi.",
-          "Abonnements : active Abonnement pour un événement ou un rappel récurrent et indique un montant. La page montre le mois avec ce qu’il reste à payer, ce qui sera prélevé et ce qui est payé, ainsi que chaque abonnement par mois et par an.",
-          "Un rappel peut être un abonnement que tu paies toi-même, comme le loyer : le cocher le marque comme payé.",
+          "D’autres modèles qui fonctionnent sur votre appareil, dans Réglages › IA et Siri : Qwen 3, Granite 4, SmolLM3 et Phi-4 mini. Ils demandent 8 ou 12 Go de mémoire et lisent les dates moins fidèlement que Qwen 2.5.",
+          "Abonnements : activez Abonnement pour un événement ou un rappel récurrent et indiquez un montant. La page montre le mois avec ce qu’il reste à payer, ce qui sera prélevé et ce qui est payé, ainsi que chaque abonnement par mois et par an.",
+          "Un rappel peut être un abonnement que vous payez vous-même, comme le loyer : le cocher le marque comme payé.",
           "Nouvel événement lit un montant : « Spotify 10,99 € » devient un abonnement mensuel.",
-          "Chaque abonnement reçoit un symbole que Day choisit d’après son nom sur ton appareil. Touche-le pour en choisir un autre ou une photo.",
-          "Avec la synchro iCloud activée, les montants et les symboles te suivent sur tes autres appareils.",
-          "Tout est plus fluide : les pages glissent en place, les détails d’un rappel s’ouvrent depuis sa ligne et les listes bougent quand tu coches quelque chose. Avec Réduire les animations activé, elles se fondent.",
-          "Quand rien n’est prévu, la barre garde une ligne discrète qui ouvre la liste À suivre, laquelle va ensuite jusqu’à ton prochain événement.",
+          "Chaque abonnement reçoit un symbole que Day choisit d’après son nom sur votre appareil. Touchez-le pour en choisir un autre ou une photo.",
+          "Avec la synchro iCloud activée, les montants et les symboles vous suivent sur vos autres appareils.",
+          "Tout est plus fluide : les pages glissent en place, les détails d’un rappel s’ouvrent depuis sa ligne et les listes bougent quand vous cochez quelque chose. Avec Réduire les animations activé, elles se fondent.",
+          "Quand rien n’est prévu, la barre garde une ligne discrète qui ouvre la liste À suivre, laquelle va ensuite jusqu’à votre prochain événement.",
+          "iPhone Duo déplié : les pages ont leur propre place, en rangée sous le mois ou en colonne dans la bande latérale.",
           "« Surfaces » dans Réglages : « Opaque » s’applique désormais aussi aux boutons et aux barres, et plus seulement aux feuilles. « Liquid Glass » reste le réglage par défaut."
         ],
         "it": [
           "Tre pagine su iPhone, in una riga sotto la barra: Calendario, Chiedi a Day e Abbonamenti. Tocca un simbolo o fai scorrere il dito lungo la riga. Su iPad le due nuove pagine si aprono dalla barra laterale e dal menu di visualizzazione.",
           "Chiedi a Day: chiedi cosa c’è oggi, cosa viene dopo o quando sei libero domani, oppure scrivi qualcosa da aggiungere, ad esempio «Dentist Friday at 10 am». Le risposte arrivano dal tuo calendario su questo dispositivo.",
           "La tua IA: in Impostazioni › IA e Siri scegli “Chiave API personale” per Claude, OpenAI, Gemini, Grok, Mistral, DeepSeek, OpenRouter o un altro servizio. Chiedi a Day risponde allora a domande libere e successive, e l’aggiunta di eventi usa lo stesso motore. Disattivata finché non colleghi una chiave e consenti l’invio.",
+          "Altri modelli che funzionano sul tuo dispositivo, in Impostazioni › IA e Siri: Qwen 3, Granite 4, SmolLM3 e Phi-4 mini. Richiedono 8 o 12 GB di memoria e leggono le date in modo meno affidabile di Qwen 2.5.",
           "Abbonamenti: attiva Abbonamento per un evento o un promemoria ripetuto e indica un importo. La pagina mostra il mese con ciò che resta da pagare, ciò che verrà addebitato e ciò che è pagato, più ogni abbonamento al mese e all’anno.",
           "Un promemoria può essere un abbonamento che paghi tu, come l’affitto: completarlo lo segna come pagato.",
           "Nuovo evento legge un importo: «Spotify 10,99 €» diventa un abbonamento mensile.",
@@ -71,12 +80,14 @@
           "Con la sincronizzazione iCloud attiva, importi e simboli ti seguono sugli altri dispositivi.",
           "Tutto più fluido: le pagine scorrono al loro posto, i dettagli di un promemoria si aprono dalla sua riga e gli elenchi si muovono quando completi qualcosa. Con Riduci movimento attivo, sfumano.",
           "Quando non c’è nulla in arrivo, la barra mantiene una riga discreta che apre l’elenco Prossimo, che arriva poi fino al tuo prossimo evento.",
+          "iPhone Duo aperto: le pagine hanno un posto tutto loro, in una riga sotto il mese o in una colonna nella striscia laterale.",
           "“Superfici” in Impostazioni: “Opaco” ora vale anche per pulsanti e barre, non solo per i fogli. “Liquid Glass” resta l’impostazione predefinita."
         ],
         "pt-BR": [
           "Três páginas no iPhone, em uma fileira sob a barra: Calendário, Pergunte ao Day e Assinaturas. Toque em um símbolo ou deslize o dedo pela fileira. No iPad, as duas páginas novas abrem pela barra lateral e pelo menu de visualização.",
           "Pergunte ao Day: pergunte o que tem hoje, o que vem a seguir ou quando você está livre amanhã, ou digite algo para adicionar, como “Dentist Friday at 10 am”. As respostas vêm do seu calendário neste dispositivo.",
           "Sua própria IA: em Ajustes › IA e Siri, escolha “Chave de API própria” para Claude, OpenAI, Gemini, Grok, Mistral, DeepSeek, OpenRouter ou outro serviço. Pergunte ao Day passa a responder a perguntas livres e de continuação, e a adição de eventos usa o mesmo motor. Desativada até você conectar uma chave e permitir o envio.",
+          "Mais modelos que rodam no seu dispositivo, em Ajustes › IA e Siri: Qwen 3, Granite 4, SmolLM3 e Phi-4 mini. Eles precisam de 8 ou 12 GB de memória e leem datas com menos confiabilidade que o Qwen 2.5.",
           "Assinaturas: ative Assinatura em um evento ou lembrete que se repete e informe um valor. A página mostra o mês com o que ainda falta pagar, o que será cobrado e o que já foi pago, além de cada assinatura por mês e por ano.",
           "Um lembrete pode ser uma assinatura que você mesmo paga, como o aluguel: concluí-lo o marca como pago.",
           "Novo evento lê um valor: “Spotify 10,99 €” vira uma assinatura mensal.",
@@ -84,12 +95,14 @@
           "Com a sincronização do iCloud ativada, valores e símbolos acompanham você nos outros dispositivos.",
           "Tudo mais fluido: as páginas deslizam para o lugar, os detalhes de um lembrete abrem a partir da linha dele e as listas se movem quando você conclui algo. Com Reduzir Movimento ativado, elas esmaecem.",
           "Sem nada por vir, a barra mantém uma linha discreta que abre a lista A seguir, que então chega até o seu próximo evento.",
+          "iPhone Duo aberto: as páginas têm um lugar próprio, em uma fileira sob o mês ou em uma coluna na faixa lateral.",
           "“Superfícies” em Ajustes: “Opaco” agora vale também para botões e barras, não só para as folhas. “Liquid Glass” continua sendo o padrão."
         ],
         "ja": [
           "iPhoneではバーの下に3つのページが1列に並びます。カレンダー、Dayに聞く、サブスクです。記号をタップするか、列に沿って指をなぞってください。iPadでは、新しい2つのページをサイドバーと表示メニューから開けます。",
           "Dayに聞く：今日の予定、次の予定、明日の空き時間を聞けます。追加したい内容を入力することもできます。たとえば「Dentist Friday at 10 am」。回答は、このデバイス上のカレンダーから返ります。",
           "自分のAI: 設定 › AIとSiriで「自分のAPIキー」を選ぶと、Claude、OpenAI、Gemini、Grok、Mistral、DeepSeek、OpenRouterなどを使えます。「Dayに聞く」が自由な質問や続けての質問に答え、イベントの追加にも同じエンジンが使われます。キーを接続して送信を許可するまではオフです。",
+          "デバイス上で動くモデルが増えました。設定 › AIとSiriで、Qwen 3、Granite 4、SmolLM3、Phi-4 miniを選べます。8 GBまたは12 GBのメモリが必要で、日付の読み取りはQwen 2.5ほど確実ではありません。",
           "サブスク：繰り返しのイベントやリマインダーでサブスクをオンにして、金額を入力します。ページには、その月の支払い待ち、請求予定、支払い済みが表示され、すべてのサブスクを月ごと・年ごとに確認できます。",
           "リマインダーを、家賃のように自分で払うサブスクにできます。チェックすると支払い済みになります。",
           "新規イベントは金額を読み取ります。「Spotify 10.99 €」と入力すると、月払いのサブスクになります。",
@@ -97,12 +110,14 @@
           "iCloud同期をオンにすると、金額と記号が他のデバイスにも引き継がれます。",
           "全体がなめらかになりました。ページが所定の位置にすっと収まり、リマインダーの詳細はその行から開き、チェックするとリストが動きます。「視差効果を減らす」をオンにしている場合は、フェードで切り替わります。",
           "予定がないときも、バーには控えめな1行が残り、開くと「次の予定」リストが表示されます。リストは次のイベントまで続きます。",
+          "iPhone Duoを開いた状態では、ページの並びに専用の場所ができました。月の下に1列、または横の帯に縦に並びます。",
           "設定の「表面」: 「不透明」がシートだけでなく、ボタンやバーにも適用されるようになりました。標準は「Liquid Glass」のままです。"
         ],
         "ko": [
           "iPhone에서는 막대 아래에 세 페이지가 한 줄로 놓입니다. 캘린더, Day에게 묻기, 구독입니다. 기호를 탭하거나 줄을 따라 손가락을 밀어 보세요. iPad에서는 새 페이지 두 개를 사이드바와 보기 메뉴에서 열 수 있어요.",
           "Day에게 묻기: 오늘 일정, 다음 일정, 내일 언제 비는지 물어볼 수 있어요. 추가할 내용을 입력해도 되고요. 예를 들면 “Dentist Friday at 10 am”. 답변은 이 기기에 있는 캘린더에서 가져와요.",
           "나만의 AI: 설정 › AI 및 Siri에서 ‘내 API 키’를 선택해 Claude, OpenAI, Gemini, Grok, Mistral, DeepSeek, OpenRouter 등을 사용하세요. Day에게 묻기가 자유로운 질문과 이어지는 질문에 답하고, 이벤트 추가에도 같은 엔진이 쓰입니다. 키를 연결하고 전송을 허용하기 전에는 꺼져 있습니다.",
+          "기기에서 실행되는 모델이 늘었습니다. 설정 › AI 및 Siri에서 Qwen 3, Granite 4, SmolLM3, Phi-4 mini를 고를 수 있습니다. 8GB 또는 12GB의 메모리가 필요하고, 날짜를 읽는 정확도는 Qwen 2.5보다 낮습니다.",
           "구독: 반복되는 이벤트나 리마인더에서 구독을 켜고 금액을 입력하세요. 페이지에는 그달에 아직 낼 금액, 청구될 금액, 결제한 금액이 표시되고, 모든 구독을 월별과 연별로 볼 수 있어요.",
           "리마인더도 월세처럼 직접 내는 구독이 될 수 있어요. 체크하면 결제한 것으로 표시돼요.",
           "새로운 이벤트는 금액을 읽어요. “Spotify 10.99 €”라고 쓰면 월 구독이 돼요.",
@@ -110,12 +125,14 @@
           "iCloud 동기화를 켜면 금액과 기호가 다른 기기에도 따라와요.",
           "전체적으로 더 부드러워졌어요. 페이지가 제자리로 밀려 들어오고, 리마인더의 세부 정보는 그 행에서 펼쳐지며, 항목을 체크하면 목록이 움직여요. 동작 줄이기를 켜면 페이드로 바뀌어요.",
           "다가오는 일정이 없을 때도 막대에는 조용한 한 줄이 남아 있고, 열면 다음 일정 목록이 나와요. 이 목록은 그다음 이벤트까지 이어져요.",
+          "iPhone Duo를 펼치면 페이지가 전용 자리에 놓입니다. 월 아래에 한 줄로, 또는 옆쪽 띠에 세로로 놓입니다.",
           "설정의 ‘표면’: 이제 ‘불투명’이(가) 시트뿐 아니라 버튼과 막대에도 적용됩니다. 기본값은 그대로 ‘Liquid Glass’입니다."
         ],
         "zh-Hans": [
           "iPhone 上有三个页面，排成一行，位于栏下方：日历、问问 Day 和订阅。点一下符号，或用手指沿这一行滑动。在 iPad 上，两个新页面可从边栏和视图菜单打开。",
           "问问 Day：可以问今天有什么安排、接下来是什么，或明天什么时候有空，也可以输入要添加的内容，例如“Dentist Friday at 10 am”。回答来自这台设备上的日历。",
           "一个引擎，两处通用：在“设置 › AI 与 Siri”中选择的引擎，现在同时用于新建日程和“问问 Day”。",
+          "“设置 › AI 与 Siri”中有更多可在设备上运行的模型。它们需要 8 GB 或 12 GB 内存，读取日期不如 Qwen 2.5 可靠。",
           "订阅：为重复事件或提醒事项打开“订阅”，并填写金额。页面按月显示还需支付的、将被扣款的和已支付的金额，并按月和按年列出每个订阅。",
           "提醒事项也可以是自己支付的订阅，比如房租：勾选后即标记为已支付。",
           "“新建事件”能识别金额：输入“Spotify 10.99 €”，就会变成按月订阅。",
@@ -123,12 +140,14 @@
           "开启 iCloud 同步后，金额和符号会同步到你的其他设备。",
           "整体更流畅：页面滑入到位，提醒事项的详情从所在行展开，勾选时列表会移动。开启“减弱动态效果”后，则改为淡入淡出。",
           "没有即将开始的事项时，栏中保留一行安静的提示，点开后是“即将开始”列表，列表会延伸到你的下一个事件。",
+          "iPhone Duo 展开时，页面有了自己的位置：在月份下方排成一行，或在侧边条中排成一列。",
           "设置中的“界面质感”：“不透明”现在也适用于按钮和工具栏，而不只是面板。默认仍为“Liquid Glass”。"
         ],
         "zh-Hant": [
           "iPhone 上有三個頁面，排成一列，位於欄下方：行事曆、問問 Day 和訂閱。點一下符號，或用手指沿這一列滑動。在 iPad 上，兩個新頁面可從側邊欄和顯示方式選單開啟。",
           "問問 Day：可以問今天有什麼行程、接下來是什麼，或明天什麼時候有空，也可以輸入要新增的內容，例如「Dentist Friday at 10 am」。回答來自這台裝置上的行事曆。",
           "使用你自己的 AI：在「設定 › AI 與 Siri」中選擇「自己的 API 密鑰」，即可使用 Claude、OpenAI、Gemini、Grok、Mistral、DeepSeek、OpenRouter 或其他服務。「問問 Day」便能回答自由提問和追問，加入行程也使用同一引擎。在你連接密鑰並允許傳送之前，此功能處於關閉狀態。",
+          "「設定 › AI 與 Siri」中有更多可在裝置上執行的模型：Qwen 3、Granite 4、SmolLM3 和 Phi-4 mini。它們需要 8 GB 或 12 GB 記憶體，讀取日期不如 Qwen 2.5 可靠。",
           "訂閱：為重複行程或提醒事項開啟「訂閱」，並填入金額。頁面依月份顯示還需支付、將會扣款和已支付的金額，並按月與按年列出每個訂閱。",
           "提醒事項也可以是自己支付的訂閱，例如房租：勾選後即標記為已支付。",
           "「新增行程」能辨識金額：輸入「Spotify 10.99 €」，就會變成按月訂閱。",
@@ -136,6 +155,7 @@
           "開啟 iCloud 同步後，金額和符號會同步到你的其他裝置。",
           "整體更流暢：頁面滑入定位，提醒事項的詳細資訊從所在列展開，勾選時清單會移動。開啟「減少動態效果」後，則改為淡入淡出。",
           "沒有即將到來的行程時，欄中保留一行安靜的提示，點開後是「接下來」清單，清單會延伸到你的下一個行程。",
+          "iPhone Duo 展開時，頁面有了自己的位置：在月份下方排成一列，或在側邊條中直向排列。",
           "設定中的「介面質感」：「不透明」現在也適用於按鈕和工具列，而不只是面板。預設仍為「Liquid Glass」。"
         ]
       },
@@ -143,51 +163,61 @@
         "en": [
           "A repeating reminder ticked off late comes back for today when today is one of its days, not for tomorrow.",
           "Bulk Reminders opened from a new reminder start on that reminder’s day and time.",
+          "Texts that still appeared in English in other languages are translated.",
           "Smaller fixes and a tidier inside."
         ],
         "de": [
           "Eine wiederkehrende Erinnerung, die du verspätet abhakst, kommt für heute zurück, wenn heute einer ihrer Tage ist, und nicht erst für morgen.",
           "Mehrere Erinnerungen, aus einer neuen Erinnerung geöffnet, beginnen an deren Tag und Uhrzeit.",
+          "Texte, die noch auf Englisch erschienen, sind übersetzt.",
           "Kleinere Korrekturen und mehr Ordnung im Inneren."
         ],
         "es": [
           "Un recordatorio que se repite y se marca tarde vuelve hoy si hoy es uno de sus días, no mañana.",
           "Varios recordatorios, al abrirlo desde un recordatorio nuevo, empieza en el día y la hora de ese recordatorio.",
+          "Los textos que aún aparecían en inglés están traducidos.",
           "Correcciones menores y un interior más ordenado."
         ],
         "fr": [
           "Un rappel récurrent coché en retard revient pour aujourd’hui si aujourd’hui fait partie de ses jours, et non pour demain.",
           "Plusieurs rappels, quand on l’ouvre depuis un nouveau rappel, commence au jour et à l’heure de ce rappel.",
+          "Les textes qui s’affichaient encore en anglais sont traduits.",
           "Petites corrections et un intérieur plus soigné."
         ],
         "it": [
           "Un promemoria ripetuto completato in ritardo torna per oggi se oggi è uno dei suoi giorni, non per domani.",
           "Più promemoria, se aperto da un nuovo promemoria, parte dal giorno e dall’ora di quel promemoria.",
+          "I testi che apparivano ancora in inglese sono tradotti.",
           "Piccole correzioni e un interno più ordinato."
         ],
         "pt-BR": [
           "Um lembrete repetido concluído com atraso volta para hoje quando hoje é um dos seus dias, e não para amanhã.",
           "Vários lembretes, quando aberto a partir de um novo lembrete, começa no dia e na hora desse lembrete.",
+          "Os textos que ainda apareciam em inglês foram traduzidos.",
           "Pequenas correções e um interior mais organizado."
         ],
         "ja": [
           "遅れてチェックした繰り返しのリマインダーは、今日がその対象日のひとつなら、翌日ではなく今日に戻ります。",
           "新しいリマインダーから開いた「まとめてリマインダー」は、そのリマインダーの日付と時刻から始まります。",
+          "英語のまま表示されていた文を翻訳しました。",
           "細かな修正と内部の整理。"
         ],
         "ko": [
           "늦게 체크한 반복 리마인더는 오늘이 그 반복일 중 하루이면 내일이 아니라 오늘로 돌아와요.",
           "새 리마인더에서 연 리마인더 한꺼번에는 그 리마인더의 날짜와 시간으로 시작해요.",
+          "아직 영어로 표시되던 문구를 번역했습니다.",
           "사소한 수정과 더 정돈된 내부."
         ],
         "zh-Hans": [
           "较晚勾选的重复提醒事项，如果今天是它的重复日，就会回到今天，而不是明天。",
           "从新提醒事项打开的“批量提醒事项”，会从该提醒事项的日期和时间开始。",
+          "仍显示为英文的文字已翻译。",
           "一些小修复，内部也更整洁。"
         ],
         "zh-Hant": [
           "較晚勾選的重複提醒事項，如果今天是它的重複日，就會回到今天，而不是明天。",
           "從新提醒事項開啟的「批次提醒事項」，會從該提醒事項的日期和時間開始。",
+          "仍顯示為英文的文字已翻譯。",
           "一些小修正，內部也更整齊。"
         ]
       }
@@ -203,6 +233,7 @@
           "Two new pages: Ask Day and Subscriptions. Open them from the sidebar, the view menu or the Calendar menu.",
           "Ask Day: ask what’s on today, what’s next or when you’re free tomorrow, or type something to add, like “Dentist Friday at 10 am”. Answers come from your calendar on this Mac.",
           "Your own AI: under Settings › AI & Siri, choose “Your own API key” for Claude, OpenAI, Gemini, Grok, Mistral, DeepSeek, OpenRouter or another service. Ask Day then answers free questions and follow-ups, and New Event uses the same engine. Off until you connect a key and allow sending.",
+          "More models that run on your device, under Settings › AI & Siri: Qwen 3, Granite 4, SmolLM3 and Phi-4 mini. They need 8 or 12 GB of memory and read dates less reliably than Qwen 2.5.",
           "Subscriptions: turn on Subscription for a repeating event or reminder and give it an amount. The page shows the month with what’s still to pay, what will be charged and what’s paid, and every subscription per month and per year.",
           "A reminder can be a subscription you pay yourself, like rent: ticking it off marks it paid.",
           "New Event reads an amount: “Spotify 10.99 € monthly” becomes a monthly subscription.",
@@ -210,12 +241,14 @@
           "With iCloud Sync on, amounts and symbols follow you to your other devices.",
           "Menu bar, all new: click the item for your next event with Join and Directions, and the days ahead. The icon shows today’s date.",
           "Event cards: a meeting counts down at the top right with Join at hand, and birthdays get a card of their own. Choose when, and whether with a sound, under Settings › Menu Bar.",
+          "With “Keep After Quitting Day” on, the cards announce every event in place of Day’s notifications. “Running Late” opens a mail to the guests.",
           "Surfaces under Settings: “Solid” now goes for buttons and bars too, not only for sheets. “Liquid Glass” stays the default."
         ],
         "de": [
           "Zwei neue Seiten: Frag Day und Abos. Du öffnest sie über die Seitenleiste, das Ansichtsmenü oder das Menü „Kalender“.",
           "Frag Day: Frag, was heute ansteht, was als Nächstes kommt oder wann du morgen frei hast, oder tippe etwas zum Anlegen ein, etwa „Zahnarzt Freitag um 10 Uhr“. Die Antworten kommen aus deinem Kalender auf diesem Mac.",
           "Deine eigene KI: Wähle unter Einstellungen › KI & Siri „Eigener API-Schlüssel“ für Claude, OpenAI, Gemini, Grok, Mistral, DeepSeek, OpenRouter oder einen anderen Dienst. Frag Day beantwortet dann freie Fragen und Nachfragen, und „Neues Ereignis“ nutzt dieselbe Engine. Aus, bis du einen Schlüssel verbindest und das Senden erlaubst.",
+          "Mehr Modelle, die auf deinem Gerät laufen, unter Einstellungen › KI & Siri: Qwen 3, Granite 4, SmolLM3 und Phi-4 mini. Sie brauchen 8 oder 12 GB Speicher und lesen Daten weniger zuverlässig als Qwen 2.5.",
           "Abos: Schalte bei einem wiederkehrenden Termin oder einer Erinnerung „Abo“ ein und gib einen Betrag an. Die Seite zeigt den Monat mit dem, was noch zu zahlen ist, was abgebucht wird und was bezahlt ist, dazu jedes Abo pro Monat und pro Jahr.",
           "Eine Erinnerung kann ein Abo sein, das du selbst zahlst, etwa die Miete: Abhaken markiert es als bezahlt.",
           "„Neues Ereignis“ liest einen Betrag: Aus „Spotify 10,99 € monatlich“ wird ein monatliches Abo.",
@@ -223,12 +256,14 @@
           "Ist iCloud-Sync eingeschaltet, folgen Beträge und Symbole auf deine anderen Geräte.",
           "Menüleiste, ganz neu: Klick auf das Symbol und sieh dein nächstes Ereignis mit „Beitreten“ und „Route“ und die kommenden Tage. Das Symbol zeigt das heutige Datum.",
           "Ereigniskarten: Ein Meeting zählt oben rechts herunter, „Beitreten“ gleich dabei, und Geburtstage bekommen eine eigene Karte. Wann und ob mit Ton, wählst du unter Einstellungen › Menüleiste.",
+          "Ist „Nach Beenden von Day behalten“ an, kündigen die Karten jedes Ereignis an, anstelle der Mitteilungen von Day. „Verspätet“ öffnet eine Mail an die Gäste.",
           "„Oberflächen“ in den Einstellungen: „Deckend“ gilt jetzt auch für Knöpfe und Leisten, nicht nur für Blätter. „Liquid Glass“ bleibt der Standard."
         ],
         "es": [
           "Dos páginas nuevas: Pregunta a Day y Suscripciones. Ábrelas desde la barra lateral, el menú de visualización o el menú Calendario.",
           "Pregunta a Day: pregunta qué tienes hoy, qué es lo siguiente o cuándo estás libre mañana, o escribe algo para añadirlo, como «Dentist Friday at 10 am». Las respuestas salen de tu calendario en este Mac.",
           "Tu propia IA: en Ajustes › IA y Siri, elige «Clave de API propia» para Claude, OpenAI, Gemini, Grok, Mistral, DeepSeek, OpenRouter u otro servicio. Pregunta a Day responde entonces a preguntas libres y de seguimiento, y al añadir un evento se usa el mismo motor. Está desactivado hasta que conectes una clave y permitas el envío.",
+          "Más modelos que funcionan en tu dispositivo, en Ajustes › IA y Siri: Qwen 3, Granite 4, SmolLM3 y Phi-4 mini. Necesitan 8 o 12 GB de memoria y leen las fechas con menos fiabilidad que Qwen 2.5.",
           "Suscripciones: activa Suscripción en un evento o recordatorio que se repite e indica un importe. La página muestra el mes con lo que falta por pagar, lo que se cobrará y lo que ya está pagado, además de cada suscripción por mes y por año.",
           "Un recordatorio puede ser una suscripción que pagas tú, como el alquiler: al marcarlo como hecho, queda pagado.",
           "Nuevo evento lee un importe: «Spotify 10,99 €» se convierte en una suscripción mensual.",
@@ -236,25 +271,29 @@
           "Con la sincronización con iCloud activada, los importes y los símbolos te siguen a tus otros dispositivos.",
           "Barra de menús renovada: haz clic y verás tu próximo evento con «Unirse» e «Indicaciones», y los días siguientes. El icono muestra la fecha de hoy.",
           "Tarjetas de eventos: cada reunión tiene su cuenta atrás arriba a la derecha, con «Unirse» a mano, y los cumpleaños tienen su propia tarjeta. Elige cuándo y si suenan en Ajustes › Barra de menús.",
+          "Con «Mantener al salir de Day» activado, las tarjetas anuncian todos los eventos en lugar de las notificaciones de Day. «Llegaré tarde» abre un correo para los invitados.",
           "«Superficies» en Ajustes: «Opaco» se aplica ahora también a los botones y las barras, no solo a las hojas. «Liquid Glass» sigue siendo lo predeterminado."
         ],
         "fr": [
-          "Deux nouvelles pages : Demander à Day et Abonnements. Ouvre-les depuis la barre latérale, le menu d’affichage ou le menu Calendrier.",
-          "Demander à Day : demande ce qui est prévu aujourd’hui, ce qui vient ensuite ou quand tu es libre demain, ou tape quelque chose à ajouter, par exemple « Dentist Friday at 10 am ». Les réponses viennent de ton calendrier sur ce Mac.",
+          "Deux nouvelles pages : Demander à Day et Abonnements. Ouvrez-les depuis la barre latérale, le menu d’affichage ou le menu Calendrier.",
+          "Demander à Day : demandez ce qui est prévu aujourd’hui, ce qui vient ensuite ou quand vous êtes libre demain, ou tapez quelque chose à ajouter, par exemple « Dentist Friday at 10 am ». Les réponses viennent de votre calendrier sur ce Mac.",
           "Votre propre IA : dans Réglages › IA et Siri, choisissez « Clé API personnelle » pour Claude, OpenAI, Gemini, Grok, Mistral, DeepSeek, OpenRouter ou un autre service. Demander à Day répond alors aux questions libres et complémentaires, et l’ajout d’événements utilise le même moteur. Désactivé tant que vous n’avez pas connecté une clé et autorisé l’envoi.",
-          "Abonnements : active Abonnement pour un événement ou un rappel récurrent et indique un montant. La page montre le mois avec ce qu’il reste à payer, ce qui sera prélevé et ce qui est payé, ainsi que chaque abonnement par mois et par an.",
-          "Un rappel peut être un abonnement que tu paies toi-même, comme le loyer : le cocher le marque comme payé.",
+          "D’autres modèles qui fonctionnent sur votre appareil, dans Réglages › IA et Siri : Qwen 3, Granite 4, SmolLM3 et Phi-4 mini. Ils demandent 8 ou 12 Go de mémoire et lisent les dates moins fidèlement que Qwen 2.5.",
+          "Abonnements : activez Abonnement pour un événement ou un rappel récurrent et indiquez un montant. La page montre le mois avec ce qu’il reste à payer, ce qui sera prélevé et ce qui est payé, ainsi que chaque abonnement par mois et par an.",
+          "Un rappel peut être un abonnement que vous payez vous-même, comme le loyer : le cocher le marque comme payé.",
           "Nouvel événement lit un montant : « Spotify 10,99 € » devient un abonnement mensuel.",
-          "Chaque abonnement reçoit un symbole que Day choisit d’après son nom sur ton Mac. Clique dessus pour en choisir un autre ou une photo.",
-          "Avec la synchro iCloud activée, les montants et les symboles te suivent sur tes autres appareils.",
+          "Chaque abonnement reçoit un symbole que Day choisit d’après son nom sur votre Mac. Cliquez dessus pour en choisir un autre ou une photo.",
+          "Avec la synchro iCloud activée, les montants et les symboles vous suivent sur vos autres appareils.",
           "Barre des menus entièrement refaite : cliquez pour voir votre prochain événement avec « Rejoindre » et « Itinéraire », puis les jours suivants. L’icône affiche la date du jour.",
           "Cartes d’événement : une réunion s’annonce en haut à droite avec un compte à rebours et « Rejoindre », et les anniversaires ont leur propre carte. Choisissez quand, avec ou sans son, dans Réglages › Barre des menus.",
+          "Si « Conserver après avoir quitté Day » est activé, les cartes annoncent tous les événements à la place des notifications de Day. « En retard » ouvre un e-mail aux invités.",
           "« Surfaces » dans Réglages : « Opaque » s’applique désormais aussi aux boutons et aux barres, et plus seulement aux feuilles. « Liquid Glass » reste le réglage par défaut."
         ],
         "it": [
           "Due nuove pagine: Chiedi a Day e Abbonamenti. Aprile dalla barra laterale, dal menu di visualizzazione o dal menu Calendario.",
           "Chiedi a Day: chiedi cosa c’è oggi, cosa viene dopo o quando sei libero domani, oppure scrivi qualcosa da aggiungere, ad esempio «Dentist Friday at 10 am». Le risposte arrivano dal tuo calendario su questo Mac.",
           "La tua IA: in Impostazioni › IA e Siri scegli “Chiave API personale” per Claude, OpenAI, Gemini, Grok, Mistral, DeepSeek, OpenRouter o un altro servizio. Chiedi a Day risponde allora a domande libere e successive, e l’aggiunta di eventi usa lo stesso motore. Disattivata finché non colleghi una chiave e consenti l’invio.",
+          "Altri modelli che funzionano sul tuo dispositivo, in Impostazioni › IA e Siri: Qwen 3, Granite 4, SmolLM3 e Phi-4 mini. Richiedono 8 o 12 GB di memoria e leggono le date in modo meno affidabile di Qwen 2.5.",
           "Abbonamenti: attiva Abbonamento per un evento o un promemoria ripetuto e indica un importo. La pagina mostra il mese con ciò che resta da pagare, ciò che verrà addebitato e ciò che è pagato, più ogni abbonamento al mese e all’anno.",
           "Un promemoria può essere un abbonamento che paghi tu, come l’affitto: completarlo lo segna come pagato.",
           "Nuovo evento legge un importo: «Spotify 10,99 €» diventa un abbonamento mensile.",
@@ -262,12 +301,14 @@
           "Con la sincronizzazione iCloud attiva, importi e simboli ti seguono sugli altri dispositivi.",
           "Barra dei menu tutta nuova: fai clic per vedere il prossimo evento con «Partecipa» e «Indicazioni» e i giorni seguenti. L’icona mostra la data di oggi.",
           "Schede evento: una riunione fa il conto alla rovescia in alto a destra, con «Partecipa» a portata di mano, e i compleanni hanno una scheda tutta loro. Scegli quando e se con suono in Impostazioni › Barra dei menu.",
+          "Con “Mantieni dopo l’uscita da Day” attivo, le schede annunciano ogni evento al posto delle notifiche di Day. “Sono in ritardo” apre un’e-mail agli invitati.",
           "“Superfici” in Impostazioni: “Opaco” ora vale anche per pulsanti e barre, non solo per i fogli. “Liquid Glass” resta l’impostazione predefinita."
         ],
         "pt-BR": [
           "Duas páginas novas: Pergunte ao Day e Assinaturas. Abra-as pela barra lateral, pelo menu de visualização ou pelo menu Calendário.",
           "Pergunte ao Day: pergunte o que tem hoje, o que vem a seguir ou quando você está livre amanhã, ou digite algo para adicionar, como “Dentist Friday at 10 am”. As respostas vêm do seu calendário neste Mac.",
           "Sua própria IA: em Ajustes › IA e Siri, escolha “Chave de API própria” para Claude, OpenAI, Gemini, Grok, Mistral, DeepSeek, OpenRouter ou outro serviço. Pergunte ao Day passa a responder a perguntas livres e de continuação, e a adição de eventos usa o mesmo motor. Desativada até você conectar uma chave e permitir o envio.",
+          "Mais modelos que rodam no seu dispositivo, em Ajustes › IA e Siri: Qwen 3, Granite 4, SmolLM3 e Phi-4 mini. Eles precisam de 8 ou 12 GB de memória e leem datas com menos confiabilidade que o Qwen 2.5.",
           "Assinaturas: ative Assinatura em um evento ou lembrete que se repete e informe um valor. A página mostra o mês com o que ainda falta pagar, o que será cobrado e o que já foi pago, além de cada assinatura por mês e por ano.",
           "Um lembrete pode ser uma assinatura que você mesmo paga, como o aluguel: concluí-lo o marca como pago.",
           "Novo evento lê um valor: “Spotify 10,99 €” vira uma assinatura mensal.",
@@ -275,12 +316,14 @@
           "Com a sincronização do iCloud ativada, valores e símbolos acompanham você nos outros dispositivos.",
           "Barra de menus totalmente nova: clique para ver o próximo evento com “Entrar” e “Itinerário” e os próximos dias. O ícone mostra a data de hoje.",
           "Cartões de eventos: a reunião faz contagem regressiva no canto superior direito, com “Entrar” à mão, e os aniversários ganham um cartão próprio. Escolha quando e se com som em Ajustes › Barra de menus.",
+          "Com “Manter após encerrar o Day” ativado, os cartões anunciam todos os eventos no lugar das notificações do Day. “Vou me atrasar” abre um e-mail para os convidados.",
           "“Superfícies” em Ajustes: “Opaco” agora vale também para botões e barras, não só para as folhas. “Liquid Glass” continua sendo o padrão."
         ],
         "ja": [
           "新しいページが2つ加わりました。Dayに聞くとサブスクです。サイドバー、表示メニュー、カレンダーメニューから開けます。",
           "Dayに聞く：今日の予定、次の予定、明日の空き時間を聞けます。追加したい内容を入力することもできます。たとえば「Dentist Friday at 10 am」。回答は、このMac上のカレンダーから返ります。",
           "自分のAI: 設定 › AIとSiriで「自分のAPIキー」を選ぶと、Claude、OpenAI、Gemini、Grok、Mistral、DeepSeek、OpenRouterなどを使えます。「Dayに聞く」が自由な質問や続けての質問に答え、イベントの追加にも同じエンジンが使われます。キーを接続して送信を許可するまではオフです。",
+          "デバイス上で動くモデルが増えました。設定 › AIとSiriで、Qwen 3、Granite 4、SmolLM3、Phi-4 miniを選べます。8 GBまたは12 GBのメモリが必要で、日付の読み取りはQwen 2.5ほど確実ではありません。",
           "サブスク：繰り返しのイベントやリマインダーでサブスクをオンにして、金額を入力します。ページには、その月の支払い待ち、請求予定、支払い済みが表示され、すべてのサブスクを月ごと・年ごとに確認できます。",
           "リマインダーを、家賃のように自分で払うサブスクにできます。チェックすると支払い済みになります。",
           "新規イベントは金額を読み取ります。「Spotify 10.99 €」と入力すると、月払いのサブスクになります。",
@@ -288,12 +331,14 @@
           "iCloud同期をオンにすると、金額と記号が他のデバイスにも引き継がれます。",
           "メニューバーを一新：クリックすると、次のイベント（「参加」「経路」付き）とこの先の日々が表示されます。アイコンは今日の日付です。",
           "イベントカード：会議は右上でカウントダウンし、すぐに「参加」できます。誕生日には専用のカードが出ます。タイミングと音は「設定」›「メニューバー」で選べます。",
+          "「Dayを終了しても残す」がオンのときは、Dayの通知の代わりにすべてのイベントをカードでお知らせします。「遅れます」を押すと、参加者へのメールが開きます。",
           "設定の「表面」: 「不透明」がシートだけでなく、ボタンやバーにも適用されるようになりました。標準は「Liquid Glass」のままです。"
         ],
         "ko": [
           "새 페이지가 두 개 생겼어요. Day에게 묻기와 구독입니다. 사이드바, 보기 메뉴 또는 캘린더 메뉴에서 열 수 있어요.",
           "Day에게 묻기: 오늘 일정, 다음 일정, 내일 언제 비는지 물어볼 수 있어요. 추가할 내용을 입력해도 되고요. 예를 들면 “Dentist Friday at 10 am”. 답변은 이 Mac에 있는 캘린더에서 가져와요.",
           "나만의 AI: 설정 › AI 및 Siri에서 ‘내 API 키’를 선택해 Claude, OpenAI, Gemini, Grok, Mistral, DeepSeek, OpenRouter 등을 사용하세요. Day에게 묻기가 자유로운 질문과 이어지는 질문에 답하고, 이벤트 추가에도 같은 엔진이 쓰입니다. 키를 연결하고 전송을 허용하기 전에는 꺼져 있습니다.",
+          "기기에서 실행되는 모델이 늘었습니다. 설정 › AI 및 Siri에서 Qwen 3, Granite 4, SmolLM3, Phi-4 mini를 고를 수 있습니다. 8GB 또는 12GB의 메모리가 필요하고, 날짜를 읽는 정확도는 Qwen 2.5보다 낮습니다.",
           "구독: 반복되는 이벤트나 리마인더에서 구독을 켜고 금액을 입력하세요. 페이지에는 그달에 아직 낼 금액, 청구될 금액, 결제한 금액이 표시되고, 모든 구독을 월별과 연별로 볼 수 있어요.",
           "리마인더도 월세처럼 직접 내는 구독이 될 수 있어요. 체크하면 결제한 것으로 표시돼요.",
           "새로운 이벤트는 금액을 읽어요. “Spotify 10.99 €”라고 쓰면 월 구독이 돼요.",
@@ -301,12 +346,14 @@
           "iCloud 동기화를 켜면 금액과 기호가 다른 기기에도 따라와요.",
           "새로워진 메뉴 막대: 클릭하면 참여와 경로 버튼이 있는 다음 이벤트와 앞으로의 날들이 보입니다. 아이콘은 오늘 날짜를 보여 줍니다.",
           "이벤트 카드: 회의는 오른쪽 위에서 카운트다운하며 바로 참여할 수 있고, 생일에는 전용 카드가 나타납니다. 시점과 소리는 설정 › 메뉴 막대에서 고르세요.",
+          "‘Day 종료 후에도 유지’를 켜면 Day의 알림 대신 모든 이벤트를 카드로 알려 줍니다. ‘늦어요’를 누르면 초대받은 사람에게 보낼 메일이 열립니다.",
           "설정의 ‘표면’: 이제 ‘불투명’이(가) 시트뿐 아니라 버튼과 막대에도 적용됩니다. 기본값은 그대로 ‘Liquid Glass’입니다."
         ],
         "zh-Hans": [
           "两个新页面：问问 Day 和订阅。可从边栏、视图菜单或“日历”菜单打开。",
           "问问 Day：可以问今天有什么安排、接下来是什么，或明天什么时候有空，也可以输入要添加的内容，例如“Dentist Friday at 10 am”。回答来自这台 Mac 上的日历。",
           "一个引擎，两处通用：在“设置 › AI 与 Siri”中选择的引擎，现在同时用于新建日程和“问问 Day”。",
+          "“设置 › AI 与 Siri”中有更多可在设备上运行的模型。它们需要 8 GB 或 12 GB 内存，读取日期不如 Qwen 2.5 可靠。",
           "订阅：为重复事件或提醒事项打开“订阅”，并填写金额。页面按月显示还需支付的、将被扣款的和已支付的金额，并按月和按年列出每个订阅。",
           "提醒事项也可以是自己支付的订阅，比如房租：勾选后即标记为已支付。",
           "“新建事件”能识别金额：输入“Spotify 10.99 €”，就会变成按月订阅。",
@@ -314,12 +361,14 @@
           "开启 iCloud 同步后，金额和符号会同步到你的其他设备。",
           "全新菜单栏：点按即可查看下一个日程（可直接加入会议或查看路线）以及接下来几天。图标显示今天的日期。",
           "日程卡片：会议在右上角倒计时，可直接加入；生日有专属卡片。在“设置”›“菜单栏”中选择提醒时间和是否发声。",
+          "开启“退出 Day 后保留”后，所有日程都由卡片提醒，取代 Day 的通知。“我会迟到”会打开一封写给受邀者的邮件。",
           "设置中的“界面质感”：“不透明”现在也适用于按钮和工具栏，而不只是面板。默认仍为“Liquid Glass”。"
         ],
         "zh-Hant": [
           "兩個新頁面：問問 Day 和訂閱。可從側邊欄、顯示方式選單或「行事曆」選單開啟。",
           "問問 Day：可以問今天有什麼行程、接下來是什麼，或明天什麼時候有空，也可以輸入要新增的內容，例如「Dentist Friday at 10 am」。回答來自這台 Mac 上的行事曆。",
           "使用你自己的 AI：在「設定 › AI 與 Siri」中選擇「自己的 API 密鑰」，即可使用 Claude、OpenAI、Gemini、Grok、Mistral、DeepSeek、OpenRouter 或其他服務。「問問 Day」便能回答自由提問和追問，加入行程也使用同一引擎。在你連接密鑰並允許傳送之前，此功能處於關閉狀態。",
+          "「設定 › AI 與 Siri」中有更多可在裝置上執行的模型：Qwen 3、Granite 4、SmolLM3 和 Phi-4 mini。它們需要 8 GB 或 12 GB 記憶體，讀取日期不如 Qwen 2.5 可靠。",
           "訂閱：為重複行程或提醒事項開啟「訂閱」，並填入金額。頁面依月份顯示還需支付、將會扣款和已支付的金額，並按月與按年列出每個訂閱。",
           "提醒事項也可以是自己支付的訂閱，例如房租：勾選後即標記為已支付。",
           "「新增行程」能辨識金額：輸入「Spotify 10.99 €」，就會變成按月訂閱。",
@@ -327,6 +376,7 @@
           "開啟 iCloud 同步後，金額和符號會同步到你的其他裝置。",
           "全新選單列：點一下即可查看下一個行程（可直接加入會議或查看路線）以及接下來幾天。圖像顯示今天的日期。",
           "行程卡片：會議在右上角倒數，可直接加入；生日有專屬卡片。在「設定」›「選單列」中選擇提醒時間和是否發聲。",
+          "開啟「結束 Day 後保留」後，所有行程都由卡片提醒，取代 Day 的通知。「我會遲到」會開啟一封寫給受邀者的郵件。",
           "設定中的「介面質感」：「不透明」現在也適用於按鈕和工具列，而不只是面板。預設仍為「Liquid Glass」。"
         ]
       },
@@ -334,51 +384,71 @@
         "en": [
           "A repeating reminder ticked off late comes back for today when today is one of its days, not for tomorrow.",
           "Bulk Reminders opened from a new reminder start on that reminder’s day and time.",
+          "The symbols in Settings keep clear of the text, and in Editorial the title bar has the page’s color.",
+          "Texts that still appeared in English in other languages are translated.",
           "Smaller fixes and a tidier inside."
         ],
         "de": [
           "Eine wiederkehrende Erinnerung, die du verspätet abhakst, kommt für heute zurück, wenn heute einer ihrer Tage ist, und nicht erst für morgen.",
           "Mehrere Erinnerungen, aus einer neuen Erinnerung geöffnet, beginnen an deren Tag und Uhrzeit.",
+          "Die Symbole in den Einstellungen halten Abstand zum Text, und in Editorial hat die Titelleiste die Farbe der Seite.",
+          "Texte, die noch auf Englisch erschienen, sind übersetzt.",
           "Kleinere Korrekturen und mehr Ordnung im Inneren."
         ],
         "es": [
           "Un recordatorio que se repite y se marca tarde vuelve hoy si hoy es uno de sus días, no mañana.",
           "Varios recordatorios, al abrirlo desde un recordatorio nuevo, empieza en el día y la hora de ese recordatorio.",
+          "Los símbolos de Ajustes ya no tocan el texto y, en Editorial, la barra de título tiene el color de la página.",
+          "Los textos que aún aparecían en inglés están traducidos.",
           "Correcciones menores y un interior más ordenado."
         ],
         "fr": [
           "Un rappel récurrent coché en retard revient pour aujourd’hui si aujourd’hui fait partie de ses jours, et non pour demain.",
           "Plusieurs rappels, quand on l’ouvre depuis un nouveau rappel, commence au jour et à l’heure de ce rappel.",
+          "Les symboles des Réglages ne touchent plus le texte et, en Éditorial, la barre de titre a la couleur de la page.",
+          "Les textes qui s’affichaient encore en anglais sont traduits.",
           "Petites corrections et un intérieur plus soigné."
         ],
         "it": [
           "Un promemoria ripetuto completato in ritardo torna per oggi se oggi è uno dei suoi giorni, non per domani.",
           "Più promemoria, se aperto da un nuovo promemoria, parte dal giorno e dall’ora di quel promemoria.",
+          "I simboli in Impostazioni non toccano più il testo e, in Editoriale, la barra del titolo ha il colore della pagina.",
+          "I testi che apparivano ancora in inglese sono tradotti.",
           "Piccole correzioni e un interno più ordinato."
         ],
         "pt-BR": [
           "Um lembrete repetido concluído com atraso volta para hoje quando hoje é um dos seus dias, e não para amanhã.",
           "Vários lembretes, quando aberto a partir de um novo lembrete, começa no dia e na hora desse lembrete.",
+          "Os símbolos em Ajustes não encostam mais no texto e, em Editorial, a barra de título tem a cor da página.",
+          "Os textos que ainda apareciam em inglês foram traduzidos.",
           "Pequenas correções e um interior mais organizado."
         ],
         "ja": [
           "遅れてチェックした繰り返しのリマインダーは、今日がその対象日のひとつなら、翌日ではなく今日に戻ります。",
           "新しいリマインダーから開いた「まとめてリマインダー」は、そのリマインダーの日付と時刻から始まります。",
+          "設定の記号が文字に重ならなくなり、エディトリアルではタイトルバーがページと同じ色になりました。",
+          "英語のまま表示されていた文を翻訳しました。",
           "細かな修正と内部の整理。"
         ],
         "ko": [
           "늦게 체크한 반복 리마인더는 오늘이 그 반복일 중 하루이면 내일이 아니라 오늘로 돌아와요.",
           "새 리마인더에서 연 리마인더 한꺼번에는 그 리마인더의 날짜와 시간으로 시작해요.",
+          "설정의 기호가 글자와 겹치지 않고, 에디토리얼에서는 제목 막대가 페이지와 같은 색입니다.",
+          "아직 영어로 표시되던 문구를 번역했습니다.",
           "사소한 수정과 더 정돈된 내부."
         ],
         "zh-Hans": [
           "较晚勾选的重复提醒事项，如果今天是它的重复日，就会回到今天，而不是明天。",
           "从新提醒事项打开的“批量提醒事项”，会从该提醒事项的日期和时间开始。",
+          "设置中的符号不再贴着文字；在“杂志风”中，标题栏与页面颜色一致。",
+          "仍显示为英文的文字已翻译。",
           "一些小修复，内部也更整洁。"
         ],
         "zh-Hant": [
           "較晚勾選的重複提醒事項，如果今天是它的重複日，就會回到今天，而不是明天。",
           "從新提醒事項開啟的「批次提醒事項」，會從該提醒事項的日期和時間開始。",
+          "設定中的符號不再貼著文字；在「雜誌風」中，標題列與頁面顏色一致。",
+          "仍顯示為英文的文字已翻譯。",
           "一些小修正，內部也更整齊。"
         ]
       }
