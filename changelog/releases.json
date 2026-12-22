@@ -208,6 +208,8 @@
           "New Event reads an amount: “Spotify 10.99 € monthly” becomes a monthly subscription.",
           "Each subscription gets a symbol Day picks from its name on your Mac. Click it to choose another one or a photo.",
           "With iCloud Sync on, amounts and symbols follow you to your other devices.",
+          "Menu bar, all new: click the item for your next event with Join and Directions, and the days ahead. The icon shows today’s date.",
+          "Event cards: a meeting counts down at the top right with Join at hand, and birthdays get a card of their own. Choose when, and whether with a sound, under Settings › Menu Bar.",
           "Surfaces under Settings: “Solid” now goes for buttons and bars too, not only for sheets. “Liquid Glass” stays the default."
         ],
         "de": [
@@ -219,6 +221,8 @@
           "„Neues Ereignis“ liest einen Betrag: Aus „Spotify 10,99 € monatlich“ wird ein monatliches Abo.",
           "Jedes Abo bekommt ein Symbol, das Day auf deinem Mac aus dem Namen wählt. Klicke darauf, um ein anderes oder ein Foto zu wählen.",
           "Ist iCloud-Sync eingeschaltet, folgen Beträge und Symbole auf deine anderen Geräte.",
+          "Menüleiste, ganz neu: Klick auf das Symbol und sieh dein nächstes Ereignis mit „Beitreten“ und „Route“ und die kommenden Tage. Das Symbol zeigt das heutige Datum.",
+          "Ereigniskarten: Ein Meeting zählt oben rechts herunter, „Beitreten“ gleich dabei, und Geburtstage bekommen eine eigene Karte. Wann und ob mit Ton, wählst du unter Einstellungen › Menüleiste.",
           "„Oberflächen“ in den Einstellungen: „Deckend“ gilt jetzt auch für Knöpfe und Leisten, nicht nur für Blätter. „Liquid Glass“ bleibt der Standard."
         ],
         "es": [
@@ -230,6 +234,8 @@
           "Nuevo evento lee un importe: «Spotify 10,99 €» se convierte en una suscripción mensual.",
           "Cada suscripción recibe un símbolo que Day elige a partir de su nombre en tu Mac. Haz clic en él para elegir otro o una foto.",
           "Con la sincronización con iCloud activada, los importes y los símbolos te siguen a tus otros dispositivos.",
+          "Barra de menús renovada: haz clic y verás tu próximo evento con «Unirse» e «Indicaciones», y los días siguientes. El icono muestra la fecha de hoy.",
+          "Tarjetas de eventos: cada reunión tiene su cuenta atrás arriba a la derecha, con «Unirse» a mano, y los cumpleaños tienen su propia tarjeta. Elige cuándo y si suenan en Ajustes › Barra de menús.",
           "«Superficies» en Ajustes: «Opaco» se aplica ahora también a los botones y las barras, no solo a las hojas. «Liquid Glass» sigue siendo lo predeterminado."
         ],
         "fr": [
@@ -241,6 +247,8 @@
           "Nouvel événement lit un montant : « Spotify 10,99 € » devient un abonnement mensuel.",
           "Chaque abonnement reçoit un symbole que Day choisit d’après son nom sur ton Mac. Clique dessus pour en choisir un autre ou une photo.",
           "Avec la synchro iCloud activée, les montants et les symboles te suivent sur tes autres appareils.",
+          "Barre des menus entièrement refaite : cliquez pour voir votre prochain événement avec « Rejoindre » et « Itinéraire », puis les jours suivants. L’icône affiche la date du jour.",
+          "Cartes d’événement : une réunion s’annonce en haut à droite avec un compte à rebours et « Rejoindre », et les anniversaires ont leur propre carte. Choisissez quand, avec ou sans son, dans Réglages › Barre des menus.",
           "« Surfaces » dans Réglages : « Opaque » s’applique désormais aussi aux boutons et aux barres, et plus seulement aux feuilles. « Liquid Glass » reste le réglage par défaut."
         ],
         "it": [
@@ -252,6 +260,8 @@
           "Nuovo evento legge un importo: «Spotify 10,99 €» diventa un abbonamento mensile.",
           "Ogni abbonamento riceve un simbolo che Day sceglie dal nome sul tuo Mac. Fai clic per sceglierne un altro o una foto.",
           "Con la sincronizzazione iCloud attiva, importi e simboli ti seguono sugli altri dispositivi.",
+          "Barra dei menu tutta nuova: fai clic per vedere il prossimo evento con «Partecipa» e «Indicazioni» e i giorni seguenti. L’icona mostra la data di oggi.",
+          "Schede evento: una riunione fa il conto alla rovescia in alto a destra, con «Partecipa» a portata di mano, e i compleanni hanno una scheda tutta loro. Scegli quando e se con suono in Impostazioni › Barra dei menu.",
           "“Superfici” in Impostazioni: “Opaco” ora vale anche per pulsanti e barre, non solo per i fogli. “Liquid Glass” resta l’impostazione predefinita."
         ],
         "pt-BR": [
@@ -263,6 +273,8 @@
           "Novo evento lê um valor: “Spotify 10,99 €” vira uma assinatura mensal.",
           "Cada assinatura recebe um símbolo que o Day escolhe pelo nome no seu Mac. Clique nele para escolher outro ou uma foto.",
           "Com a sincronização do iCloud ativada, valores e símbolos acompanham você nos outros dispositivos.",
+          "Barra de menus totalmente nova: clique para ver o próximo evento com “Entrar” e “Itinerário” e os próximos dias. O ícone mostra a data de hoje.",
+          "Cartões de eventos: a reunião faz contagem regressiva no canto superior direito, com “Entrar” à mão, e os aniversários ganham um cartão próprio. Escolha quando e se com som em Ajustes › Barra de menus.",
           "“Superfícies” em Ajustes: “Opaco” agora vale também para botões e barras, não só para as folhas. “Liquid Glass” continua sendo o padrão."
         ],
         "ja": [
@@ -274,6 +286,8 @@
           "新規イベントは金額を読み取ります。「Spotify 10.99 €」と入力すると、月払いのサブスクになります。",
           "各サブスクには、名前からDayがこのMac上で選んだ記号が付きます。クリックすると、別の記号や写真を選べます。",
           "iCloud同期をオンにすると、金額と記号が他のデバイスにも引き継がれます。",
+          "メニューバーを一新：クリックすると、次のイベント（「参加」「経路」付き）とこの先の日々が表示されます。アイコンは今日の日付です。",
+          "イベントカード：会議は右上でカウントダウンし、すぐに「参加」できます。誕生日には専用のカードが出ます。タイミングと音は「設定」›「メニューバー」で選べます。",
           "設定の「表面」: 「不透明」がシートだけでなく、ボタンやバーにも適用されるようになりました。標準は「Liquid Glass」のままです。"
         ],
         "ko": [
@@ -285,6 +299,8 @@
           "새로운 이벤트는 금액을 읽어요. “Spotify 10.99 €”라고 쓰면 월 구독이 돼요.",
           "각 구독에는 이 Mac에서 Day가 이름을 보고 고른 기호가 붙어요. 클릭하면 다른 기호나 사진을 고를 수 있어요.",
           "iCloud 동기화를 켜면 금액과 기호가 다른 기기에도 따라와요.",
+          "새로워진 메뉴 막대: 클릭하면 참여와 경로 버튼이 있는 다음 이벤트와 앞으로의 날들이 보입니다. 아이콘은 오늘 날짜를 보여 줍니다.",
+          "이벤트 카드: 회의는 오른쪽 위에서 카운트다운하며 바로 참여할 수 있고, 생일에는 전용 카드가 나타납니다. 시점과 소리는 설정 › 메뉴 막대에서 고르세요.",
           "설정의 ‘표면’: 이제 ‘불투명’이(가) 시트뿐 아니라 버튼과 막대에도 적용됩니다. 기본값은 그대로 ‘Liquid Glass’입니다."
         ],
         "zh-Hans": [
@@ -296,6 +312,8 @@
           "“新建事件”能识别金额：输入“Spotify 10.99 €”，就会变成按月订阅。",
           "每个订阅都有一个符号，由 Day 根据名称在你的 Mac 上选定。点击即可换成其他符号或照片。",
           "开启 iCloud 同步后，金额和符号会同步到你的其他设备。",
+          "全新菜单栏：点按即可查看下一个日程（可直接加入会议或查看路线）以及接下来几天。图标显示今天的日期。",
+          "日程卡片：会议在右上角倒计时，可直接加入；生日有专属卡片。在“设置”›“菜单栏”中选择提醒时间和是否发声。",
           "设置中的“界面质感”：“不透明”现在也适用于按钮和工具栏，而不只是面板。默认仍为“Liquid Glass”。"
         ],
         "zh-Hant": [
@@ -307,6 +325,8 @@
           "「新增行程」能辨識金額：輸入「Spotify 10.99 €」，就會變成按月訂閱。",
           "每個訂閱都有一個符號，由 Day 根據名稱在你的 Mac 上挑選。按一下即可換成其他符號或照片。",
           "開啟 iCloud 同步後，金額和符號會同步到你的其他裝置。",
+          "全新選單列：點一下即可查看下一個行程（可直接加入會議或查看路線）以及接下來幾天。圖像顯示今天的日期。",
+          "行程卡片：會議在右上角倒數，可直接加入；生日有專屬卡片。在「設定」›「選單列」中選擇提醒時間和是否發聲。",
           "設定中的「介面質感」：「不透明」現在也適用於按鈕和工具列，而不只是面板。預設仍為「Liquid Glass」。"
         ]
       },
