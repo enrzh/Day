@@ -4,6 +4,92 @@ The same notes as a page, which Day's Settings → What's New opens: <https://en
 
 What changed in each version of Day, newest first. Day comes from the [App Store](https://apps.apple.com/app/day-calendar/id6822896434), which delivers updates itself, so there is no separate update feed; these are the notes from the store's "What's New", with what each version added on top of the one before.
 
+## 2.4.1 · iPhone and iPad
+
+- Three pages on iPhone, in a row under the bar: Calendar, Ask Day and Subscriptions. Tap a symbol, or draw your finger along the row. On iPad both new pages open from the sidebar and the view menu.
+- Ask Day: ask what’s on today, what’s next or when you’re free tomorrow, or type something to add, like “Dentist Friday at 10 am”. Answers come from your calendar on this device.
+- Your own AI: under Settings › AI & Siri, choose “Your own API key” for Claude, OpenAI, Gemini, Grok, Mistral, DeepSeek, OpenRouter or another service. Ask Day then answers free questions and follow-ups, and New Event uses the same engine. Off until you connect a key and allow sending.
+- More models that run on your device, under Settings › AI & Siri: Qwen 3, Granite 4, SmolLM3 and Phi-4 mini. They need 8 or 12 GB of memory and read dates less reliably than Qwen 2.5.
+- Subscriptions: turn on Subscription for a repeating event or reminder and give it an amount. The page shows the month with what’s still to pay, what will be charged and what’s paid, and every subscription per month and per year.
+- A reminder can be a subscription you pay yourself, like rent: ticking it off marks it paid.
+- New Event reads an amount: “Spotify 10.99 € monthly” becomes a monthly subscription.
+- Each subscription gets a symbol Day picks from its name on your device. Tap it to choose another one or a photo.
+- With iCloud Sync on, amounts and symbols follow you to your other devices.
+- Smoother all round: pages slide into place, a reminder’s details open out of its row, and lists move when you tick something off. With Reduce Motion on, they fade.
+- With nothing coming up, the bar keeps a quiet line that opens the Up Next list, which then reaches on to your next event.
+- iPhone Duo unfolded: the pages have a place of their own, as a row under the month or as a column in the strip at the side.
+- Surfaces under Settings: “Solid” now goes for buttons and bars too, not only for sheets. “Liquid Glass” stays the default.
+
+Fixes:
+
+- A repeating reminder ticked off late comes back for today when today is one of its days, not for tomorrow.
+- Bulk Reminders opened from a new reminder start on that reminder’s day and time.
+- Texts that still appeared in English in other languages are translated.
+- Smaller fixes and a tidier inside.
+
+## 2.4.1 · Mac
+
+- Two new pages: Ask Day and Subscriptions. Open them from the sidebar, the view menu or the Calendar menu.
+- Ask Day: ask what’s on today, what’s next or when you’re free tomorrow, or type something to add, like “Dentist Friday at 10 am”. Answers come from your calendar on this Mac.
+- Your own AI: under Settings › AI & Siri, choose “Your own API key” for Claude, OpenAI, Gemini, Grok, Mistral, DeepSeek, OpenRouter or another service. Ask Day then answers free questions and follow-ups, and New Event uses the same engine. Off until you connect a key and allow sending.
+- More models that run on your device, under Settings › AI & Siri: Qwen 3, Granite 4, SmolLM3 and Phi-4 mini. They need 8 or 12 GB of memory and read dates less reliably than Qwen 2.5.
+- Subscriptions: turn on Subscription for a repeating event or reminder and give it an amount. The page shows the month with what’s still to pay, what will be charged and what’s paid, and every subscription per month and per year.
+- A reminder can be a subscription you pay yourself, like rent: ticking it off marks it paid.
+- New Event reads an amount: “Spotify 10.99 € monthly” becomes a monthly subscription.
+- Each subscription gets a symbol Day picks from its name on your Mac. Click it to choose another one or a photo.
+- With iCloud Sync on, amounts and symbols follow you to your other devices.
+- Menu bar, all new: click the item for your next event with Join and Directions, and the days ahead. The icon shows today’s date.
+- Event cards: a meeting counts down at the top right with Join at hand, and birthdays get a card of their own. Choose when, and whether with a sound, under Settings › Menu Bar.
+- With “Keep After Quitting Day” on, the cards announce every event in place of Day’s notifications. “Running Late” opens a mail to the guests.
+- Surfaces under Settings: “Solid” now goes for buttons and bars too, not only for sheets. “Liquid Glass” stays the default.
+
+Fixes:
+
+- A repeating reminder ticked off late comes back for today when today is one of its days, not for tomorrow.
+- Bulk Reminders opened from a new reminder start on that reminder’s day and time.
+- The symbols in Settings keep clear of the text, and in Editorial the title bar has the page’s color.
+- Texts that still appeared in English in other languages are translated.
+- Smaller fixes and a tidier inside.
+
+## 2.4.0 · iPhone and iPad
+
+- Free for 3 days: everything in Day works for 3 days from when you start them. To keep it after that, Day Lifetime is one purchase, with Family Sharing and no subscription. Without it your calendar and reminders stay readable.
+- Bought Day before? It stays yours, with everything in it, at no extra cost.
+- Rewind, in Settings under Looking Back: the last twelve months, each day ringed in the colours of its calendars and lists. Tap a day for its events, their photos and the reminders you ticked off.
+- A second look for Day: Editorial. Choose it in Settings › Appearance › Design, and switch back to Classic any time.
+- Editorial sets Day on warm paper, with serif month names, dates and times, small spaced labels and fine hairlines instead of filled boxes.
+- The month on iPhone: the selected day's list under a "Today" heading with a summary, events on a timeline, and what's on now as a card with a progress bar and the minutes left.
+- Day, three days and week: serif hours, hairline grid lines and the running event highlighted. Week Overview and Year follow with cards on hairlines and today as a thin ring.
+- iPad and Mac: today's list in the sidebar under the small month, and a view switch whose highlight slides between views.
+- Event and reminder cards, Up Next, search, Week in Review, Settings, Reminders, the editor and Quick Add all take the new look.
+- Widgets and the Apple Watch follow the design you choose, automatically.
+- New widgets: Clock puts the next hours on a clock face, Digital Clock shows the time in large numerals with what's on or next.
+- Quick Add, Siri and the Watch understand more repeats: several weekdays, working days, every other week, the first or last weekday of a month, and an end date.
+
+Fixes:
+
+- Settings › Widgets shows the large widgets whole again.
+- Smaller fixes and a tidier inside.
+
+## 2.4.0 · Mac
+
+- Free for 3 days: everything in Day works for 3 days from when you start them. To keep it after that, Day Lifetime is one purchase, with Family Sharing and no subscription. Without it your calendar and reminders stay readable.
+- Bought Day before? It stays yours, with everything in it, at no extra cost.
+- Rewind, in Settings under Looking Back: the last twelve months, each day ringed in the colours of its calendars and lists. Tap a day for its events, their photos and the reminders you ticked off.
+- A second look for Day: Editorial. Choose it in Settings › Appearance › Design, and switch back to Classic any time.
+- Editorial sets Day on warm paper, with serif month names, dates and times, small spaced labels and fine hairlines instead of filled boxes.
+- Day, three days and week: serif hours, hairline grid lines and the running event highlighted. Week Overview and Year follow with cards on hairlines and today as a thin ring.
+- iPad and Mac: today's list in the sidebar under the small month, and a view switch whose highlight slides between views.
+- Event and reminder cards, Up Next, search, Week in Review, Settings, Reminders, the editor and Quick Add all take the new look.
+- Widgets follow the design you choose, automatically.
+- New widgets: Clock puts the next hours on a clock face, Digital Clock shows the time in large numerals with what's on or next.
+- Quick Add and Siri understand more repeats: several weekdays, working days, every other week, the first or last weekday of a month, and an end date.
+
+Fixes:
+
+- Settings › Widgets shows the large widgets whole again.
+- Smaller fixes and a tidier inside.
+
 ## 2.3.4 · iPhone and iPad
 
 - Habits done several times a day: set Per Day (2× to 12×) on a repeating reminder’s card. Tap the circle in the list to count one; the card shows a ring with Count One, Take One Back and Skip, and the last one ticks the reminder off.
