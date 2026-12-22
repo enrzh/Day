@@ -161,60 +161,80 @@
       },
       "fixes": {
         "en": [
+          "Repeating events: change, move or delete all of them at once, not only this one or those after it. Repeating reminders ask whether you mean this one or all upcoming ones.",
+          "Subscriptions: “Change Date…” moves the day you’re charged, and a moved date no longer lists the subscription twice.",
           "A repeating reminder ticked off late comes back for today when today is one of its days, not for tomorrow.",
           "Bulk Reminders opened from a new reminder start on that reminder’s day and time.",
           "Texts that still appeared in English in other languages are translated.",
           "Smaller fixes and a tidier inside."
         ],
         "de": [
+          "Wiederkehrende Ereignisse: Ändere, verschiebe oder lösche alle auf einmal, nicht nur dieses oder die folgenden. Wiederkehrende Erinnerungen fragen, ob du diese oder alle kommenden meinst.",
+          "Abos: „Datum ändern …“ verschiebt den Tag der Abbuchung, und ein geändertes Datum führt das Abo nicht mehr doppelt auf.",
           "Eine wiederkehrende Erinnerung, die du verspätet abhakst, kommt für heute zurück, wenn heute einer ihrer Tage ist, und nicht erst für morgen.",
           "Mehrere Erinnerungen, aus einer neuen Erinnerung geöffnet, beginnen an deren Tag und Uhrzeit.",
           "Texte, die noch auf Englisch erschienen, sind übersetzt.",
           "Kleinere Korrekturen und mehr Ordnung im Inneren."
         ],
         "es": [
+          "Eventos repetidos: cambia, mueve o elimina todos a la vez, no solo este o los siguientes. Los recordatorios repetidos preguntan si te refieres a este o a todos los próximos.",
+          "Suscripciones: «Cambiar fecha…» mueve el día del cobro, y una fecha cambiada ya no muestra la suscripción dos veces.",
           "Un recordatorio que se repite y se marca tarde vuelve hoy si hoy es uno de sus días, no mañana.",
           "Varios recordatorios, al abrirlo desde un recordatorio nuevo, empieza en el día y la hora de ese recordatorio.",
           "Los textos que aún aparecían en inglés están traducidos.",
           "Correcciones menores y un interior más ordenado."
         ],
         "fr": [
+          "Événements répétés : modifiez, déplacez ou supprimez-les tous à la fois, pas seulement celui-ci ou les suivants. Les rappels répétés demandent si vous voulez dire celui-ci ou tous ceux à venir.",
+          "Abonnements : « Modifier la date… » déplace le jour du prélèvement, et une date modifiée n’affiche plus l’abonnement en double.",
           "Un rappel récurrent coché en retard revient pour aujourd’hui si aujourd’hui fait partie de ses jours, et non pour demain.",
           "Plusieurs rappels, quand on l’ouvre depuis un nouveau rappel, commence au jour et à l’heure de ce rappel.",
           "Les textes qui s’affichaient encore en anglais sont traduits.",
           "Petites corrections et un intérieur plus soigné."
         ],
         "it": [
+          "Eventi ripetuti: modificali, spostali o eliminali tutti insieme, non solo questo o i successivi. I promemoria ripetuti chiedono se intendi questo o tutti i prossimi.",
+          "Abbonamenti: “Cambia data…” sposta il giorno dell’addebito, e una data cambiata non mostra più l’abbonamento due volte.",
           "Un promemoria ripetuto completato in ritardo torna per oggi se oggi è uno dei suoi giorni, non per domani.",
           "Più promemoria, se aperto da un nuovo promemoria, parte dal giorno e dall’ora di quel promemoria.",
           "I testi che apparivano ancora in inglese sono tradotti.",
           "Piccole correzioni e un interno più ordinato."
         ],
         "pt-BR": [
+          "Eventos recorrentes: altere, mova ou apague todos de uma vez, não só este ou os seguintes. Lembretes recorrentes perguntam se você quer dizer este ou todos os próximos.",
+          "Assinaturas: “Alterar data…” muda o dia da cobrança, e uma data alterada não mostra mais a assinatura duas vezes.",
           "Um lembrete repetido concluído com atraso volta para hoje quando hoje é um dos seus dias, e não para amanhã.",
           "Vários lembretes, quando aberto a partir de um novo lembrete, começa no dia e na hora desse lembrete.",
           "Os textos que ainda apareciam em inglês foram traduzidos.",
           "Pequenas correções e um interior mais organizado."
         ],
         "ja": [
+          "繰り返しイベント：この回だけ、これ以降だけでなく、すべてをまとめて変更、移動、削除できます。繰り返しリマインダーでは、この回だけか今後のすべてかを確認します。",
+          "サブスク：「日付を変更…」で請求日を移動できます。日付を変えてもサブスクが二重に表示されなくなりました。",
           "遅れてチェックした繰り返しのリマインダーは、今日がその対象日のひとつなら、翌日ではなく今日に戻ります。",
           "新しいリマインダーから開いた「まとめてリマインダー」は、そのリマインダーの日付と時刻から始まります。",
           "英語のまま表示されていた文を翻訳しました。",
           "細かな修正と内部の整理。"
         ],
         "ko": [
+          "반복 이벤트: 이 이벤트나 이후 이벤트뿐 아니라 모두 한 번에 변경, 이동, 삭제할 수 있습니다. 반복 미리 알림은 이번 것만인지 이후 모두인지 묻습니다.",
+          "구독: ‘날짜 변경…’으로 청구일을 옮길 수 있고, 날짜를 바꿔도 구독이 두 번 표시되지 않습니다.",
           "늦게 체크한 반복 리마인더는 오늘이 그 반복일 중 하루이면 내일이 아니라 오늘로 돌아와요.",
           "새 리마인더에서 연 리마인더 한꺼번에는 그 리마인더의 날짜와 시간으로 시작해요.",
           "아직 영어로 표시되던 문구를 번역했습니다.",
           "사소한 수정과 더 정돈된 내부."
         ],
         "zh-Hans": [
+          "重复事件：可以一次更改、移动或删除全部，而不只是此事件或之后的事件。重复提醒事项会询问是仅此一次还是所有后续。",
+          "订阅：“更改日期…”可移动扣款日，更改日期后订阅不再重复显示。",
           "较晚勾选的重复提醒事项，如果今天是它的重复日，就会回到今天，而不是明天。",
           "从新提醒事项打开的“批量提醒事项”，会从该提醒事项的日期和时间开始。",
           "仍显示为英文的文字已翻译。",
           "一些小修复，内部也更整洁。"
         ],
         "zh-Hant": [
+          "重複行程：可以一次更改、移動或刪除全部，而不只是此行程或之後的行程。重複提醒事項會詢問是僅此一次還是所有後續。",
+          "訂閱：「更改日期⋯」可移動扣款日，更改日期後訂閱不再重複顯示。",
           "較晚勾選的重複提醒事項，如果今天是它的重複日，就會回到今天，而不是明天。",
           "從新提醒事項開啟的「批次提醒事項」，會從該提醒事項的日期和時間開始。",
           "仍顯示為英文的文字已翻譯。",
@@ -382,6 +402,8 @@
       },
       "fixes": {
         "en": [
+          "Repeating events: change, move or delete all of them at once, not only this one or those after it. Repeating reminders ask whether you mean this one or all upcoming ones.",
+          "Subscriptions: “Change Date…” moves the day you’re charged, and a moved date no longer lists the subscription twice.",
           "A repeating reminder ticked off late comes back for today when today is one of its days, not for tomorrow.",
           "Bulk Reminders opened from a new reminder start on that reminder’s day and time.",
           "The symbols in Settings keep clear of the text, and in Editorial the title bar has the page’s color.",
@@ -389,6 +411,8 @@
           "Smaller fixes and a tidier inside."
         ],
         "de": [
+          "Wiederkehrende Ereignisse: Ändere, verschiebe oder lösche alle auf einmal, nicht nur dieses oder die folgenden. Wiederkehrende Erinnerungen fragen, ob du diese oder alle kommenden meinst.",
+          "Abos: „Datum ändern …“ verschiebt den Tag der Abbuchung, und ein geändertes Datum führt das Abo nicht mehr doppelt auf.",
           "Eine wiederkehrende Erinnerung, die du verspätet abhakst, kommt für heute zurück, wenn heute einer ihrer Tage ist, und nicht erst für morgen.",
           "Mehrere Erinnerungen, aus einer neuen Erinnerung geöffnet, beginnen an deren Tag und Uhrzeit.",
           "Die Symbole in den Einstellungen halten Abstand zum Text, und in Editorial hat die Titelleiste die Farbe der Seite.",
@@ -396,6 +420,8 @@
           "Kleinere Korrekturen und mehr Ordnung im Inneren."
         ],
         "es": [
+          "Eventos repetidos: cambia, mueve o elimina todos a la vez, no solo este o los siguientes. Los recordatorios repetidos preguntan si te refieres a este o a todos los próximos.",
+          "Suscripciones: «Cambiar fecha…» mueve el día del cobro, y una fecha cambiada ya no muestra la suscripción dos veces.",
           "Un recordatorio que se repite y se marca tarde vuelve hoy si hoy es uno de sus días, no mañana.",
           "Varios recordatorios, al abrirlo desde un recordatorio nuevo, empieza en el día y la hora de ese recordatorio.",
           "Los símbolos de Ajustes ya no tocan el texto y, en Editorial, la barra de título tiene el color de la página.",
@@ -403,6 +429,8 @@
           "Correcciones menores y un interior más ordenado."
         ],
         "fr": [
+          "Événements répétés : modifiez, déplacez ou supprimez-les tous à la fois, pas seulement celui-ci ou les suivants. Les rappels répétés demandent si vous voulez dire celui-ci ou tous ceux à venir.",
+          "Abonnements : « Modifier la date… » déplace le jour du prélèvement, et une date modifiée n’affiche plus l’abonnement en double.",
           "Un rappel récurrent coché en retard revient pour aujourd’hui si aujourd’hui fait partie de ses jours, et non pour demain.",
           "Plusieurs rappels, quand on l’ouvre depuis un nouveau rappel, commence au jour et à l’heure de ce rappel.",
           "Les symboles des Réglages ne touchent plus le texte et, en Éditorial, la barre de titre a la couleur de la page.",
@@ -410,6 +438,8 @@
           "Petites corrections et un intérieur plus soigné."
         ],
         "it": [
+          "Eventi ripetuti: modificali, spostali o eliminali tutti insieme, non solo questo o i successivi. I promemoria ripetuti chiedono se intendi questo o tutti i prossimi.",
+          "Abbonamenti: “Cambia data…” sposta il giorno dell’addebito, e una data cambiata non mostra più l’abbonamento due volte.",
           "Un promemoria ripetuto completato in ritardo torna per oggi se oggi è uno dei suoi giorni, non per domani.",
           "Più promemoria, se aperto da un nuovo promemoria, parte dal giorno e dall’ora di quel promemoria.",
           "I simboli in Impostazioni non toccano più il testo e, in Editoriale, la barra del titolo ha il colore della pagina.",
@@ -417,6 +447,8 @@
           "Piccole correzioni e un interno più ordinato."
         ],
         "pt-BR": [
+          "Eventos recorrentes: altere, mova ou apague todos de uma vez, não só este ou os seguintes. Lembretes recorrentes perguntam se você quer dizer este ou todos os próximos.",
+          "Assinaturas: “Alterar data…” muda o dia da cobrança, e uma data alterada não mostra mais a assinatura duas vezes.",
           "Um lembrete repetido concluído com atraso volta para hoje quando hoje é um dos seus dias, e não para amanhã.",
           "Vários lembretes, quando aberto a partir de um novo lembrete, começa no dia e na hora desse lembrete.",
           "Os símbolos em Ajustes não encostam mais no texto e, em Editorial, a barra de título tem a cor da página.",
@@ -424,6 +456,8 @@
           "Pequenas correções e um interior mais organizado."
         ],
         "ja": [
+          "繰り返しイベント：この回だけ、これ以降だけでなく、すべてをまとめて変更、移動、削除できます。繰り返しリマインダーでは、この回だけか今後のすべてかを確認します。",
+          "サブスク：「日付を変更…」で請求日を移動できます。日付を変えてもサブスクが二重に表示されなくなりました。",
           "遅れてチェックした繰り返しのリマインダーは、今日がその対象日のひとつなら、翌日ではなく今日に戻ります。",
           "新しいリマインダーから開いた「まとめてリマインダー」は、そのリマインダーの日付と時刻から始まります。",
           "設定の記号が文字に重ならなくなり、エディトリアルではタイトルバーがページと同じ色になりました。",
@@ -431,6 +465,8 @@
           "細かな修正と内部の整理。"
         ],
         "ko": [
+          "반복 이벤트: 이 이벤트나 이후 이벤트뿐 아니라 모두 한 번에 변경, 이동, 삭제할 수 있습니다. 반복 미리 알림은 이번 것만인지 이후 모두인지 묻습니다.",
+          "구독: ‘날짜 변경…’으로 청구일을 옮길 수 있고, 날짜를 바꿔도 구독이 두 번 표시되지 않습니다.",
           "늦게 체크한 반복 리마인더는 오늘이 그 반복일 중 하루이면 내일이 아니라 오늘로 돌아와요.",
           "새 리마인더에서 연 리마인더 한꺼번에는 그 리마인더의 날짜와 시간으로 시작해요.",
           "설정의 기호가 글자와 겹치지 않고, 에디토리얼에서는 제목 막대가 페이지와 같은 색입니다.",
@@ -438,6 +474,8 @@
           "사소한 수정과 더 정돈된 내부."
         ],
         "zh-Hans": [
+          "重复事件：可以一次更改、移动或删除全部，而不只是此事件或之后的事件。重复提醒事项会询问是仅此一次还是所有后续。",
+          "订阅：“更改日期…”可移动扣款日，更改日期后订阅不再重复显示。",
           "较晚勾选的重复提醒事项，如果今天是它的重复日，就会回到今天，而不是明天。",
           "从新提醒事项打开的“批量提醒事项”，会从该提醒事项的日期和时间开始。",
           "设置中的符号不再贴着文字；在“杂志风”中，标题栏与页面颜色一致。",
@@ -445,6 +483,8 @@
           "一些小修复，内部也更整洁。"
         ],
         "zh-Hant": [
+          "重複行程：可以一次更改、移動或刪除全部，而不只是此行程或之後的行程。重複提醒事項會詢問是僅此一次還是所有後續。",
+          "訂閱：「更改日期⋯」可移動扣款日，更改日期後訂閱不再重複顯示。",
           "較晚勾選的重複提醒事項，如果今天是它的重複日，就會回到今天，而不是明天。",
           "從新提醒事項開啟的「批次提醒事項」，會從該提醒事項的日期和時間開始。",
           "設定中的符號不再貼著文字；在「雜誌風」中，標題列與頁面顏色一致。",
