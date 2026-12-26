@@ -24,7 +24,7 @@ What changed in each version of Day, newest first. Day comes from the [App Store
 - Subscriptions remind you: before a renewal, and three days before the last day to cancel.
 - New widget: Daily Budget shows about what you can spend a day, and your next payments.
 - New Event and Ask Day also read income, like “Salary 2,500 €”. Where a line could be either, Day asks.
-- Ask Day and Subscriptions can be switched off under Settings › Tabs. With both off, Day shows only the calendar.
+- Ask Day and Subscriptions can be switched off in Settings. With both off, Day shows only the calendar.
 
 Fixes:
 
@@ -35,7 +35,7 @@ Fixes:
 - Bulk Reminders opened from a new reminder start on that reminder’s day and time.
 - Texts that still appeared in English in other languages are translated.
 - Birthdays from Google can be moved to another date, and Day no longer shows you as invited to them.
-- Renaming a reminder list or a group keeps the new name.
+- A renamed reminder list shows its new name right away.
 - On days when the clocks change, events land where you drop them.
 - Day reads better at large text sizes and with VoiceOver.
 - Smaller fixes and a tidier inside.
@@ -60,7 +60,7 @@ Fixes:
 - Subscriptions remind you: before a renewal, and three days before the last day to cancel.
 - New widget: Daily Budget shows about what you can spend a day, and your next payments.
 - New Event and Ask Day also read income, like “Salary 2,500 €”. Where a line could be either, Day asks.
-- Ask Day and Subscriptions can be switched off under Settings › Pages. With both off, Day shows only the calendar.
+- Ask Day and Subscriptions can be switched off in Settings. With both off, Day shows only the calendar.
 
 Fixes:
 
@@ -72,7 +72,7 @@ Fixes:
 - The symbols in Settings keep clear of the text, and in Editorial the title bar has the page’s color.
 - Texts that still appeared in English in other languages are translated.
 - Birthdays from Google can be moved to another date, and Day no longer shows you as invited to them.
-- Renaming a reminder list or a group keeps the new name.
+- A renamed reminder list shows its new name right away.
 - On days when the clocks change, events land where you drop them.
 - Day reads better at large text sizes and with VoiceOver.
 - Reminders, Up Next and Favorites take clicks on the whole row, not only on the text.

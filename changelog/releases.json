@@ -27,7 +27,7 @@
           "Subscriptions remind you: before a renewal, and three days before the last day to cancel.",
           "New widget: Daily Budget shows about what you can spend a day, and your next payments.",
           "New Event and Ask Day also read income, like “Salary 2,500 €”. Where a line could be either, Day asks.",
-          "Ask Day and Subscriptions can be switched off under Settings › Tabs. With both off, Day shows only the calendar."
+          "Ask Day and Subscriptions can be switched off in Settings. With both off, Day shows only the calendar."
         ],
         "de": [
           "Drei Seiten auf dem iPhone, in einer Reihe unter der Leiste: Kalender, Frag Day und Abos. Tippe auf ein Symbol oder zieh den Finger die Reihe entlang. Auf dem iPad öffnest du beide neuen Seiten über die Seitenleiste und das Ansichtsmenü.",
@@ -48,7 +48,7 @@
           "Abos erinnern dich: vor einer Verlängerung und drei Tage vor dem letzten Kündigungstag.",
           "Neues Widget: „Tagesbudget“ zeigt, was du ungefähr am Tag ausgeben kannst, und deine nächsten Zahlungen.",
           "„Neues Ereignis“ und Frag Day lesen auch Einnahmen, etwa „Gehalt 2.500 €“. Kann eine Zeile beides sein, fragt Day nach.",
-          "Frag Day und Abos lassen sich unter Einstellungen › Tabs ausschalten. Sind beide aus, zeigt Day nur den Kalender."
+          "Frag Day und Abos lassen sich in den Einstellungen ausschalten. Sind beide aus, zeigt Day nur den Kalender."
         ],
         "es": [
           "Tres páginas en el iPhone, en una fila bajo la barra: Calendario, Pregunta a Day y Suscripciones. Toca un símbolo o desliza el dedo por la fila. En el iPad, las dos páginas nuevas se abren desde la barra lateral y el menú de visualización.",
@@ -69,7 +69,7 @@
           "Las suscripciones te avisan: antes de una renovación y tres días antes del último día para cancelar.",
           "Nuevo widget: «Presupuesto diario» muestra lo que puedes gastar al día, aproximadamente, y tus próximos pagos.",
           "«Nuevo evento» y Pregunta a Day también leen ingresos, como «Sueldo 2.500 €». Si una línea puede ser ambas cosas, Day pregunta.",
-          "Pregunta a Day y Suscripciones se pueden desactivar en Ajustes › Pestañas. Con ambas desactivadas, Day muestra solo el calendario."
+          "Pregunta a Day y Suscripciones se pueden desactivar en Ajustes. Con ambas desactivadas, Day muestra solo el calendario."
         ],
         "fr": [
           "Trois pages sur iPhone, en une rangée sous la barre : Calendrier, Demander à Day et Abonnements. Touchez un symbole ou faites glisser votre doigt le long de la rangée. Sur iPad, les deux nouvelles pages s’ouvrent depuis la barre latérale et le menu d’affichage.",
@@ -90,7 +90,7 @@
           "Les abonnements vous préviennent : avant un renouvellement et trois jours avant le dernier jour pour résilier.",
           "Nouveau widget : « Budget quotidien » indique ce que vous pouvez dépenser environ par jour, et vos prochains paiements.",
           "« Nouvel événement » et Demander à Day lisent aussi les revenus, comme « Salaire 2 500 € ». Si une ligne peut être l’un ou l’autre, Day vous demande.",
-          "Demander à Day et Abonnements se désactivent dans Réglages › Onglets. Sans les deux, Day n’affiche que le calendrier."
+          "Demander à Day et Abonnements se désactivent dans Réglages. Sans les deux, Day n’affiche que le calendrier."
         ],
         "it": [
           "Tre pagine su iPhone, in una riga sotto la barra: Calendario, Chiedi a Day e Abbonamenti. Tocca un simbolo o fai scorrere il dito lungo la riga. Su iPad le due nuove pagine si aprono dalla barra laterale e dal menu di visualizzazione.",
@@ -111,7 +111,7 @@
           "Gli abbonamenti ti avvisano: prima di un rinnovo e tre giorni prima dell’ultimo giorno per disdire.",
           "Nuovo widget: “Budget giornaliero” mostra quanto puoi spendere all’incirca al giorno e i prossimi pagamenti.",
           "“Nuovo evento” e Chiedi a Day leggono anche le entrate, come “Stipendio 2.500 €”. Se una riga può essere entrambe le cose, Day chiede.",
-          "Chiedi a Day e Abbonamenti si possono disattivare in Impostazioni › Pannelli. Senza entrambi, Day mostra solo il calendario."
+          "Chiedi a Day e Abbonamenti si possono disattivare in Impostazioni. Senza entrambi, Day mostra solo il calendario."
         ],
         "pt-BR": [
           "Três páginas no iPhone, em uma fileira sob a barra: Calendário, Pergunte ao Day e Assinaturas. Toque em um símbolo ou deslize o dedo pela fileira. No iPad, as duas páginas novas abrem pela barra lateral e pelo menu de visualização.",
@@ -132,7 +132,7 @@
           "As assinaturas avisam você: antes de uma renovação e três dias antes do último dia para cancelar.",
           "Novo widget: “Orçamento diário” mostra quanto você pode gastar por dia, aproximadamente, e seus próximos pagamentos.",
           "“Novo evento” e Pergunte ao Day também leem receitas, como “Salário 2.500 €”. Se uma linha puder ser as duas coisas, o Day pergunta.",
-          "Pergunte ao Day e Assinaturas podem ser desativados em Ajustes › Abas. Com os dois desativados, o Day mostra só o calendário."
+          "Pergunte ao Day e Assinaturas podem ser desativados em Ajustes. Com os dois desativados, o Day mostra só o calendário."
         ],
         "ja": [
           "iPhoneではバーの下に3つのページが1列に並びます。カレンダー、Dayに聞く、サブスクです。記号をタップするか、列に沿って指をなぞってください。iPadでは、新しい2つのページをサイドバーと表示メニューから開けます。",
@@ -153,7 +153,7 @@
           "サブスクがお知らせします：更新の前と、解約できる最終日の3日前。",
           "新しいウィジェット「1日の予算」：1日に使えるおおよその金額と、次の支払いを表示します。",
           "「新規イベント」と「Dayに聞く」が「給料 2,500 €」のような収入も読み取ります。どちらとも取れるときはDayが確認します。",
-          "「Dayに聞く」と「サブスク」は、設定 › タブでオフにできます。両方オフにすると、Dayはカレンダーだけを表示します。"
+          "「Dayに聞く」と「サブスク」は、設定でオフにできます。両方オフにすると、Dayはカレンダーだけを表示します。"
         ],
         "ko": [
           "iPhone에서는 막대 아래에 세 페이지가 한 줄로 놓입니다. 캘린더, Day에게 묻기, 구독입니다. 기호를 탭하거나 줄을 따라 손가락을 밀어 보세요. iPad에서는 새 페이지 두 개를 사이드바와 보기 메뉴에서 열 수 있어요.",
@@ -170,11 +170,11 @@
           "전체적으로 더 부드러워졌어요. 페이지가 제자리로 밀려 들어오고, 리마인더의 세부 정보는 그 행에서 펼쳐지며, 항목을 체크하면 목록이 움직여요. 동작 줄이기를 켜면 페이드로 바뀌어요.",
           "다가오는 일정이 없을 때도 막대에는 조용한 한 줄이 남아 있고, 열면 다음 일정 목록이 나와요. 이 목록은 그다음 이벤트까지 이어져요.",
           "iPhone Duo를 펼치면 페이지가 전용 자리에 놓입니다. 월 아래에 한 줄로, 또는 옆쪽 띠에 세로로 놓입니다.",
-          "설정의 ‘표면’: 이제 ‘불투명’이(가) 시트뿐 아니라 버튼과 막대에도 적용됩니다. 기본값은 그대로 ‘Liquid Glass’입니다.",
+          "설정의 ‘표면’: 이제 ‘불투명’이 시트뿐 아니라 버튼과 막대에도 적용됩니다. 기본값은 그대로 ‘Liquid Glass’입니다.",
           "구독이 미리 알려 줍니다. 갱신 전, 그리고 해지할 수 있는 마지막 날 3일 전에 알림이 옵니다.",
           "새 위젯 ‘하루 예산’: 하루에 쓸 수 있는 대략적인 금액과 다음 결제를 보여 줍니다.",
           "‘새로운 이벤트’와 ‘Day에게 묻기’가 ‘월급 2,500 €’ 같은 수입도 읽습니다. 둘 다 될 수 있으면 Day가 물어봅니다.",
-          "‘Day에게 묻기’와 ‘구독’은 설정 › 탭에서 끌 수 있습니다. 둘 다 끄면 Day는 캘린더만 표시합니다."
+          "‘Day에게 묻기’와 ‘구독’은 설정에서 끌 수 있습니다. 둘 다 끄면 Day는 캘린더만 표시합니다."
         ],
         "zh-Hans": [
           "iPhone 上有三个页面，排成一行，位于栏下方：日历、问问 Day 和订阅。点一下符号，或用手指沿这一行滑动。在 iPad 上，两个新页面可从边栏和视图菜单打开。",
@@ -195,7 +195,7 @@
           "订阅会提醒你：续订之前，以及最后可取消日的三天前。",
           "新小组件“每日预算”：显示每天大约可以花多少，以及接下来的付款。",
           "“新建事件”和“问问 Day”也能读懂收入，例如“工资 2,500 €”。如果一行可以有两种理解，Day 会问你。",
-          "“问问 Day”和“订阅”可在“设置 › 标签页”中关闭。两者都关闭时，Day 只显示日历。"
+          "“问问 Day”和“订阅”可在“设置”中关闭。两者都关闭时，Day 只显示日历。"
         ],
         "zh-Hant": [
           "iPhone 上有三個頁面，排成一列，位於欄下方：行事曆、問問 Day 和訂閱。點一下符號，或用手指沿這一列滑動。在 iPad 上，兩個新頁面可從側邊欄和顯示方式選單開啟。",
@@ -216,7 +216,7 @@
           "訂閱會提醒你：續訂之前，以及最後可取消日的三天前。",
           "新小工具「每日預算」：顯示每天大約可以花多少，以及接下來的付款。",
           "「新增行程」和「問問 Day」也能讀懂收入，例如「薪水 2,500 €」。如果一行有兩種可能，Day 會問你。",
-          "「問問 Day」和「訂閱」可在「設定 › 標籤頁」中關閉。兩者都關閉時，Day 只顯示行事曆。"
+          "「問問 Day」和「訂閱」可在「設定」中關閉。兩者都關閉時，Day 只顯示行事曆。"
         ]
       },
       "fixes": {
@@ -228,7 +228,7 @@
           "Bulk Reminders opened from a new reminder start on that reminder’s day and time.",
           "Texts that still appeared in English in other languages are translated.",
           "Birthdays from Google can be moved to another date, and Day no longer shows you as invited to them.",
-          "Renaming a reminder list or a group keeps the new name.",
+          "A renamed reminder list shows its new name right away.",
           "On days when the clocks change, events land where you drop them.",
           "Day reads better at large text sizes and with VoiceOver.",
           "Smaller fixes and a tidier inside."
@@ -241,7 +241,7 @@
           "Mehrere Erinnerungen, aus einer neuen Erinnerung geöffnet, beginnen an deren Tag und Uhrzeit.",
           "Texte, die noch auf Englisch erschienen, sind übersetzt.",
           "Geburtstage aus Google lassen sich auf ein anderes Datum legen, und Day zeigt dich dort nicht mehr als eingeladen.",
-          "Benennst du eine Erinnerungsliste oder eine Gruppe um, bleibt der neue Name.",
+          "Eine umbenannte Erinnerungsliste zeigt sofort ihren neuen Namen.",
           "An Tagen mit Zeitumstellung landen Termine dort, wo du sie ablegst.",
           "Mit großer Schrift und mit VoiceOver ist Day besser zu lesen.",
           "Kleinere Korrekturen und mehr Ordnung im Inneren."
@@ -254,7 +254,7 @@
           "Varios recordatorios, al abrirlo desde un recordatorio nuevo, empieza en el día y la hora de ese recordatorio.",
           "Los textos que aún aparecían en inglés están traducidos.",
           "Los cumpleaños de Google se pueden pasar a otra fecha, y Day ya no te muestra como invitado en ellos.",
-          "Al cambiar el nombre de una lista de recordatorios o de un grupo, el nuevo nombre se conserva.",
+          "Al cambiar el nombre de una lista de recordatorios, el nuevo nombre aparece enseguida.",
           "En los días de cambio de hora, los eventos quedan donde los sueltas.",
           "Day se lee mejor con texto grande y con VoiceOver.",
           "Correcciones menores y un interior más ordenado."
@@ -267,7 +267,7 @@
           "Plusieurs rappels, quand on l’ouvre depuis un nouveau rappel, commence au jour et à l’heure de ce rappel.",
           "Les textes qui s’affichaient encore en anglais sont traduits.",
           "Les anniversaires de Google peuvent changer de date, et Day ne vous y affiche plus comme invité.",
-          "Quand vous renommez une liste de rappels ou un groupe, le nouveau nom est conservé.",
+          "Quand vous renommez une liste de rappels, le nouveau nom s’affiche aussitôt.",
           "Les jours de changement d’heure, les événements restent là où vous les déposez.",
           "Day se lit mieux avec un texte de grande taille et avec VoiceOver.",
           "Petites corrections et un intérieur plus soigné."
@@ -280,7 +280,7 @@
           "Più promemoria, se aperto da un nuovo promemoria, parte dal giorno e dall’ora di quel promemoria.",
           "I testi che apparivano ancora in inglese sono tradotti.",
           "I compleanni di Google si possono spostare a un’altra data e Day non ti mostra più come invitato.",
-          "Se rinomini un elenco di promemoria o un gruppo, il nuovo nome resta.",
+          "Se rinomini un elenco di promemoria, il nuovo nome appare subito.",
           "Nei giorni del cambio dell’ora, gli eventi restano dove li rilasci.",
           "Day si legge meglio con il testo grande e con VoiceOver.",
           "Piccole correzioni e un interno più ordinato."
@@ -293,7 +293,7 @@
           "Vários lembretes, quando aberto a partir de um novo lembrete, começa no dia e na hora desse lembrete.",
           "Os textos que ainda apareciam em inglês foram traduzidos.",
           "Aniversários do Google podem ser movidos para outra data, e o Day não mostra mais você como convidado neles.",
-          "Ao renomear uma lista de lembretes ou um grupo, o novo nome é mantido.",
+          "Ao renomear uma lista de lembretes, o novo nome aparece na hora.",
           "Nos dias de mudança de horário, os eventos ficam onde você os solta.",
           "O Day está mais fácil de ler com texto grande e com o VoiceOver.",
           "Pequenas correções e um interior mais organizado."
@@ -306,7 +306,7 @@
           "新しいリマインダーから開いた「まとめてリマインダー」は、そのリマインダーの日付と時刻から始まります。",
           "英語のまま表示されていた文を翻訳しました。",
           "Googleの誕生日を別の日付に移せるようになり、自分が招待者として表示されることもなくなりました。",
-          "リマインダーのリストやグループの名前を変えると、新しい名前がきちんと保存されます。",
+          "リマインダーのリストの名前を変えると、新しい名前がすぐに表示されます。",
           "夏時間が切り替わる日も、イベントはドロップした場所に入ります。",
           "大きな文字サイズとVoiceOverで読みやすくなりました。",
           "細かな修正と内部の整理。"
@@ -319,7 +319,7 @@
           "새 리마인더에서 연 리마인더 한꺼번에는 그 리마인더의 날짜와 시간으로 시작해요.",
           "아직 영어로 표시되던 문구를 번역했습니다.",
           "Google의 생일을 다른 날짜로 옮길 수 있고, 더 이상 초대받은 사람으로 표시되지 않습니다.",
-          "미리 알림 목록이나 그룹의 이름을 바꾸면 새 이름이 그대로 유지됩니다.",
+          "미리 알림 목록의 이름을 바꾸면 새 이름이 바로 표시됩니다.",
           "서머타임이 바뀌는 날에도 이벤트가 놓은 자리에 들어갑니다.",
           "큰 글자 크기와 VoiceOver에서 더 읽기 쉬워졌습니다.",
           "사소한 수정과 더 정돈된 내부."
@@ -332,7 +332,7 @@
           "从新提醒事项打开的“批量提醒事项”，会从该提醒事项的日期和时间开始。",
           "仍显示为英文的文字已翻译。",
           "来自 Google 的生日可以改到其他日期，Day 也不再把你显示为受邀者。",
-          "重命名提醒事项列表或群组后，新名称会保留。",
+          "重命名提醒事项列表后，新名称会立即显示。",
           "在夏令时切换的日子，日程会落在你放下的位置。",
           "在大字号和旁白下，Day 更易阅读。",
           "一些小修复，内部也更整洁。"
@@ -345,7 +345,7 @@
           "從新提醒事項開啟的「批次提醒事項」，會從該提醒事項的日期和時間開始。",
           "仍顯示為英文的文字已翻譯。",
           "來自 Google 的生日可以改到其他日期，Day 也不再把你顯示為受邀者。",
-          "重新命名提醒事項列表或群組後，新名稱會保留。",
+          "重新命名提醒事項列表後，新名稱會立即顯示。",
           "在夏令時間切換的日子，行程會落在你放下的位置。",
           "在大字級和旁白下，Day 更容易閱讀。",
           "一些小修正，內部也更整齊。"
@@ -378,7 +378,7 @@
           "Subscriptions remind you: before a renewal, and three days before the last day to cancel.",
           "New widget: Daily Budget shows about what you can spend a day, and your next payments.",
           "New Event and Ask Day also read income, like “Salary 2,500 €”. Where a line could be either, Day asks.",
-          "Ask Day and Subscriptions can be switched off under Settings › Pages. With both off, Day shows only the calendar."
+          "Ask Day and Subscriptions can be switched off in Settings. With both off, Day shows only the calendar."
         ],
         "de": [
           "Zwei neue Seiten: Frag Day und Abos. Du öffnest sie über die Seitenleiste, das Ansichtsmenü oder das Menü „Kalender“.",
@@ -399,7 +399,7 @@
           "Abos erinnern dich: vor einer Verlängerung und drei Tage vor dem letzten Kündigungstag.",
           "Neues Widget: „Tagesbudget“ zeigt, was du ungefähr am Tag ausgeben kannst, und deine nächsten Zahlungen.",
           "„Neues Ereignis“ und Frag Day lesen auch Einnahmen, etwa „Gehalt 2.500 €“. Kann eine Zeile beides sein, fragt Day nach.",
-          "Frag Day und Abos lassen sich unter Einstellungen › Seiten ausschalten. Sind beide aus, zeigt Day nur den Kalender."
+          "Frag Day und Abos lassen sich in den Einstellungen ausschalten. Sind beide aus, zeigt Day nur den Kalender."
         ],
         "es": [
           "Dos páginas nuevas: Pregunta a Day y Suscripciones. Ábrelas desde la barra lateral, el menú de visualización o el menú Calendario.",
@@ -420,7 +420,7 @@
           "Las suscripciones te avisan: antes de una renovación y tres días antes del último día para cancelar.",
           "Nuevo widget: «Presupuesto diario» muestra lo que puedes gastar al día, aproximadamente, y tus próximos pagos.",
           "«Nuevo evento» y Pregunta a Day también leen ingresos, como «Sueldo 2.500 €». Si una línea puede ser ambas cosas, Day pregunta.",
-          "Pregunta a Day y Suscripciones se pueden desactivar en Ajustes › Páginas. Con ambas desactivadas, Day muestra solo el calendario."
+          "Pregunta a Day y Suscripciones se pueden desactivar en Ajustes. Con ambas desactivadas, Day muestra solo el calendario."
         ],
         "fr": [
           "Deux nouvelles pages : Demander à Day et Abonnements. Ouvrez-les depuis la barre latérale, le menu d’affichage ou le menu Calendrier.",
@@ -441,7 +441,7 @@
           "Les abonnements vous préviennent : avant un renouvellement et trois jours avant le dernier jour pour résilier.",
           "Nouveau widget : « Budget quotidien » indique ce que vous pouvez dépenser environ par jour, et vos prochains paiements.",
           "« Nouvel événement » et Demander à Day lisent aussi les revenus, comme « Salaire 2 500 € ». Si une ligne peut être l’un ou l’autre, Day vous demande.",
-          "Demander à Day et Abonnements se désactivent dans Réglages › Pages. Sans les deux, Day n’affiche que le calendrier."
+          "Demander à Day et Abonnements se désactivent dans Réglages. Sans les deux, Day n’affiche que le calendrier."
         ],
         "it": [
           "Due nuove pagine: Chiedi a Day e Abbonamenti. Aprile dalla barra laterale, dal menu di visualizzazione o dal menu Calendario.",
@@ -462,7 +462,7 @@
           "Gli abbonamenti ti avvisano: prima di un rinnovo e tre giorni prima dell’ultimo giorno per disdire.",
           "Nuovo widget: “Budget giornaliero” mostra quanto puoi spendere all’incirca al giorno e i prossimi pagamenti.",
           "“Nuovo evento” e Chiedi a Day leggono anche le entrate, come “Stipendio 2.500 €”. Se una riga può essere entrambe le cose, Day chiede.",
-          "Chiedi a Day e Abbonamenti si possono disattivare in Impostazioni › Pagine. Senza entrambi, Day mostra solo il calendario."
+          "Chiedi a Day e Abbonamenti si possono disattivare in Impostazioni. Senza entrambi, Day mostra solo il calendario."
         ],
         "pt-BR": [
           "Duas páginas novas: Pergunte ao Day e Assinaturas. Abra-as pela barra lateral, pelo menu de visualização ou pelo menu Calendário.",
@@ -483,7 +483,7 @@
           "As assinaturas avisam você: antes de uma renovação e três dias antes do último dia para cancelar.",
           "Novo widget: “Orçamento diário” mostra quanto você pode gastar por dia, aproximadamente, e seus próximos pagamentos.",
           "“Novo evento” e Pergunte ao Day também leem receitas, como “Salário 2.500 €”. Se uma linha puder ser as duas coisas, o Day pergunta.",
-          "Pergunte ao Day e Assinaturas podem ser desativados em Ajustes › Páginas. Com os dois desativados, o Day mostra só o calendário."
+          "Pergunte ao Day e Assinaturas podem ser desativados em Ajustes. Com os dois desativados, o Day mostra só o calendário."
         ],
         "ja": [
           "新しいページが2つ加わりました。Dayに聞くとサブスクです。サイドバー、表示メニュー、カレンダーメニューから開けます。",
@@ -504,7 +504,7 @@
           "サブスクがお知らせします：更新の前と、解約できる最終日の3日前。",
           "新しいウィジェット「1日の予算」：1日に使えるおおよその金額と、次の支払いを表示します。",
           "「新規イベント」と「Dayに聞く」が「給料 2,500 €」のような収入も読み取ります。どちらとも取れるときはDayが確認します。",
-          "「Dayに聞く」と「サブスク」は、設定 › ページでオフにできます。両方オフにすると、Dayはカレンダーだけを表示します。"
+          "「Dayに聞く」と「サブスク」は、設定でオフにできます。両方オフにすると、Dayはカレンダーだけを表示します。"
         ],
         "ko": [
           "새 페이지가 두 개 생겼어요. Day에게 묻기와 구독입니다. 사이드바, 보기 메뉴 또는 캘린더 메뉴에서 열 수 있어요.",
@@ -521,11 +521,11 @@
           "새로워진 메뉴 막대: 클릭하면 참여와 경로 버튼이 있는 다음 이벤트와 앞으로의 날들이 보입니다. 아이콘은 오늘 날짜를 보여 줍니다.",
           "이벤트 카드: 회의는 오른쪽 위에서 카운트다운하며 바로 참여할 수 있고, 생일에는 전용 카드가 나타납니다. 시점과 소리는 설정 › 메뉴 막대에서 고르세요.",
           "‘Day 종료 후에도 유지’를 켜면 Day의 알림 대신 모든 이벤트를 카드로 알려 줍니다. ‘늦어요’를 누르면 초대받은 사람에게 보낼 메일이 열립니다.",
-          "설정의 ‘표면’: 이제 ‘불투명’이(가) 시트뿐 아니라 버튼과 막대에도 적용됩니다. 기본값은 그대로 ‘Liquid Glass’입니다.",
+          "설정의 ‘표면’: 이제 ‘불투명’이 시트뿐 아니라 버튼과 막대에도 적용됩니다. 기본값은 그대로 ‘Liquid Glass’입니다.",
           "구독이 미리 알려 줍니다. 갱신 전, 그리고 해지할 수 있는 마지막 날 3일 전에 알림이 옵니다.",
           "새 위젯 ‘하루 예산’: 하루에 쓸 수 있는 대략적인 금액과 다음 결제를 보여 줍니다.",
           "‘새로운 이벤트’와 ‘Day에게 묻기’가 ‘월급 2,500 €’ 같은 수입도 읽습니다. 둘 다 될 수 있으면 Day가 물어봅니다.",
-          "‘Day에게 묻기’와 ‘구독’은 설정 › 페이지에서 끌 수 있습니다. 둘 다 끄면 Day는 캘린더만 표시합니다."
+          "‘Day에게 묻기’와 ‘구독’은 설정에서 끌 수 있습니다. 둘 다 끄면 Day는 캘린더만 표시합니다."
         ],
         "zh-Hans": [
           "两个新页面：问问 Day 和订阅。可从边栏、视图菜单或“日历”菜单打开。",
@@ -546,7 +546,7 @@
           "订阅会提醒你：续订之前，以及最后可取消日的三天前。",
           "新小组件“每日预算”：显示每天大约可以花多少，以及接下来的付款。",
           "“新建事件”和“问问 Day”也能读懂收入，例如“工资 2,500 €”。如果一行可以有两种理解，Day 会问你。",
-          "“问问 Day”和“订阅”可在“设置 › 页面”中关闭。两者都关闭时，Day 只显示日历。"
+          "“问问 Day”和“订阅”可在“设置”中关闭。两者都关闭时，Day 只显示日历。"
         ],
         "zh-Hant": [
           "兩個新頁面：問問 Day 和訂閱。可從側邊欄、顯示方式選單或「行事曆」選單開啟。",
@@ -567,7 +567,7 @@
           "訂閱會提醒你：續訂之前，以及最後可取消日的三天前。",
           "新小工具「每日預算」：顯示每天大約可以花多少，以及接下來的付款。",
           "「新增行程」和「問問 Day」也能讀懂收入，例如「薪水 2,500 €」。如果一行有兩種可能，Day 會問你。",
-          "「問問 Day」和「訂閱」可在「設定 › 頁面」中關閉。兩者都關閉時，Day 只顯示行事曆。"
+          "「問問 Day」和「訂閱」可在「設定」中關閉。兩者都關閉時，Day 只顯示行事曆。"
         ]
       },
       "fixes": {
@@ -580,7 +580,7 @@
           "The symbols in Settings keep clear of the text, and in Editorial the title bar has the page’s color.",
           "Texts that still appeared in English in other languages are translated.",
           "Birthdays from Google can be moved to another date, and Day no longer shows you as invited to them.",
-          "Renaming a reminder list or a group keeps the new name.",
+          "A renamed reminder list shows its new name right away.",
           "On days when the clocks change, events land where you drop them.",
           "Day reads better at large text sizes and with VoiceOver.",
           "Reminders, Up Next and Favorites take clicks on the whole row, not only on the text.",
@@ -595,7 +595,7 @@
           "Die Symbole in den Einstellungen halten Abstand zum Text, und in Editorial hat die Titelleiste die Farbe der Seite.",
           "Texte, die noch auf Englisch erschienen, sind übersetzt.",
           "Geburtstage aus Google lassen sich auf ein anderes Datum legen, und Day zeigt dich dort nicht mehr als eingeladen.",
-          "Benennst du eine Erinnerungsliste oder eine Gruppe um, bleibt der neue Name.",
+          "Eine umbenannte Erinnerungsliste zeigt sofort ihren neuen Namen.",
           "An Tagen mit Zeitumstellung landen Termine dort, wo du sie ablegst.",
           "Mit großer Schrift und mit VoiceOver ist Day besser zu lesen.",
           "Erinnerungen, „Als Nächstes“ und Favoriten reagieren auf Klicks in der ganzen Zeile, nicht nur auf dem Text.",
@@ -610,7 +610,7 @@
           "Los símbolos de Ajustes ya no tocan el texto y, en Editorial, la barra de título tiene el color de la página.",
           "Los textos que aún aparecían en inglés están traducidos.",
           "Los cumpleaños de Google se pueden pasar a otra fecha, y Day ya no te muestra como invitado en ellos.",
-          "Al cambiar el nombre de una lista de recordatorios o de un grupo, el nuevo nombre se conserva.",
+          "Al cambiar el nombre de una lista de recordatorios, el nuevo nombre aparece enseguida.",
           "En los días de cambio de hora, los eventos quedan donde los sueltas.",
           "Day se lee mejor con texto grande y con VoiceOver.",
           "Recordatorios, «A continuación» y Favoritos responden al clic en toda la fila, no solo en el texto.",
@@ -625,7 +625,7 @@
           "Les symboles des Réglages ne touchent plus le texte et, en Éditorial, la barre de titre a la couleur de la page.",
           "Les textes qui s’affichaient encore en anglais sont traduits.",
           "Les anniversaires de Google peuvent changer de date, et Day ne vous y affiche plus comme invité.",
-          "Quand vous renommez une liste de rappels ou un groupe, le nouveau nom est conservé.",
+          "Quand vous renommez une liste de rappels, le nouveau nom s’affiche aussitôt.",
           "Les jours de changement d’heure, les événements restent là où vous les déposez.",
           "Day se lit mieux avec un texte de grande taille et avec VoiceOver.",
           "Rappels, « À suivre » et Favoris réagissent au clic sur toute la ligne, pas seulement sur le texte.",
@@ -640,7 +640,7 @@
           "I simboli in Impostazioni non toccano più il testo e, in Editoriale, la barra del titolo ha il colore della pagina.",
           "I testi che apparivano ancora in inglese sono tradotti.",
           "I compleanni di Google si possono spostare a un’altra data e Day non ti mostra più come invitato.",
-          "Se rinomini un elenco di promemoria o un gruppo, il nuovo nome resta.",
+          "Se rinomini un elenco di promemoria, il nuovo nome appare subito.",
           "Nei giorni del cambio dell’ora, gli eventi restano dove li rilasci.",
           "Day si legge meglio con il testo grande e con VoiceOver.",
           "Promemoria, “Prossimo” e Preferiti rispondono al clic su tutta la riga, non solo sul testo.",
@@ -655,7 +655,7 @@
           "Os símbolos em Ajustes não encostam mais no texto e, em Editorial, a barra de título tem a cor da página.",
           "Os textos que ainda apareciam em inglês foram traduzidos.",
           "Aniversários do Google podem ser movidos para outra data, e o Day não mostra mais você como convidado neles.",
-          "Ao renomear uma lista de lembretes ou um grupo, o novo nome é mantido.",
+          "Ao renomear uma lista de lembretes, o novo nome aparece na hora.",
           "Nos dias de mudança de horário, os eventos ficam onde você os solta.",
           "O Day está mais fácil de ler com texto grande e com o VoiceOver.",
           "Lembretes, “A seguir” e Favoritos respondem ao clique na linha inteira, não só no texto.",
@@ -670,7 +670,7 @@
           "設定の記号が文字に重ならなくなり、エディトリアルではタイトルバーがページと同じ色になりました。",
           "英語のまま表示されていた文を翻訳しました。",
           "Googleの誕生日を別の日付に移せるようになり、自分が招待者として表示されることもなくなりました。",
-          "リマインダーのリストやグループの名前を変えると、新しい名前がきちんと保存されます。",
+          "リマインダーのリストの名前を変えると、新しい名前がすぐに表示されます。",
           "夏時間が切り替わる日も、イベントはドロップした場所に入ります。",
           "大きな文字サイズとVoiceOverで読みやすくなりました。",
           "リマインダー、「次の予定」、お気に入りは、文字の上だけでなく行全体でクリックできます。",
@@ -685,7 +685,7 @@
           "설정의 기호가 글자와 겹치지 않고, 에디토리얼에서는 제목 막대가 페이지와 같은 색입니다.",
           "아직 영어로 표시되던 문구를 번역했습니다.",
           "Google의 생일을 다른 날짜로 옮길 수 있고, 더 이상 초대받은 사람으로 표시되지 않습니다.",
-          "미리 알림 목록이나 그룹의 이름을 바꾸면 새 이름이 그대로 유지됩니다.",
+          "미리 알림 목록의 이름을 바꾸면 새 이름이 바로 표시됩니다.",
           "서머타임이 바뀌는 날에도 이벤트가 놓은 자리에 들어갑니다.",
           "큰 글자 크기와 VoiceOver에서 더 읽기 쉬워졌습니다.",
           "미리 알림, ‘다음 일정’, 즐겨찾기는 글자뿐 아니라 줄 전체를 클릭할 수 있습니다.",
@@ -700,7 +700,7 @@
           "设置中的符号不再贴着文字；在“杂志风”中，标题栏与页面颜色一致。",
           "仍显示为英文的文字已翻译。",
           "来自 Google 的生日可以改到其他日期，Day 也不再把你显示为受邀者。",
-          "重命名提醒事项列表或群组后，新名称会保留。",
+          "重命名提醒事项列表后，新名称会立即显示。",
           "在夏令时切换的日子，日程会落在你放下的位置。",
           "在大字号和旁白下，Day 更易阅读。",
           "“提醒事项”“即将开始”和“收藏”现在整行都可以点按，而不只是文字。",
@@ -715,7 +715,7 @@
           "設定中的符號不再貼著文字；在「雜誌風」中，標題列與頁面顏色一致。",
           "仍顯示為英文的文字已翻譯。",
           "來自 Google 的生日可以改到其他日期，Day 也不再把你顯示為受邀者。",
-          "重新命名提醒事項列表或群組後，新名稱會保留。",
+          "重新命名提醒事項列表後，新名稱會立即顯示。",
           "在夏令時間切換的日子，行程會落在你放下的位置。",
           "在大字級和旁白下，Day 更容易閱讀。",
           "「提醒事項」、「接下來」和「收藏」現在整列都可以點按，而不只是文字。",
