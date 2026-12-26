@@ -4,7 +4,7 @@ The same notes as a page, which Day's Settings → What's New opens: <https://en
 
 What changed in each version of Day, newest first. Day comes from the [App Store](https://apps.apple.com/app/day-calendar/id6822896434), which delivers updates itself, so there is no separate update feed; these are the notes from the store's "What's New", with what each version added on top of the one before.
 
-## 2.4.1 · iPhone and iPad
+## 2.5.0 · iPhone and iPad
 
 - Three pages on iPhone, in a row under the bar: Calendar, Ask Day and Subscriptions. Tap a symbol, or draw your finger along the row. On iPad both new pages open from the sidebar and the view menu.
 - Ask Day: ask what’s on today, what’s next or when you’re free tomorrow, or type something to add, like “Dentist Friday at 10 am”. Answers come from your calendar on this device.
@@ -14,22 +14,33 @@ What changed in each version of Day, newest first. Day comes from the [App Store
 - A reminder can be a subscription you pay yourself, like rent: ticking it off marks it paid.
 - New Event reads an amount: “Spotify 10.99 € monthly” becomes a monthly subscription.
 - Each subscription gets a symbol Day picks from its name on your device. Tap it to choose another one or a photo.
+- Income on the Subscriptions page: add what comes in, the same every month or different each time. For a changing amount Day asks you on the day, at a time you choose. The page then shows what’s left.
+- Repeat fits on one page: what you picked stands in words at the top, with the next dates.
 - With iCloud Sync on, amounts and symbols follow you to your other devices.
 - Smoother all round: pages slide into place, a reminder’s details open out of its row, and lists move when you tick something off. With Reduce Motion on, they fade.
 - With nothing coming up, the bar keeps a quiet line that opens the Up Next list, which then reaches on to your next event.
 - iPhone Duo unfolded: the pages have a place of their own, as a row under the month or as a column in the strip at the side.
 - Surfaces under Settings: “Solid” now goes for buttons and bars too, not only for sheets. “Liquid Glass” stays the default.
+- Subscriptions remind you: before a renewal, and three days before the last day to cancel.
+- New widget: Daily Budget shows about what you can spend a day, and your next payments.
+- New Event and Ask Day also read income, like “Salary 2,500 €”. Where a line could be either, Day asks.
+- Ask Day and Subscriptions can be switched off under Settings › Tabs. With both off, Day shows only the calendar.
 
 Fixes:
 
 - Repeating events: change, move or delete all of them at once, not only this one or those after it. Repeating reminders ask whether you mean this one or all upcoming ones.
 - Subscriptions: “Change Date…” moves the day you’re charged, and a moved date no longer lists the subscription twice.
+- A repeat on the 31st comes once a month, on the last day where a month is shorter.
 - A repeating reminder ticked off late comes back for today when today is one of its days, not for tomorrow.
 - Bulk Reminders opened from a new reminder start on that reminder’s day and time.
 - Texts that still appeared in English in other languages are translated.
+- Birthdays from Google can be moved to another date, and Day no longer shows you as invited to them.
+- Renaming a reminder list or a group keeps the new name.
+- On days when the clocks change, events land where you drop them.
+- Day reads better at large text sizes and with VoiceOver.
 - Smaller fixes and a tidier inside.
 
-## 2.4.1 · Mac
+## 2.5.0 · Mac
 
 - Two new pages: Ask Day and Subscriptions. Open them from the sidebar, the view menu or the Calendar menu.
 - Ask Day: ask what’s on today, what’s next or when you’re free tomorrow, or type something to add, like “Dentist Friday at 10 am”. Answers come from your calendar on this Mac.
@@ -39,20 +50,32 @@ Fixes:
 - A reminder can be a subscription you pay yourself, like rent: ticking it off marks it paid.
 - New Event reads an amount: “Spotify 10.99 € monthly” becomes a monthly subscription.
 - Each subscription gets a symbol Day picks from its name on your Mac. Click it to choose another one or a photo.
+- Income on the Subscriptions page: add what comes in, the same every month or different each time. For a changing amount Day asks you on the day, at a time you choose. The page then shows what’s left.
+- Repeat fits on one page: what you picked stands in words at the top, with the next dates.
 - With iCloud Sync on, amounts and symbols follow you to your other devices.
 - Menu bar, all new: click the item for your next event with Join and Directions, and the days ahead. The icon shows today’s date.
 - Event cards: a meeting counts down at the top right with Join at hand, and birthdays get a card of their own. Choose when, and whether with a sound, under Settings › Menu Bar.
 - With “Keep After Quitting Day” on, the cards announce every event in place of Day’s notifications. “Running Late” opens a mail to the guests.
 - Surfaces under Settings: “Solid” now goes for buttons and bars too, not only for sheets. “Liquid Glass” stays the default.
+- Subscriptions remind you: before a renewal, and three days before the last day to cancel.
+- New widget: Daily Budget shows about what you can spend a day, and your next payments.
+- New Event and Ask Day also read income, like “Salary 2,500 €”. Where a line could be either, Day asks.
+- Ask Day and Subscriptions can be switched off under Settings › Pages. With both off, Day shows only the calendar.
 
 Fixes:
 
 - Repeating events: change, move or delete all of them at once, not only this one or those after it. Repeating reminders ask whether you mean this one or all upcoming ones.
 - Subscriptions: “Change Date…” moves the day you’re charged, and a moved date no longer lists the subscription twice.
+- A repeat on the 31st comes once a month, on the last day where a month is shorter.
 - A repeating reminder ticked off late comes back for today when today is one of its days, not for tomorrow.
 - Bulk Reminders opened from a new reminder start on that reminder’s day and time.
 - The symbols in Settings keep clear of the text, and in Editorial the title bar has the page’s color.
 - Texts that still appeared in English in other languages are translated.
+- Birthdays from Google can be moved to another date, and Day no longer shows you as invited to them.
+- Renaming a reminder list or a group keeps the new name.
+- On days when the clocks change, events land where you drop them.
+- Day reads better at large text sizes and with VoiceOver.
+- Reminders, Up Next and Favorites take clicks on the whole row, not only on the text.
 - Smaller fixes and a tidier inside.
 
 ## 2.4.0 · iPhone and iPad
