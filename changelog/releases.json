@@ -12,61 +12,91 @@
           "For optional on-device dictation, open Settings → AI & Siri → TinyASR and download a language pack. Go back and choose TinyASR under Dictation Engine.",
           "Use the microphone in Quick Add or Ask Day. With “Detect language automatically” on, TinyASR picks a downloaded language for each recording. Turn it off to choose the language yourself.",
           "Ask Day now understands questions in Simplified Chinese, like “明天什么时候有空” (When am I free tomorrow?). Ask “我什么时候看牙医” (When is my dentist appointment?) and Day searches for “牙医” (dentist).",
-          "When space gets tight on iPad, the views move into a menu so Today, the plus button and search stay within reach."
+          "When space gets tight on iPad, the views move into a menu so Today, the plus button and search stay within reach.",
+          "Subscriptions has a new Cash Flow chart: what comes in, what it goes on by category, and what’s left over. Tap a category to see only its payments.",
+          "Switch from the chart to the calendar to see each payment’s symbol on its day. A checkmark means it’s paid, an exclamation mark that it’s overdue, and a number how many payments fall on that day.",
+          "On iPhone, Subscriptions does without a title bar, so more fits on the screen. The plus sits beside the switch, and the chart is only as tall as your categories need."
         ],
         "de": [
           "Wenn du lokal diktieren möchtest, lade unter Einstellungen → KI & Siri → TinyASR ein Sprachpaket. Gehe zurück und wähle unter „Diktat-Engine“ TinyASR aus.",
           "Nutze das Mikrofon in „Schnell hinzufügen“ oder „Frag Day“. Mit „Sprache automatisch erkennen“ wählt TinyASR für jede Aufnahme eine der geladenen Sprachen. Schalte die Option aus, um die Sprache selbst festzulegen.",
           "Frag Day versteht jetzt Fragen auf vereinfachtem Chinesisch, etwa „明天什么时候有空“ (Wann habe ich morgen Zeit?). Bei „我什么时候看牙医“ (Wann ist mein Zahnarzttermin?) sucht Day gezielt nach „牙医“ (Zahnarzt).",
-          "Wenn die Leiste auf dem iPad zu eng wird, wechseln die Ansichten in ein Menü. So bleiben „Heute“, das Plus und die Suche griffbereit."
+          "Wenn die Leiste auf dem iPad zu eng wird, wechseln die Ansichten in ein Menü. So bleiben „Heute“, das Plus und die Suche griffbereit.",
+          "„Abos“ hat ein neues Diagramm, den Geldfluss: was reinkommt, wofür es nach Kategorien ausgegeben wird und was übrig bleibt. Tippe auf eine Kategorie, um nur ihre Zahlungen zu sehen.",
+          "Wechsle vom Diagramm zum Kalender, und jede Zahlung steht mit ihrem Symbol an ihrem Tag. Ein Häkchen heißt bezahlt, ein Ausrufezeichen überfällig, und eine Zahl zeigt, wie viele Zahlungen auf den Tag fallen.",
+          "Auf dem iPhone kommt „Abos“ ohne Titelzeile aus, so passt mehr auf den Bildschirm. Das Plus sitzt fest neben dem Umschalter, und das Diagramm ist nur so hoch, wie deine Kategorien es brauchen."
         ],
         "es": [
           "Si quieres dictar en el dispositivo, descarga un paquete de idioma en Ajustes → IA y Siri → TinyASR. Vuelve atrás y elige TinyASR en «Motor de dictado».",
           "Usa el micrófono en «Añadido rápido» o «Pregunta a Day». Con «Detectar idioma automáticamente», TinyASR elige uno de los idiomas descargados para cada grabación. Desactiva la opción para elegirlo tú.",
           "Pregunta a Day ya entiende preguntas en chino simplificado, como «明天什么时候有空» (¿Cuándo tengo tiempo libre mañana?). Si preguntas «我什么时候看牙医» (¿Cuándo tengo cita con el dentista?), Day busca «牙医» (dentista).",
-          "En el iPad, si falta espacio, las vistas pasan a un menú para dejar a mano Hoy, el botón + y la búsqueda."
+          "En el iPad, si falta espacio, las vistas pasan a un menú para dejar a mano Hoy, el botón + y la búsqueda.",
+          "Suscripciones tiene un nuevo gráfico, Flujo de dinero: lo que entra, en qué categorías se gasta y lo que queda. Toca una categoría para ver solo sus pagos.",
+          "Cambia del gráfico al calendario para ver el símbolo de cada pago en su día. Una marca de verificación indica que está pagado; un signo de exclamación, que está vencido; y un número, cuántos pagos hay ese día.",
+          "En el iPhone, Suscripciones prescinde de la barra de título y cabe más en la pantalla. El botón + queda fijo junto al selector, y el gráfico solo ocupa la altura que necesitan tus categorías."
         ],
         "fr": [
           "Pour dicter directement sur votre appareil, vous pouvez télécharger un pack de langue dans Réglages → IA et Siri → TinyASR. Revenez en arrière et choisissez TinyASR dans « Moteur de dictée ».",
           "Utilisez le micro dans « Ajout rapide » ou « Demander à Day ». Avec « Détecter automatiquement la langue », TinyASR choisit une des langues téléchargées à chaque enregistrement. Désactivez cette option pour la choisir vous-même.",
           "Demander à Day comprend désormais les questions en chinois simplifié, comme « 明天什么时候有空 » (Quand suis-je libre demain ?). Si vous demandez « 我什么时候看牙医 » (Quand ai-je rendez-vous chez le dentiste ?), Day recherche « 牙医 » (dentiste).",
-          "Sur iPad, quand la place manque, les vues se regroupent dans un menu pour garder Aujourd’hui, le bouton + et la recherche à portée de main."
+          "Sur iPad, quand la place manque, les vues se regroupent dans un menu pour garder Aujourd’hui, le bouton + et la recherche à portée de main.",
+          "Abonnements a un nouveau graphique, Flux d’argent : ce qui rentre, les catégories où l’argent est dépensé et ce qui reste. Touchez une catégorie pour ne voir que ses paiements.",
+          "Passez du graphique au calendrier pour voir le symbole de chaque paiement à sa date. Une coche signale un paiement réglé, un point d’exclamation un retard, et un chiffre le nombre de paiements ce jour-là.",
+          "Sur iPhone, Abonnements se passe de barre de titre pour en montrer plus à l’écran. Le bouton + reste à côté du sélecteur, et le graphique ne prend que la hauteur nécessaire à vos catégories."
         ],
         "it": [
           "Se vuoi dettare direttamente sul dispositivo, scarica un pacchetto lingua in Impostazioni → IA e Siri → TinyASR. Torna indietro e scegli TinyASR in “Motore di dettatura”.",
           "Usa il microfono in “Aggiunta rapida” o “Chiedi a Day”. Con “Rileva automaticamente la lingua”, TinyASR sceglie una delle lingue scaricate per ogni registrazione. Disattiva l’opzione per sceglierla tu.",
           "Chiedi a Day ora capisce le domande in cinese semplificato, come “明天什么时候有空” (Quando ho tempo libero domani?). Se chiedi “我什么时候看牙医” (Quando ho l’appuntamento dal dentista?), Day cerca “牙医” (dentista).",
-          "Su iPad, quando lo spazio scarseggia, le viste passano in un menu per tenere a portata di mano Oggi, il pulsante + e la ricerca."
+          "Su iPad, quando lo spazio scarseggia, le viste passano in un menu per tenere a portata di mano Oggi, il pulsante + e la ricerca.",
+          "Abbonamenti ha un nuovo grafico, Flusso di denaro: quanto entra, in quali categorie si spende e quanto resta. Tocca una categoria per vedere solo i suoi pagamenti.",
+          "Passa dal grafico al calendario per vedere il simbolo di ogni pagamento nel suo giorno. Un segno di spunta indica che è pagato, un punto esclamativo che è scaduto e un numero quanti pagamenti cadono in quel giorno.",
+          "Su iPhone, Abbonamenti fa a meno della barra del titolo, così sullo schermo c’è più spazio. Il pulsante + resta fisso accanto al selettore e il grafico è alto solo quanto serve alle tue categorie."
         ],
         "pt-BR": [
           "Se quiser ditar no próprio dispositivo, baixe um pacote de idioma em Ajustes → IA e Siri → TinyASR. Volte e escolha TinyASR em “Mecanismo de ditado”.",
           "Use o microfone em “Adição rápida” ou “Pergunte ao Day”. Com “Detectar idioma automaticamente”, o TinyASR escolhe um dos idiomas baixados a cada gravação. Desative a opção para escolher o idioma manualmente.",
           "Pergunte ao Day agora entende perguntas em chinês simplificado, como “明天什么时候有空” (Quando tenho tempo livre amanhã?). Se você perguntar “我什么时候看牙医” (Quando é minha consulta com o dentista?), o Day busca “牙医” (dentista).",
-          "No iPad, quando falta espaço na barra, as visualizações passam para um menu para manter Hoje, o botão + e a busca à mão."
+          "No iPad, quando falta espaço na barra, as visualizações passam para um menu para manter Hoje, o botão + e a busca à mão.",
+          "Assinaturas tem um novo gráfico, Fluxo de dinheiro: o que entra, em quais categorias é gasto e o que sobra. Toque em uma categoria para ver só os pagamentos dela.",
+          "Mude do gráfico para o calendário para ver o símbolo de cada pagamento no seu dia. Um visto indica que está pago, um ponto de exclamação que está vencido e um número quantos pagamentos caem naquele dia.",
+          "No iPhone, Assinaturas dispensa a barra de título, e cabe mais na tela. O botão + fica fixo ao lado do seletor, e o gráfico só ocupa a altura de que suas categorias precisam."
         ],
         "ja": [
           "端末上で音声入力を使いたい場合は、「設定」→「AIとSiri」→「TinyASR」で言語パックをダウンロードします。前の画面に戻り、「音声入力のエンジン」でTinyASRを選びます。",
           "「クイック追加」と「Dayに聞く」のマイクから入力できます。「言語を自動検出」をオンにすると、録音ごとにダウンロード済みの言語からTinyASRが選びます。オフにすると自分で言語を指定できます。",
           "「Dayに聞く」が「明天什么时候有空」（明日はいつ空いてる？）など、簡体字中国語の質問に対応しました。「我什么时候看牙医」（歯医者の予約はいつ？）と聞くと、「牙医」（歯医者）を検索します。",
-          "iPadでバーの幅が足りないときは、表示の切り替えがメニューにまとまり、「今日」、＋ボタン、検索をすぐに使えます。"
+          "iPadでバーの幅が足りないときは、表示の切り替えがメニューにまとまり、「今日」、＋ボタン、検索をすぐに使えます。",
+          "「サブスク」に新しいグラフ「お金の流れ」が加わりました。入ってくるお金、カテゴリごとの支出、残りがひと目でわかります。カテゴリをタップすると、その支払いだけを表示します。",
+          "グラフからカレンダーに切り替えると、それぞれの支払いのアイコンがその日に表示されます。チェックマークは支払い済み、感嘆符は期限切れ、数字はその日の支払い件数です。",
+          "iPhoneの「サブスク」はタイトルバーをなくし、画面を広く使えるようになりました。＋ボタンは切り替えボタンの横に固定され、グラフの高さはカテゴリの数に合わせて変わります。"
         ],
         "ko": [
           "기기에서 음성을 텍스트로 바꾸려면 설정 → AI 및 Siri → TinyASR에서 언어 팩을 다운로드하세요. 이전 화면으로 돌아가 ‘받아쓰기 엔진’에서 TinyASR을 선택하세요.",
           "‘빠른 추가’와 ‘Day에게 묻기’에서 마이크를 눌러 보세요. ‘언어 자동 감지’를 켜면 녹음할 때마다 TinyASR이 다운로드한 언어 중 하나를 골라요. 끄면 직접 언어를 선택할 수 있어요.",
           "이제 Day에게 묻기에서 “明天什么时候有空”(내일 언제 시간이 비어 있어?) 같은 중국어 간체 질문을 이해해요. “我什么时候看牙医”(치과 예약이 언제야?)라고 물으면 ‘牙医’(치과 의사)를 검색해요.",
-          "iPad에서 막대 공간이 부족하면 보기 옵션이 메뉴로 모여 오늘, + 버튼, 검색을 바로 쓸 수 있어요."
+          "iPad에서 막대 공간이 부족하면 보기 옵션이 메뉴로 모여 오늘, + 버튼, 검색을 바로 쓸 수 있어요.",
+          "구독에 새로운 ‘현금 흐름’ 차트가 생겼어요. 들어오는 돈, 카테고리별 지출, 남는 금액을 한눈에 볼 수 있어요. 카테고리를 탭하면 해당 결제만 보여요.",
+          "차트에서 캘린더로 바꾸면 결제마다 아이콘이 해당 날짜에 표시돼요. 체크 표시는 결제 완료, 느낌표는 기한 지남, 숫자는 그날의 결제 건수를 뜻해요.",
+          "iPhone의 구독 화면에서 제목 막대를 없애 더 많은 내용이 보여요. + 버튼은 전환 버튼 옆에 고정되고, 차트 높이는 카테고리 수에 맞춰져요."
         ],
         "zh-Hans": [
           "想在设备上听写，可以前往“设置 → AI 与 Siri → TinyASR”下载语言包，再返回上一页，在“听写引擎”中选择 TinyASR。",
           "点按“快速添加”或“问问 Day”中的麦克风即可听写。开启“自动检测语言”后，TinyASR 每次录音都会从已下载的语言中自动选择一种。关闭后可以手动选择。",
           "问问 Day 现在能看懂简体中文问题了，比如“明天什么时候有空”。问“我什么时候看牙医”时，Day 会提取“牙医”来搜索日程。",
-          "在 iPad 上，工具栏空间不足时，视图选项会收进菜单，方便你直接点按“今天”、加号和搜索按钮。"
+          "在 iPad 上，工具栏空间不足时，视图选项会收进菜单，方便你直接点按“今天”、加号和搜索按钮。",
+          "“订阅”新增“资金流向”图表：收入多少、按类别花在哪里、还剩多少，一目了然。点按某个类别，就只显示该类别的付款。",
+          "从图表切换到日历，每笔付款的图标会显示在对应的日期上。对勾表示已支付，感叹号表示已逾期，数字表示当天有几笔付款。",
+          "在 iPhone 上，“订阅”不再显示标题栏，屏幕能容纳更多内容。加号固定在切换按钮旁边，图表高度随类别数量调整。"
         ],
         "zh-Hant": [
           "想在裝置上聽寫，可以前往「設定 → AI 與 Siri → TinyASR」下載語言套件，再回到上一頁，在「聽寫引擎」中選擇 TinyASR。",
           "點一下「快速加入」或「問問 Day」中的麥克風即可聽寫。開啟「自動偵測語言」後，TinyASR 每次錄音都會從已下載的語言中自動選擇一種。關閉後可手動選擇。",
           "問問 Day 現在能看懂簡體中文問題，例如「明天什么时候有空」。用簡體中文問「我什么时候看牙医」時，Day 會擷取「牙医」來搜尋行程。",
-          "在 iPad 上，工具列空間不足時，顯示方式會收進選單，方便你直接點一下「今天」、加號和搜尋按鈕。"
+          "在 iPad 上，工具列空間不足時，顯示方式會收進選單，方便你直接點一下「今天」、加號和搜尋按鈕。",
+          "「訂閱」新增「資金流向」圖表：收入多少、依類別花在哪裡、還剩多少，一目了然。點一下某個類別，就只顯示該類別的付款。",
+          "從圖表切換到行事曆，每筆付款的圖像會顯示在對應的日期上。勾號表示已支付，驚嘆號表示已逾期，數字表示當天有幾筆付款。",
+          "在 iPhone 上，「訂閱」不再顯示標題列，畫面能容納更多內容。加號固定在切換按鈕旁邊，圖表高度會隨類別數量調整。"
         ]
       },
       "fixes": {
@@ -75,70 +105,110 @@
           "Clock and Up Next widgets load the monthly calendar only when they display it.",
           "If your calendars sync one at a time, Day is less likely to lose your choice of calendar for new events. When you return, Day checks again for late changes, such as a meeting moved on another device.",
           "Small text in Ask Day and Subscriptions has more contrast in light mode. At larger text sizes, chat history stays above the input field and suggestions. Your balance and its label are easier to read, too.",
-          "When you enter income or a subscription price, VoiceOver announces “Amount” even if the field is empty."
+          "When you enter income or a subscription price, VoiceOver announces “Amount” even if the field is empty.",
+          "Month and All Subscriptions now fade calmly into each other. With Reduce Motion on, Subscriptions and Reminders change without movement.",
+          "In Dark Mode, today’s date is easier to read in its colored circle.",
+          "Day keeps your default list for new reminders more reliably when it syncs, even after a restart.",
+          "Day runs more smoothly while it syncs settings and when you hide a calendar."
         ],
         "de": [
           "Tippst du nach einer erfolglosen Suche weiter, wartet Day auch dann kurz auf eine Schreibpause und bricht die Suche nach dem alten Text ab.",
           "Uhr-Widgets und „Als Nächstes“ laden keine Monatsübersicht mehr, wenn sie im Widget nicht zu sehen ist.",
           "Auch wenn deine Kalender nacheinander synchronisiert werden, behält Day deine Kalenderwahl für neue Termine zuverlässiger bei. Wenn du zurückkehrst, prüft Day erneut, ob etwa ein auf einem anderen Gerät verschobener Termin inzwischen aktualisiert wurde.",
           "Kleine Texte in „Frag Day“ und „Abos“ haben im hellen Modus mehr Kontrast. Bei großer Schrift bleibt der Gesprächsverlauf über dem Eingabefeld und den Vorschlägen sichtbar. Auch der Saldo und seine Beschriftung sind leichter zu lesen.",
-          "Bei Einnahmen und Abos liest VoiceOver auch ein leeres Betragsfeld als „Betrag“ vor."
+          "Bei Einnahmen und Abos liest VoiceOver auch ein leeres Betragsfeld als „Betrag“ vor.",
+          "„Monat“ und „Alle Abos“ blenden jetzt ruhig ineinander über. Mit „Bewegung reduzieren“ wechseln Abos und Erinnerungen ganz ohne Bewegung.",
+          "Im Dunkelmodus ist das heutige Datum in seinem farbigen Kreis besser zu lesen.",
+          "Day behält deine Standardliste für neue Erinnerungen beim Synchronisieren zuverlässiger bei, auch nach einem Neustart.",
+          "Day läuft flüssiger, während Einstellungen synchronisiert werden und wenn du einen Kalender ausblendest."
         ],
         "es": [
           "Aunque no haya resultados, Day espera una breve pausa al escribir y cancela las búsquedas del texto anterior.",
           "Los widgets de reloj y de próximos eventos solo cargan el calendario mensual cuando lo muestran.",
           "Si tus calendarios se sincronizan uno a uno, Day recuerda mejor cuál elegiste para los eventos nuevos. Al volver, comprueba de nuevo si han llegado cambios pendientes, como una reunión que cambiaste de hora en otro dispositivo.",
           "El texto pequeño de Pregunta a Day y Suscripciones tiene más contraste en modo claro. Con letra grande, el historial sigue visible por encima del campo de texto y las sugerencias. También se leen mejor el saldo y su etiqueta.",
-          "Al añadir un ingreso o una suscripción, VoiceOver anuncia «Importe» aunque el campo esté vacío."
+          "Al añadir un ingreso o una suscripción, VoiceOver anuncia «Importe» aunque el campo esté vacío.",
+          "Mes y Todas las suscripciones ahora se funden suavemente entre sí. Con Reducir movimiento activado, Suscripciones y Recordatorios cambian sin movimiento.",
+          "En modo oscuro, la fecha de hoy se lee mejor dentro de su círculo de color.",
+          "Day conserva mejor tu lista por omisión para los recordatorios nuevos al sincronizar, incluso después de reiniciar.",
+          "Day va más fluido mientras sincroniza los ajustes y cuando ocultas un calendario."
         ],
         "fr": [
           "Même si la recherche ne donne rien, Day attend une courte pause dans la saisie et annule les recherches portant sur le texte précédent.",
           "Les widgets d’horloge et d’évènements à venir ne chargent le calendrier du mois que s’ils l’affichent.",
           "Quand vos calendriers se synchronisent l’un après l’autre, Day retient mieux celui que vous avez choisi pour les nouveaux événements. À votre retour, Day vérifie à nouveau si des changements sont arrivés entre-temps, par exemple si vous avez décalé une réunion sur un autre appareil.",
           "En mode clair, les petits caractères sont plus contrastés dans Demander à Day et Abonnements. En gros caractères, l’historique reste visible au-dessus du champ de saisie et des suggestions. Le solde et son libellé sont aussi plus lisibles.",
-          "Quand vous saisissez un revenu ou un abonnement, VoiceOver annonce « Montant » même si le champ est vide."
+          "Quand vous saisissez un revenu ou un abonnement, VoiceOver annonce « Montant » même si le champ est vide.",
+          "Mois et Tous les abonnements se fondent désormais doucement l’un dans l’autre. Avec Réduire les animations activé, Abonnements et Rappels changent sans mouvement.",
+          "En mode sombre, la date du jour est plus lisible dans son cercle de couleur.",
+          "Day conserve mieux votre liste par défaut pour les nouveaux rappels lors de la synchronisation, même après un redémarrage.",
+          "Day est plus fluide pendant la synchronisation des réglages et quand vous masquez un calendrier."
         ],
         "it": [
           "Anche se non ci sono risultati, Day aspetta una breve pausa nella digitazione e annulla le ricerche del testo precedente.",
           "I widget dell’orologio e dei prossimi eventi caricano il calendario mensile solo quando lo mostrano.",
           "Se i calendari si sincronizzano uno alla volta, Day ricorda meglio quale hai scelto per i nuovi eventi. Quando torni, Day ricontrolla se sono arrivate modifiche in ritardo, ad esempio se hai spostato una riunione su un altro dispositivo.",
           "In modalità chiara, i testi piccoli in Chiedi a Day e Abbonamenti hanno più contrasto. Con i caratteri grandi, la cronologia resta visibile sopra il campo di testo e i suggerimenti. Anche il saldo e la sua etichetta sono più leggibili.",
-          "Quando inserisci un’entrata o un abbonamento, VoiceOver legge “Importo” anche se il campo è vuoto."
+          "Quando inserisci un’entrata o un abbonamento, VoiceOver legge “Importo” anche se il campo è vuoto.",
+          "Mese e Tutti gli abbonamenti ora sfumano dolcemente l’uno nell’altro. Con Riduci movimento attivo, Abbonamenti e Promemoria cambiano senza movimento.",
+          "In modalità scura, la data di oggi si legge meglio nel suo cerchio colorato.",
+          "Day mantiene in modo più affidabile il tuo elenco predefinito per i nuovi promemoria durante la sincronizzazione, anche dopo un riavvio.",
+          "Day è più fluido mentre sincronizza le impostazioni e quando nascondi un calendario."
         ],
         "pt-BR": [
           "Mesmo quando não há resultados, o Day aguarda uma breve pausa na digitação e cancela as buscas pelo texto anterior.",
           "Os widgets de relógio e de próximos eventos só carregam o calendário do mês quando ele aparece no widget.",
           "Se os calendários forem sincronizados um por vez, o Day lembra melhor qual você escolheu para os novos eventos. Ao voltar, o Day verifica de novo se chegaram alterações pendentes, como uma reunião que você remarcou em outro dispositivo.",
           "Os textos pequenos em Pergunte ao Day e Assinaturas têm mais contraste no modo claro. Com letras grandes, o histórico da conversa continua visível acima do campo de texto e das sugestões. Também fica mais fácil ler o saldo e sua descrição.",
-          "Ao adicionar uma receita ou assinatura, o VoiceOver anuncia “Valor” mesmo quando o campo está vazio."
+          "Ao adicionar uma receita ou assinatura, o VoiceOver anuncia “Valor” mesmo quando o campo está vazio.",
+          "Mês e Todas as assinaturas agora se alternam com uma transição suave. Com Reduzir Movimento ativado, Assinaturas e Lembretes mudam sem movimento.",
+          "No Modo Escuro, a data de hoje ficou mais fácil de ler no círculo colorido.",
+          "O Day mantém com mais confiabilidade sua lista padrão para novos lembretes ao sincronizar, mesmo depois de reiniciar.",
+          "O Day fica mais fluido enquanto sincroniza os ajustes e quando você oculta um calendário."
         ],
         "ja": [
           "検索結果がないときも、続けて入力すると前の文字列の検索を中止し、入力がひと段落してから検索します。",
           "時計や今後の予定のウィジェットでは、月間カレンダーを表示するときだけ読み込みます。",
           "カレンダーが順番に同期される場合も、新しい予定の保存先として選んだカレンダーが維持されやすくなりました。別の端末で会議の時間を変更した場合など、Dayに戻ると遅れて届いた変更がないか再確認します。",
           "ライトモードで「Dayに聞く」とサブスクの小さな文字のコントラストを高めました。文字を大きくしても、入力欄や候補の上に会話履歴が表示されます。残高の金額と項目名も読みやすくなりました。",
-          "収入やサブスクの金額欄が空でも、VoiceOverが「金額」と読み上げます。"
+          "収入やサブスクの金額欄が空でも、VoiceOverが「金額」と読み上げます。",
+          "「月」と「すべてのサブスク」が、静かなフェードで切り替わるようになりました。「視差効果を減らす」をオンにすると、サブスクとリマインダーは動きなしで切り替わります。",
+          "ダークモードで、色付きの円の中の今日の日付が読みやすくなりました。",
+          "新しいリマインダーのデフォルトのリストが、同期や再起動のあとも維持されやすくなりました。",
+          "設定の同期中や、カレンダーを非表示にしたときの動作がなめらかになりました。"
         ],
         "ko": [
           "검색 결과가 없을 때도 계속 입력하면 이전 검색을 취소하고 입력이 잠시 멈출 때까지 기다려요.",
           "시계와 다가오는 이벤트 위젯은 월간 달력을 표시할 때만 불러와요.",
           "캘린더가 하나씩 동기화될 때도 새 일정을 저장할 캘린더 선택이 더 잘 유지돼요. Day로 돌아오면 다른 기기에서 회의 시간을 옮긴 경우처럼 뒤늦게 반영된 변경 사항이 있는지 다시 확인해요.",
           "라이트 모드에서 ‘Day에게 묻기’와 구독의 작은 글자 대비를 높였어요. 글자를 크게 설정해도 입력란과 추천 문구 위에 대화 내역이 보여요. 잔액과 항목 이름도 더 읽기 쉬워졌어요.",
-          "수입이나 구독료를 입력할 때 금액란이 비어 있어도 VoiceOver가 ‘금액’이라고 읽어 줘요."
+          "수입이나 구독료를 입력할 때 금액란이 비어 있어도 VoiceOver가 ‘금액’이라고 읽어 줘요.",
+          "‘월’과 ‘모든 구독’이 이제 차분한 페이드로 전환돼요. 동작 줄이기를 켜면 구독과 미리 알림이 움직임 없이 바뀌어요.",
+          "다크 모드에서 색상 원 안의 오늘 날짜가 더 잘 보여요.",
+          "새로운 미리 알림에 쓰는 기본 목록이 동기화할 때나 다시 시작한 뒤에도 더 안정적으로 유지돼요.",
+          "설정을 동기화하는 동안이나 캘린더를 가릴 때 Day가 더 부드럽게 움직여요."
         ],
         "zh-Hans": [
           "即使没搜到结果，继续输入时，Day 也会取消对原有文字的搜索，等你稍作停顿再搜。",
           "时钟和近期日程小组件仅在显示月历时才加载月历。",
           "即使多个日历分批同步，Day 也能更可靠地记住你为新日程选的日历。回到 Day 时，应用会再检查一次有没有延迟同步的更改，比如你在另一台设备上调整的会议时间。",
           "浅色模式下，“问问 Day”和“订阅”中的小字对比度更高。调大字号后，输入框和建议上方仍能看到对话记录，余额和对应的说明也更容易看清。",
-          "填写收入或订阅费用时，即使金额栏是空的，旁白也会读出“金额”。"
+          "填写收入或订阅费用时，即使金额栏是空的，旁白也会读出“金额”。",
+          "“月”和“全部订阅”现在以柔和的淡入淡出切换。开启“减弱动态效果”后，“订阅”和“提醒事项”切换时不再有动画。",
+          "深色模式下，彩色圆圈中的今天日期更容易看清。",
+          "同步时，Day 能更可靠地保留你为新提醒事项选择的默认列表，重新启动后也一样。",
+          "同步设置和隐藏日历时，Day 运行更流畅。"
         ],
         "zh-Hant": [
           "即使找不到結果，繼續輸入時，Day 也會取消先前的搜尋，等你稍作停頓再搜尋。",
           "時鐘和近期行程小工具只在顯示月曆時才載入月曆。",
           "即使多個行事曆分批同步，Day 也更能記住你為新行程選擇的行事曆。回到 Day 時，App 會再檢查一次是否有延遲同步的變更，例如你在另一部裝置上調整的會議時間。",
           "淺色模式下，「問問 Day」和「訂閱」中的小字對比更明顯。放大字級後，輸入欄位和建議上方仍看得到對話記錄，餘額和對應的說明也更容易看清楚。",
-          "輸入收入或訂閱費用時，即使金額欄位是空的，旁白也會唸出「金額」。"
+          "輸入收入或訂閱費用時，即使金額欄位是空的，旁白也會唸出「金額」。",
+          "「月」和「全部訂閱」現在以柔和的淡入淡出切換。開啟「減少動態效果」後，「訂閱」和「提醒事項」切換時不再有動畫。",
+          "深色模式下，彩色圓圈中的今天日期更容易看清楚。",
+          "同步時，Day 能更可靠地保留你為新提醒事項選擇的預設列表，重新啟動後也一樣。",
+          "同步設定和隱藏行事曆時，Day 執行更順暢。"
         ]
       }
     },
@@ -153,61 +223,81 @@
           "For optional on-device dictation, open Settings → AI & Siri → TinyASR and download a language pack. Go back and choose TinyASR under Dictation Engine.",
           "Use the microphone in Quick Add or Ask Day. With “Detect language automatically” on, TinyASR picks a downloaded language for each recording. Turn it off to choose the language yourself.",
           "Ask Day now understands questions in Simplified Chinese, like “明天什么时候有空” (When am I free tomorrow?). Ask “我什么时候看牙医” (When is my dentist appointment?) and Day searches for “牙医” (dentist).",
-          "If you keep Day in the menu bar after quitting, Settings shows where to grant calendar access when it’s missing."
+          "If you keep Day in the menu bar after quitting, Settings shows where to grant calendar access when it’s missing.",
+          "Subscriptions has a new Cash Flow chart: what comes in, what it goes on by category, and what’s left over. Click a category to see only its payments.",
+          "Switch from the chart to the calendar to see each payment’s symbol on its day. A checkmark means it’s paid, an exclamation mark that it’s overdue, and a number how many payments fall on that day."
         ],
         "de": [
           "Wenn du lokal diktieren möchtest, lade unter Einstellungen → KI & Siri → TinyASR ein Sprachpaket. Gehe zurück und wähle unter „Diktat-Engine“ TinyASR aus.",
           "Nutze das Mikrofon in „Schnell hinzufügen“ oder „Frag Day“. Mit „Sprache automatisch erkennen“ wählt TinyASR für jede Aufnahme eine der geladenen Sprachen. Schalte die Option aus, um die Sprache selbst festzulegen.",
           "Frag Day versteht jetzt Fragen auf vereinfachtem Chinesisch, etwa „明天什么时候有空“ (Wann habe ich morgen Zeit?). Bei „我什么时候看牙医“ (Wann ist mein Zahnarzttermin?) sucht Day gezielt nach „牙医“ (Zahnarzt).",
-          "Bleibt Day nach dem Beenden in der Menüleiste, zeigen die Einstellungen bei fehlendem Kalenderzugriff, wo du ihn erlauben kannst."
+          "Bleibt Day nach dem Beenden in der Menüleiste, zeigen die Einstellungen bei fehlendem Kalenderzugriff, wo du ihn erlauben kannst.",
+          "„Abos“ hat ein neues Diagramm, den Geldfluss: was reinkommt, wofür es nach Kategorien ausgegeben wird und was übrig bleibt. Klicke auf eine Kategorie, um nur ihre Zahlungen zu sehen.",
+          "Wechsle vom Diagramm zum Kalender, und jede Zahlung steht mit ihrem Symbol an ihrem Tag. Ein Häkchen heißt bezahlt, ein Ausrufezeichen überfällig, und eine Zahl zeigt, wie viele Zahlungen auf den Tag fallen."
         ],
         "es": [
           "Si quieres dictar en el dispositivo, descarga un paquete de idioma en Ajustes → IA y Siri → TinyASR. Vuelve atrás y elige TinyASR en «Motor de dictado».",
           "Usa el micrófono en «Añadido rápido» o «Pregunta a Day». Con «Detectar idioma automáticamente», TinyASR elige uno de los idiomas descargados para cada grabación. Desactiva la opción para elegirlo tú.",
           "Pregunta a Day ya entiende preguntas en chino simplificado, como «明天什么时候有空» (¿Cuándo tengo tiempo libre mañana?). Si preguntas «我什么时候看牙医» (¿Cuándo tengo cita con el dentista?), Day busca «牙医» (dentista).",
-          "Si dejas Day en la barra de menús al salir y falta el permiso para leer los calendarios, Ajustes te indica dónde concederlo."
+          "Si dejas Day en la barra de menús al salir y falta el permiso para leer los calendarios, Ajustes te indica dónde concederlo.",
+          "Suscripciones tiene un nuevo gráfico, Flujo de dinero: lo que entra, en qué categorías se gasta y lo que queda. Haz clic en una categoría para ver solo sus pagos.",
+          "Cambia del gráfico al calendario para ver el símbolo de cada pago en su día. Una marca de verificación indica que está pagado; un signo de exclamación, que está vencido; y un número, cuántos pagos hay ese día."
         ],
         "fr": [
           "Pour dicter directement sur votre appareil, vous pouvez télécharger un pack de langue dans Réglages → IA et Siri → TinyASR. Revenez en arrière et choisissez TinyASR dans « Moteur de dictée ».",
           "Utilisez le micro dans « Ajout rapide » ou « Demander à Day ». Avec « Détecter automatiquement la langue », TinyASR choisit une des langues téléchargées à chaque enregistrement. Désactivez cette option pour la choisir vous-même.",
           "Demander à Day comprend désormais les questions en chinois simplifié, comme « 明天什么时候有空 » (Quand suis-je libre demain ?). Si vous demandez « 我什么时候看牙医 » (Quand ai-je rendez-vous chez le dentiste ?), Day recherche « 牙医 » (dentiste).",
-          "Si vous gardez Day dans la barre des menus après avoir quitté l’app et que l’accès aux calendriers manque, les réglages indiquent où l’autoriser."
+          "Si vous gardez Day dans la barre des menus après avoir quitté l’app et que l’accès aux calendriers manque, les réglages indiquent où l’autoriser.",
+          "Abonnements a un nouveau graphique, Flux d’argent : ce qui rentre, les catégories où l’argent est dépensé et ce qui reste. Cliquez sur une catégorie pour ne voir que ses paiements.",
+          "Passez du graphique au calendrier pour voir le symbole de chaque paiement à sa date. Une coche signale un paiement réglé, un point d’exclamation un retard, et un chiffre le nombre de paiements ce jour-là."
         ],
         "it": [
           "Se vuoi dettare direttamente sul dispositivo, scarica un pacchetto lingua in Impostazioni → IA e Siri → TinyASR. Torna indietro e scegli TinyASR in “Motore di dettatura”.",
           "Usa il microfono in “Aggiunta rapida” o “Chiedi a Day”. Con “Rileva automaticamente la lingua”, TinyASR sceglie una delle lingue scaricate per ogni registrazione. Disattiva l’opzione per sceglierla tu.",
           "Chiedi a Day ora capisce le domande in cinese semplificato, come “明天什么时候有空” (Quando ho tempo libero domani?). Se chiedi “我什么时候看牙医” (Quando ho l’appuntamento dal dentista?), Day cerca “牙医” (dentista).",
-          "Se lasci Day nella barra dei menu dopo aver chiuso l’app e manca l’accesso ai calendari, le impostazioni indicano dove consentirlo."
+          "Se lasci Day nella barra dei menu dopo aver chiuso l’app e manca l’accesso ai calendari, le impostazioni indicano dove consentirlo.",
+          "Abbonamenti ha un nuovo grafico, Flusso di denaro: quanto entra, in quali categorie si spende e quanto resta. Fai clic su una categoria per vedere solo i suoi pagamenti.",
+          "Passa dal grafico al calendario per vedere il simbolo di ogni pagamento nel suo giorno. Un segno di spunta indica che è pagato, un punto esclamativo che è scaduto e un numero quanti pagamenti cadono in quel giorno."
         ],
         "pt-BR": [
           "Se quiser ditar no próprio dispositivo, baixe um pacote de idioma em Ajustes → IA e Siri → TinyASR. Volte e escolha TinyASR em “Mecanismo de ditado”.",
           "Use o microfone em “Adição rápida” ou “Pergunte ao Day”. Com “Detectar idioma automaticamente”, o TinyASR escolhe um dos idiomas baixados a cada gravação. Desative a opção para escolher o idioma manualmente.",
           "Pergunte ao Day agora entende perguntas em chinês simplificado, como “明天什么时候有空” (Quando tenho tempo livre amanhã?). Se você perguntar “我什么时候看牙医” (Quando é minha consulta com o dentista?), o Day busca “牙医” (dentista).",
-          "Se você mantiver o Day na barra de menus após encerrar o app e faltar acesso aos calendários, os ajustes indicam onde conceder a permissão."
+          "Se você mantiver o Day na barra de menus após encerrar o app e faltar acesso aos calendários, os ajustes indicam onde conceder a permissão.",
+          "Assinaturas tem um novo gráfico, Fluxo de dinheiro: o que entra, em quais categorias é gasto e o que sobra. Clique em uma categoria para ver só os pagamentos dela.",
+          "Mude do gráfico para o calendário para ver o símbolo de cada pagamento no seu dia. Um visto indica que está pago, um ponto de exclamação que está vencido e um número quantos pagamentos caem naquele dia."
         ],
         "ja": [
           "端末上で音声入力を使いたい場合は、「設定」→「AIとSiri」→「TinyASR」で言語パックをダウンロードします。前の画面に戻り、「音声入力のエンジン」でTinyASRを選びます。",
           "「クイック追加」と「Dayに聞く」のマイクから入力できます。「言語を自動検出」をオンにすると、録音ごとにダウンロード済みの言語からTinyASRが選びます。オフにすると自分で言語を指定できます。",
           "「Dayに聞く」が「明天什么时候有空」（明日はいつ空いてる？）など、簡体字中国語の質問に対応しました。「我什么时候看牙医」（歯医者の予約はいつ？）と聞くと、「牙医」（歯医者）を検索します。",
-          "Dayの終了後もメニューバーに残す場合、カレンダーへのアクセス権がないときは、設定から許可する場所を開けます。"
+          "Dayの終了後もメニューバーに残す場合、カレンダーへのアクセス権がないときは、設定から許可する場所を開けます。",
+          "「サブスク」に新しいグラフ「お金の流れ」が加わりました。入ってくるお金、カテゴリごとの支出、残りがひと目でわかります。カテゴリをクリックすると、その支払いだけを表示します。",
+          "グラフからカレンダーに切り替えると、それぞれの支払いのアイコンがその日に表示されます。チェックマークは支払い済み、感嘆符は期限切れ、数字はその日の支払い件数です。"
         ],
         "ko": [
           "기기에서 음성을 텍스트로 바꾸려면 설정 → AI 및 Siri → TinyASR에서 언어 팩을 다운로드하세요. 이전 화면으로 돌아가 ‘받아쓰기 엔진’에서 TinyASR을 선택하세요.",
           "‘빠른 추가’와 ‘Day에게 묻기’에서 마이크를 눌러 보세요. ‘언어 자동 감지’를 켜면 녹음할 때마다 TinyASR이 다운로드한 언어 중 하나를 골라요. 끄면 직접 언어를 선택할 수 있어요.",
           "이제 Day에게 묻기에서 “明天什么时候有空”(내일 언제 시간이 비어 있어?) 같은 중국어 간체 질문을 이해해요. “我什么时候看牙医”(치과 예약이 언제야?)라고 물으면 ‘牙医’(치과 의사)를 검색해요.",
-          "Day를 종료한 뒤에도 메뉴 막대에 남겨 두면 캘린더 접근 권한이 없을 때 설정에서 권한을 허용할 곳을 안내해요."
+          "Day를 종료한 뒤에도 메뉴 막대에 남겨 두면 캘린더 접근 권한이 없을 때 설정에서 권한을 허용할 곳을 안내해요.",
+          "구독에 새로운 ‘현금 흐름’ 차트가 생겼어요. 들어오는 돈, 카테고리별 지출, 남는 금액을 한눈에 볼 수 있어요. 카테고리를 클릭하면 해당 결제만 보여요.",
+          "차트에서 캘린더로 바꾸면 결제마다 아이콘이 해당 날짜에 표시돼요. 체크 표시는 결제 완료, 느낌표는 기한 지남, 숫자는 그날의 결제 건수를 뜻해요."
         ],
         "zh-Hans": [
           "想在设备上听写，可以前往“设置 → AI 与 Siri → TinyASR”下载语言包，再返回上一页，在“听写引擎”中选择 TinyASR。",
           "点按“快速添加”或“问问 Day”中的麦克风即可听写。开启“自动检测语言”后，TinyASR 每次录音都会从已下载的语言中自动选择一种。关闭后可以手动选择。",
           "问问 Day 现在能看懂简体中文问题了，比如“明天什么时候有空”。问“我什么时候看牙医”时，Day 会提取“牙医”来搜索日程。",
-          "如果你选择退出 Day 后仍在菜单栏中保留它，而菜单栏项目没有日历访问权限，设置会告诉你在哪里授权。"
+          "如果你选择退出 Day 后仍在菜单栏中保留它，而菜单栏项目没有日历访问权限，设置会告诉你在哪里授权。",
+          "“订阅”新增“资金流向”图表：收入多少、按类别花在哪里、还剩多少，一目了然。点击某个类别，就只显示该类别的付款。",
+          "从图表切换到日历，每笔付款的图标会显示在对应的日期上。对勾表示已支付，感叹号表示已逾期，数字表示当天有几笔付款。"
         ],
         "zh-Hant": [
           "想在裝置上聽寫，可以前往「設定 → AI 與 Siri → TinyASR」下載語言套件，再回到上一頁，在「聽寫引擎」中選擇 TinyASR。",
           "點一下「快速加入」或「問問 Day」中的麥克風即可聽寫。開啟「自動偵測語言」後，TinyASR 每次錄音都會從已下載的語言中自動選擇一種。關閉後可手動選擇。",
           "問問 Day 現在能看懂簡體中文問題，例如「明天什么时候有空」。用簡體中文問「我什么时候看牙医」時，Day 會擷取「牙医」來搜尋行程。",
-          "如果你選擇結束 Day 後仍將它保留在選單列，而選單列項目沒有行事曆取用權限，設定會告訴你在哪裡授權。"
+          "如果你選擇結束 Day 後仍將它保留在選單列，而選單列項目沒有行事曆取用權限，設定會告訴你在哪裡授權。",
+          "「訂閱」新增「資金流向」圖表：收入多少、依類別花在哪裡、還剩多少，一目了然。按一下某個類別，就只顯示該類別的付款。",
+          "從圖表切換到行事曆，每筆付款的圖像會顯示在對應的日期上。勾號表示已支付，驚嘆號表示已逾期，數字表示當天有幾筆付款。"
         ]
       },
       "fixes": {
@@ -217,7 +307,11 @@
           "Clock and Up Next widgets load the monthly calendar only when they display it.",
           "If your calendars sync one at a time, Day is less likely to lose your choice of calendar for new events. When you return, Day checks again for late changes, such as a meeting moved on another device.",
           "Small text in Ask Day and Subscriptions has more contrast in light mode. At larger text sizes, chat history stays above the input field and suggestions. Your balance and its label are easier to read, too.",
-          "When you enter income or a subscription price, VoiceOver announces “Amount” even if the field is empty."
+          "When you enter income or a subscription price, VoiceOver announces “Amount” even if the field is empty.",
+          "Month and All Subscriptions now fade calmly into each other. With Reduce Motion on, Subscriptions and Reminders change without movement.",
+          "In Dark Mode, today’s date is easier to read in its colored circle.",
+          "Day keeps your default list for new reminders more reliably when it syncs, even after a restart.",
+          "Day runs more smoothly while it syncs settings and when you hide a calendar."
         ],
         "de": [
           "Nach dem Beenden von Day kann der Menüleistenhelfer auch bei voller Liste Karten für unmittelbar bevorstehende Termine anzeigen.",
@@ -225,7 +319,11 @@
           "Uhr-Widgets und „Als Nächstes“ laden keine Monatsübersicht mehr, wenn sie im Widget nicht zu sehen ist.",
           "Auch wenn deine Kalender nacheinander synchronisiert werden, behält Day deine Kalenderwahl für neue Termine zuverlässiger bei. Wenn du zurückkehrst, prüft Day erneut, ob etwa ein auf einem anderen Gerät verschobener Termin inzwischen aktualisiert wurde.",
           "Kleine Texte in „Frag Day“ und „Abos“ haben im hellen Modus mehr Kontrast. Bei großer Schrift bleibt der Gesprächsverlauf über dem Eingabefeld und den Vorschlägen sichtbar. Auch der Saldo und seine Beschriftung sind leichter zu lesen.",
-          "Bei Einnahmen und Abos liest VoiceOver auch ein leeres Betragsfeld als „Betrag“ vor."
+          "Bei Einnahmen und Abos liest VoiceOver auch ein leeres Betragsfeld als „Betrag“ vor.",
+          "„Monat“ und „Alle Abos“ blenden jetzt ruhig ineinander über. Mit „Bewegung reduzieren“ wechseln Abos und Erinnerungen ganz ohne Bewegung.",
+          "Im Dunkelmodus ist das heutige Datum in seinem farbigen Kreis besser zu lesen.",
+          "Day behält deine Standardliste für neue Erinnerungen beim Synchronisieren zuverlässiger bei, auch nach einem Neustart.",
+          "Day läuft flüssiger, während Einstellungen synchronisiert werden und wenn du einen Kalender ausblendest."
         ],
         "es": [
           "Tras salir de Day, el asistente de la barra de menús puede mostrar tarjetas de eventos inminentes aunque la lista esté llena.",
@@ -233,7 +331,11 @@
           "Los widgets de reloj y de próximos eventos solo cargan el calendario mensual cuando lo muestran.",
           "Si tus calendarios se sincronizan uno a uno, Day recuerda mejor cuál elegiste para los eventos nuevos. Al volver, comprueba de nuevo si han llegado cambios pendientes, como una reunión que cambiaste de hora en otro dispositivo.",
           "El texto pequeño de Pregunta a Day y Suscripciones tiene más contraste en modo claro. Con letra grande, el historial sigue visible por encima del campo de texto y las sugerencias. También se leen mejor el saldo y su etiqueta.",
-          "Al añadir un ingreso o una suscripción, VoiceOver anuncia «Importe» aunque el campo esté vacío."
+          "Al añadir un ingreso o una suscripción, VoiceOver anuncia «Importe» aunque el campo esté vacío.",
+          "Mes y Todas las suscripciones ahora se funden suavemente entre sí. Con Reducir movimiento activado, Suscripciones y Recordatorios cambian sin movimiento.",
+          "En modo oscuro, la fecha de hoy se lee mejor dentro de su círculo de color.",
+          "Day conserva mejor tu lista por omisión para los recordatorios nuevos al sincronizar, incluso después de reiniciar.",
+          "Day va más fluido mientras sincroniza los ajustes y cuando ocultas un calendario."
         ],
         "fr": [
           "Une fois Day fermé, l’utilitaire de la barre des menus peut afficher les fiches des évènements imminents même si la liste est pleine.",
@@ -241,7 +343,11 @@
           "Les widgets d’horloge et d’évènements à venir ne chargent le calendrier du mois que s’ils l’affichent.",
           "Quand vos calendriers se synchronisent l’un après l’autre, Day retient mieux celui que vous avez choisi pour les nouveaux événements. À votre retour, Day vérifie à nouveau si des changements sont arrivés entre-temps, par exemple si vous avez décalé une réunion sur un autre appareil.",
           "En mode clair, les petits caractères sont plus contrastés dans Demander à Day et Abonnements. En gros caractères, l’historique reste visible au-dessus du champ de saisie et des suggestions. Le solde et son libellé sont aussi plus lisibles.",
-          "Quand vous saisissez un revenu ou un abonnement, VoiceOver annonce « Montant » même si le champ est vide."
+          "Quand vous saisissez un revenu ou un abonnement, VoiceOver annonce « Montant » même si le champ est vide.",
+          "Mois et Tous les abonnements se fondent désormais doucement l’un dans l’autre. Avec Réduire les animations activé, Abonnements et Rappels changent sans mouvement.",
+          "En mode sombre, la date du jour est plus lisible dans son cercle de couleur.",
+          "Day conserve mieux votre liste par défaut pour les nouveaux rappels lors de la synchronisation, même après un redémarrage.",
+          "Day est plus fluide pendant la synchronisation des réglages et quand vous masquez un calendrier."
         ],
         "it": [
           "Dopo la chiusura di Day, l’assistente nella barra dei menu può mostrare le schede degli eventi imminenti anche quando l’elenco è pieno.",
@@ -249,7 +355,11 @@
           "I widget dell’orologio e dei prossimi eventi caricano il calendario mensile solo quando lo mostrano.",
           "Se i calendari si sincronizzano uno alla volta, Day ricorda meglio quale hai scelto per i nuovi eventi. Quando torni, Day ricontrolla se sono arrivate modifiche in ritardo, ad esempio se hai spostato una riunione su un altro dispositivo.",
           "In modalità chiara, i testi piccoli in Chiedi a Day e Abbonamenti hanno più contrasto. Con i caratteri grandi, la cronologia resta visibile sopra il campo di testo e i suggerimenti. Anche il saldo e la sua etichetta sono più leggibili.",
-          "Quando inserisci un’entrata o un abbonamento, VoiceOver legge “Importo” anche se il campo è vuoto."
+          "Quando inserisci un’entrata o un abbonamento, VoiceOver legge “Importo” anche se il campo è vuoto.",
+          "Mese e Tutti gli abbonamenti ora sfumano dolcemente l’uno nell’altro. Con Riduci movimento attivo, Abbonamenti e Promemoria cambiano senza movimento.",
+          "In modalità scura, la data di oggi si legge meglio nel suo cerchio colorato.",
+          "Day mantiene in modo più affidabile il tuo elenco predefinito per i nuovi promemoria durante la sincronizzazione, anche dopo un riavvio.",
+          "Day è più fluido mentre sincronizza le impostazioni e quando nascondi un calendario."
         ],
         "pt-BR": [
           "Depois que você encerra o Day, o assistente da barra de menus pode mostrar cartões de eventos prestes a começar mesmo com a lista cheia.",
@@ -257,7 +367,11 @@
           "Os widgets de relógio e de próximos eventos só carregam o calendário do mês quando ele aparece no widget.",
           "Se os calendários forem sincronizados um por vez, o Day lembra melhor qual você escolheu para os novos eventos. Ao voltar, o Day verifica de novo se chegaram alterações pendentes, como uma reunião que você remarcou em outro dispositivo.",
           "Os textos pequenos em Pergunte ao Day e Assinaturas têm mais contraste no modo claro. Com letras grandes, o histórico da conversa continua visível acima do campo de texto e das sugestões. Também fica mais fácil ler o saldo e sua descrição.",
-          "Ao adicionar uma receita ou assinatura, o VoiceOver anuncia “Valor” mesmo quando o campo está vazio."
+          "Ao adicionar uma receita ou assinatura, o VoiceOver anuncia “Valor” mesmo quando o campo está vazio.",
+          "Mês e Todas as assinaturas agora se alternam com uma transição suave. Com Reduzir Movimento ativado, Assinaturas e Lembretes mudam sem movimento.",
+          "No Modo Escuro, a data de hoje ficou mais fácil de ler no círculo colorido.",
+          "O Day mantém com mais confiabilidade sua lista padrão para novos lembretes ao sincronizar, mesmo depois de reiniciar.",
+          "O Day fica mais fluido enquanto sincroniza os ajustes e quando você oculta um calendário."
         ],
         "ja": [
           "Dayの終了後も、メニューバーのリストがいっぱいのときに、開始が迫ったイベントのカードを表示できるようになりました。",
@@ -265,7 +379,11 @@
           "時計や今後の予定のウィジェットでは、月間カレンダーを表示するときだけ読み込みます。",
           "カレンダーが順番に同期される場合も、新しい予定の保存先として選んだカレンダーが維持されやすくなりました。別の端末で会議の時間を変更した場合など、Dayに戻ると遅れて届いた変更がないか再確認します。",
           "ライトモードで「Dayに聞く」とサブスクの小さな文字のコントラストを高めました。文字を大きくしても、入力欄や候補の上に会話履歴が表示されます。残高の金額と項目名も読みやすくなりました。",
-          "収入やサブスクの金額欄が空でも、VoiceOverが「金額」と読み上げます。"
+          "収入やサブスクの金額欄が空でも、VoiceOverが「金額」と読み上げます。",
+          "「月」と「すべてのサブスク」が、静かなフェードで切り替わるようになりました。「視差効果を減らす」をオンにすると、サブスクとリマインダーは動きなしで切り替わります。",
+          "ダークモードで、色付きの円の中の今日の日付が読みやすくなりました。",
+          "新しいリマインダーのデフォルトのリストが、同期や再起動のあとも維持されやすくなりました。",
+          "設定の同期中や、カレンダーを非表示にしたときの動作がなめらかになりました。"
         ],
         "ko": [
           "Day를 종료한 뒤에도 메뉴 막대 도우미가 목록이 가득 찬 상태에서 곧 시작할 이벤트의 카드를 표시할 수 있어요.",
@@ -273,7 +391,11 @@
           "시계와 다가오는 이벤트 위젯은 월간 달력을 표시할 때만 불러와요.",
           "캘린더가 하나씩 동기화될 때도 새 일정을 저장할 캘린더 선택이 더 잘 유지돼요. Day로 돌아오면 다른 기기에서 회의 시간을 옮긴 경우처럼 뒤늦게 반영된 변경 사항이 있는지 다시 확인해요.",
           "라이트 모드에서 ‘Day에게 묻기’와 구독의 작은 글자 대비를 높였어요. 글자를 크게 설정해도 입력란과 추천 문구 위에 대화 내역이 보여요. 잔액과 항목 이름도 더 읽기 쉬워졌어요.",
-          "수입이나 구독료를 입력할 때 금액란이 비어 있어도 VoiceOver가 ‘금액’이라고 읽어 줘요."
+          "수입이나 구독료를 입력할 때 금액란이 비어 있어도 VoiceOver가 ‘금액’이라고 읽어 줘요.",
+          "‘월’과 ‘모든 구독’이 이제 차분한 페이드로 전환돼요. 동작 줄이기를 켜면 구독과 미리 알림이 움직임 없이 바뀌어요.",
+          "다크 모드에서 색상 원 안의 오늘 날짜가 더 잘 보여요.",
+          "새로운 미리 알림에 쓰는 기본 목록이 동기화할 때나 다시 시작한 뒤에도 더 안정적으로 유지돼요.",
+          "설정을 동기화하는 동안이나 캘린더를 가릴 때 Day가 더 부드럽게 움직여요."
         ],
         "zh-Hans": [
           "退出 Day 后，即使菜单栏中的列表已满，菜单栏助手也能显示即将开始的日程卡片。",
@@ -281,7 +403,11 @@
           "时钟和近期日程小组件仅在显示月历时才加载月历。",
           "即使多个日历分批同步，Day 也能更可靠地记住你为新日程选的日历。回到 Day 时，应用会再检查一次有没有延迟同步的更改，比如你在另一台设备上调整的会议时间。",
           "浅色模式下，“问问 Day”和“订阅”中的小字对比度更高。调大字号后，输入框和建议上方仍能看到对话记录，余额和对应的说明也更容易看清。",
-          "填写收入或订阅费用时，即使金额栏是空的，旁白也会读出“金额”。"
+          "填写收入或订阅费用时，即使金额栏是空的，旁白也会读出“金额”。",
+          "“月”和“全部订阅”现在以柔和的淡入淡出切换。开启“减弱动态效果”后，“订阅”和“提醒事项”切换时不再有动画。",
+          "深色模式下，彩色圆圈中的今天日期更容易看清。",
+          "同步时，Day 能更可靠地保留你为新提醒事项选择的默认列表，重新启动后也一样。",
+          "同步设置和隐藏日历时，Day 运行更流畅。"
         ],
         "zh-Hant": [
           "結束 Day 後，即使選單列中的清單已滿，選單列輔助程式也能顯示即將開始的行程卡片。",
@@ -289,7 +415,11 @@
           "時鐘和近期行程小工具只在顯示月曆時才載入月曆。",
           "即使多個行事曆分批同步，Day 也更能記住你為新行程選擇的行事曆。回到 Day 時，App 會再檢查一次是否有延遲同步的變更，例如你在另一部裝置上調整的會議時間。",
           "淺色模式下，「問問 Day」和「訂閱」中的小字對比更明顯。放大字級後，輸入欄位和建議上方仍看得到對話記錄，餘額和對應的說明也更容易看清楚。",
-          "輸入收入或訂閱費用時，即使金額欄位是空的，旁白也會唸出「金額」。"
+          "輸入收入或訂閱費用時，即使金額欄位是空的，旁白也會唸出「金額」。",
+          "「月」和「全部訂閱」現在以柔和的淡入淡出切換。開啟「減少動態效果」後，「訂閱」和「提醒事項」切換時不再有動畫。",
+          "深色模式下，彩色圓圈中的今天日期更容易看清楚。",
+          "同步時，Day 能更可靠地保留你為新提醒事項選擇的預設列表，重新啟動後也一樣。",
+          "同步設定和隱藏行事曆時，Day 執行更順暢。"
         ]
       }
     },
